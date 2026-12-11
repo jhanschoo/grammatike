@@ -1,0 +1,355 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // =========================================================================
+    // Helper Functions
+    // =========================================================================
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isVerifiedUser() {
+      return isSignedIn() && request.auth.token.email_verified == true;
+    }
+
+    function isAdmin() {
+      return isVerifiedUser() && (
+        request.auth.token.email == 'jhanschoo@gmail.com' ||
+        exists(/databases/$(database)/documents/admins/$(request.auth.uid))
+      );
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_-]+$');
+    }
+
+    function isNonEmptyString(val, maxLen) {
+      return val is string && val.size() >= 1 && val.size() <= maxLen;
+    }
+
+    function isOptionalString(data, field, maxLen) {
+      return !(field in data) || (data[field] is string && data[field].size() <= maxLen);
+    }
+
+    function isValidPrincipalParts(data) {
+      return !('principalParts' in data) || (
+        data.principalParts is list &&
+        data.principalParts.size() <= 6
+      );
+    }
+
+    // =========================================================================
+    // Staged Lexicon Validation (Compact AI Lexical Candidates)
+    // =========================================================================
+
+    function isValidStagedLexiconFields(data) {
+      return data.keys().hasOnly([
+        'headword',
+        'normalizedKey',
+        'partOfSpeech',
+        'gloss',
+        'inflectionClass',
+        'dialectMode',
+        'genitive',
+        'gender',
+        'principalParts',
+        'notes',
+        'provenance',
+        'status',
+        'createdByUid',
+        'createdAt',
+        'updatedAt',
+        'reviewedByUid',
+        'reviewNotes'
+      ]) &&
+      data.keys().hasAll([
+        'headword',
+        'normalizedKey',
+        'partOfSpeech',
+        'gloss',
+        'inflectionClass',
+        'dialectMode',
+        'notes',
+        'provenance',
+        'status',
+        'createdByUid',
+        'createdAt',
+        'updatedAt'
+      ]) &&
+      isNonEmptyString(data.headword, 120) &&
+      isValidId(data.normalizedKey) &&
+      data.partOfSpeech in ['noun', 'adjective', 'pronoun', 'verb', 'participle', 'indeclinable'] &&
+      isNonEmptyString(data.gloss, 300) &&
+      isNonEmptyString(data.inflectionClass, 160) &&
+      data.dialectMode in ['attic', 'koine'] &&
+      isOptionalString(data, 'genitive', 120) &&
+      isOptionalString(data, 'gender', 40) &&
+      isValidPrincipalParts(data) &&
+      data.notes is string && data.notes.size() <= 1200 &&
+      data.provenance in ['ai-assisted', 'curated-lexicon'] &&
+      data.status in ['pending-review', 'approved', 'rejected'] &&
+      isNonEmptyString(data.createdByUid, 128) &&
+      isOptionalString(data, 'reviewedByUid', 128) &&
+      isOptionalString(data, 'reviewNotes', 800);
+    }
+
+    function isValidStagedLexiconCreate(data) {
+      return isValidStagedLexiconFields(data) &&
+        data.createdByUid == request.auth.uid &&
+        data.createdAt == request.time &&
+        data.updatedAt == request.time &&
+        (isAdmin() || (
+          data.status == 'pending-review' &&
+          data.provenance == 'ai-assisted' &&
+          !('reviewedByUid' in data) &&
+          !('reviewNotes' in data)
+        ));
+    }
+
+    // =========================================================================
+    // Engine Reports Validation (AI Gap Diagnoses & Scholar Corrections)
+    // =========================================================================
+
+    function isValidEngineReportFields(data) {
+      return data.keys().hasOnly([
+        'category',
+        'source',
+        'operation',
+        'query',
+        'surfaceForm',
+        'summary',
+        'suggestedCodeChange',
+        'dialectMode',
+        'status',
+        'occurrenceCount',
+        'createdByUid',
+        'createdAt',
+        'updatedAt',
+        'resolutionNote'
+      ]) &&
+      data.keys().hasAll([
+        'category',
+        'source',
+        'operation',
+        'query',
+        'summary',
+        'suggestedCodeChange',
+        'dialectMode',
+        'status',
+        'occurrenceCount',
+        'createdByUid',
+        'createdAt',
+        'updatedAt'
+      ]) &&
+      data.category in [
+        'missing-lexicon-entry',
+        'missing-regular-pattern',
+        'missing-sandhi-or-crasis',
+        'koine-variant-gap',
+        'user-correction'
+      ] &&
+      data.source in ['ai-gap', 'user-flag'] &&
+      data.operation in ['decline', 'conjugate', 'lemmatize', 'analyze-excerpt', 'general'] &&
+      isNonEmptyString(data.query, 400) &&
+      isOptionalString(data, 'surfaceForm', 160) &&
+      isNonEmptyString(data.summary, 1200) &&
+      data.suggestedCodeChange is string && data.suggestedCodeChange.size() <= 1600 &&
+      data.dialectMode in ['attic', 'koine'] &&
+      data.status in ['open', 'resolved', 'wont-fix'] &&
+      data.occurrenceCount is int && data.occurrenceCount >= 1 && data.occurrenceCount <= 10000 &&
+      isNonEmptyString(data.createdByUid, 128) &&
+      isOptionalString(data, 'resolutionNote', 800);
+    }
+
+    function isValidEngineReportCreate(data) {
+      return isValidEngineReportFields(data) &&
+        data.createdByUid == request.auth.uid &&
+        data.status == 'open' &&
+        data.occurrenceCount == 1 &&
+        data.createdAt == request.time &&
+        data.updatedAt == request.time &&
+        !('resolutionNote' in data);
+    }
+
+    // =========================================================================
+    // Collection Rules
+    // =========================================================================
+
+    match /staged_lexicon/{entryId} {
+      allow get, list: if isAdmin() || (
+        isVerifiedUser() && (
+          resource.data.status == 'approved' ||
+          resource.data.createdByUid == request.auth.uid
+        )
+      );
+
+      allow create: if isVerifiedUser() &&
+        isValidId(entryId) &&
+        isValidStagedLexiconCreate(request.resource.data);
+
+      allow update: if isVerifiedUser() &&
+        isValidId(entryId) &&
+        isValidStagedLexiconFields(request.resource.data) &&
+        request.resource.data.createdByUid == resource.data.createdByUid &&
+        request.resource.data.createdAt == resource.data.createdAt &&
+        request.resource.data.normalizedKey == resource.data.normalizedKey &&
+        request.resource.data.headword == resource.data.headword &&
+        request.resource.data.partOfSpeech == resource.data.partOfSpeech &&
+        request.resource.data.dialectMode == resource.data.dialectMode &&
+        request.resource.data.updatedAt == request.time && (
+          // Action 1: Curator/Admin review or edit
+          (isAdmin() &&
+            request.resource.data.diff(resource.data).affectedKeys().hasOnly([
+              'status', 'provenance', 'reviewedByUid', 'reviewNotes', 'gloss', 'inflectionClass', 'genitive', 'gender', 'principalParts', 'notes', 'updatedAt'
+            ]) &&
+            (!('reviewedByUid' in request.resource.data) || request.resource.data.reviewedByUid == request.auth.uid)
+          ) ||
+          // Action 2: Original submitter edits details while still pending-review
+          (resource.data.createdByUid == request.auth.uid &&
+            resource.data.status == 'pending-review' &&
+            request.resource.data.status == 'pending-review' &&
+            request.resource.data.provenance == 'ai-assisted' &&
+            request.resource.data.diff(resource.data).affectedKeys().hasOnly([
+              'gloss', 'inflectionClass', 'genitive', 'gender', 'principalParts', 'notes', 'updatedAt'
+            ])
+          )
+        );
+
+      allow delete: if isAdmin() || (
+        isVerifiedUser() &&
+        resource.data.createdByUid == request.auth.uid &&
+        resource.data.status == 'pending-review'
+      );
+    }
+
+    match /engine_reports/{reportId} {
+      allow get, list: if isAdmin() || (
+        isVerifiedUser() && resource.data.createdByUid == request.auth.uid
+      );
+
+      allow create: if isVerifiedUser() &&
+        isValidId(reportId) &&
+        isValidEngineReportCreate(request.resource.data);
+
+      allow update: if isVerifiedUser() &&
+        isValidId(reportId) &&
+        isValidEngineReportFields(request.resource.data) &&
+        request.resource.data.createdByUid == resource.data.createdByUid &&
+        request.resource.data.createdAt == resource.data.createdAt &&
+        request.resource.data.category == resource.data.category &&
+        request.resource.data.source == resource.data.source &&
+        request.resource.data.operation == resource.data.operation &&
+        request.resource.data.query == resource.data.query &&
+        request.resource.data.dialectMode == resource.data.dialectMode &&
+        request.resource.data.updatedAt == request.time && (
+          // Action 1: Admin triage/resolution
+          (isAdmin() &&
+            request.resource.data.occurrenceCount >= resource.data.occurrenceCount &&
+            request.resource.data.occurrenceCount <= resource.data.occurrenceCount + 1 &&
+            request.resource.data.diff(resource.data).affectedKeys().hasOnly([
+              'status', 'resolutionNote', 'updatedAt', 'occurrenceCount'
+            ])
+          ) ||
+          // Action 2: Reporter increments deduplicated occurrence counter on open report
+          (resource.data.createdByUid == request.auth.uid &&
+            resource.data.status == 'open' &&
+            request.resource.data.status == 'open' &&
+            request.resource.data.occurrenceCount == resource.data.occurrenceCount + 1 &&
+            request.resource.data.diff(resource.data).affectedKeys().hasOnly([
+              'occurrenceCount', 'updatedAt'
+            ])
+          )
+        );
+
+      allow delete: if isAdmin() || (
+        isVerifiedUser() &&
+        resource.data.createdByUid == request.auth.uid &&
+        resource.data.status == 'open'
+      );
+    }
+
+    function isValidLexiconOverrideFields(data) {
+      return data.keys().hasOnly([
+        'headword',
+        'bareHeadword',
+        'normalizedKey',
+        'partOfSpeech',
+        'gloss',
+        'glossKoine',
+        'inflectionClass',
+        'dialectMode',
+        'genitive',
+        'gender',
+        'principalParts',
+        'notes',
+        'updatedAt'
+      ]) &&
+      data.keys().hasAll([
+        'headword',
+        'bareHeadword',
+        'normalizedKey',
+        'partOfSpeech',
+        'gloss',
+        'inflectionClass',
+        'dialectMode',
+        'notes',
+        'updatedAt'
+      ]) &&
+      isNonEmptyString(data.headword, 120) &&
+      isNonEmptyString(data.bareHeadword, 120) &&
+      isValidId(data.normalizedKey) &&
+      data.partOfSpeech in ['noun', 'adjective', 'pronoun', 'verb', 'participle', 'indeclinable'] &&
+      isNonEmptyString(data.gloss, 300) &&
+      isOptionalString(data, 'glossKoine', 300) &&
+      isNonEmptyString(data.inflectionClass, 160) &&
+      data.dialectMode in ['attic', 'koine'] &&
+      isOptionalString(data, 'genitive', 120) &&
+      isOptionalString(data, 'gender', 40) &&
+      isValidPrincipalParts(data) &&
+      data.notes is string && data.notes.size() <= 1200;
+    }
+
+    match /lexicon_overrides/{entryId} {
+      // Strictly PII-free public dictionary overrides (no UIDs or emails stored in this collection)
+      allow get: if isValidId(entryId);
+      allow list: if resource.data.dialectMode in ['attic', 'koine'];
+
+      allow create: if isAdmin() &&
+        isValidId(entryId) &&
+        isValidLexiconOverrideFields(request.resource.data) &&
+        request.resource.data.updatedAt == request.time;
+
+      allow update: if isAdmin() &&
+        isValidId(entryId) &&
+        isValidLexiconOverrideFields(request.resource.data) &&
+        request.resource.data.normalizedKey == resource.data.normalizedKey &&
+        request.resource.data.updatedAt == request.time &&
+        request.resource.data.diff(resource.data).affectedKeys().hasOnly([
+          'headword', 'bareHeadword', 'partOfSpeech', 'gloss', 'glossKoine', 'inflectionClass',
+          'dialectMode', 'genitive', 'gender', 'principalParts', 'notes', 'updatedAt'
+        ]);
+
+      allow delete: if isAdmin() && isValidId(entryId);
+    }
+
+    match /admins/{uid} {
+      allow get: if isVerifiedUser() && (request.auth.uid == uid || isAdmin());
+      allow list: if isAdmin();
+      allow create, update: if isAdmin() &&
+        isValidId(uid) &&
+        request.resource.data.keys().hasOnly(['role', 'createdAt']) &&
+        request.resource.data.keys().hasAll(['role', 'createdAt']) &&
+        request.resource.data.role == 'admin' &&
+        request.resource.data.createdAt == request.time;
+      allow delete: if isAdmin() && uid != request.auth.uid;
+    }
+
+    // Default deny catch-all
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

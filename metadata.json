@@ -1,0 +1,6 @@
+{
+  "name": "Grammatikē",
+  "description": "Classical Greek decliner, conjugator, lemmatizer, and multi-word excerpt analyzer with Attic contraction, vowel-quantity marking, accent rules, Broad Hellenistic Koine support, and a schema-backed REST API.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

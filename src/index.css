@@ -1,0 +1,210 @@
+@import "tailwindcss";
+
+/* Unsubsetted EB Garamond & Gentium Plus TTFs: avoids Google Fonts unicode-range splitting
+   (where Greek subsets omit combining U+0304/U+0306 and force fallback fonts on ᾱ, λύ̄ω, θά̆λᾰττᾰ). */
+@font-face {
+  font-family: "EB Garamond";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/EBGaramond-Regular.ttf") format("truetype");
+}
+@font-face {
+  font-family: "EB Garamond";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/fonts/EBGaramond-Medium.ttf") format("truetype");
+}
+@font-face {
+  font-family: "EB Garamond";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/fonts/EBGaramond-SemiBold.ttf") format("truetype");
+}
+@font-face {
+  font-family: "EB Garamond";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/fonts/EBGaramond-Bold.ttf") format("truetype");
+}
+@font-face {
+  font-family: "EB Garamond";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/EBGaramond-Italic.ttf") format("truetype");
+}
+@font-face {
+  font-family: "EB Garamond";
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/fonts/EBGaramond-MediumItalic.ttf") format("truetype");
+}
+@font-face {
+  font-family: "Gentium Plus";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/GentiumPlus-normal-400.ttf") format("truetype");
+}
+@font-face {
+  font-family: "Gentium Plus";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/fonts/GentiumPlus-normal-700.ttf") format("truetype");
+}
+@font-face {
+  font-family: "Gentium Plus";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/GentiumPlus-italic-400.ttf") format("truetype");
+}
+@font-face {
+  font-family: "Noto Sans";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/NotoSans-normal-400.ttf") format("truetype");
+}
+@font-face {
+  font-family: "Noto Sans";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/fonts/NotoSans-normal-500.ttf") format("truetype");
+}
+@font-face {
+  font-family: "Noto Sans";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/fonts/NotoSans-normal-600.ttf") format("truetype");
+}
+@font-face {
+  font-family: "Noto Sans";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/fonts/NotoSans-normal-700.ttf") format("truetype");
+}
+@font-face {
+  font-family: "Noto Sans";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/NotoSans-italic-400.ttf") format("truetype");
+}
+@font-face {
+  font-family: "Noto Sans Mono";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/NotoSansMono-normal-400.ttf") format("truetype");
+}
+@font-face {
+  font-family: "Noto Sans Mono";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/fonts/NotoSansMono-normal-500.ttf") format("truetype");
+}
+@font-face {
+  font-family: "Noto Sans Mono";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/fonts/NotoSansMono-normal-600.ttf") format("truetype");
+}
+
+@theme {
+  --font-serif: "EB Garamond", "Gentium Plus", Georgia, serif;
+  --font-polytonic: "EB Garamond", "Gentium Plus", serif;
+  --font-polytonic-marked: "EB Garamond", "Gentium Plus", serif;
+  --font-sans: "Noto Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "Noto Sans Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-canvas: #FAFAFB;
+  --color-surface: #FFFFFF;
+  --color-surface-muted: #F4F5F7;
+  --color-rail: #F4F5F7;
+  --color-hairline: #E2E6EC;
+  --color-border-subtle: #E2E6EC;
+  --color-border-strong: #CBD5E1;
+  --color-ink: #141923;
+  --color-ink-muted: #4A5568;
+  --color-ink-subtle: #64748B;
+  --color-muted: #4A5568;
+  --color-subtle: #64748B;
+  --color-attic: #1E3A5F;
+  --color-attic-hover: #162C49;
+  --color-attic-subtle: #EBF0F7;
+  --color-irregular: #9B2C2C;
+  --color-poetic: #8C2D42;
+  --color-koine: #3F5E45;
+  --color-corpus: #6D5D43;
+  --color-hypothetical: #92540A;
+  --color-contraction: #1D5C63;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-serif);
+    font-feature-settings: "kern" 1, "liga" 1, "mark" 1, "mkmk" 1;
+    color: var(--color-ink);
+    background-color: var(--color-canvas);
+  }
+
+  /* Polytonic Greek text using EB Garamond as workhorse with Gentium Plus fallback */
+  .greek-text {
+    font-family: "EB Garamond", "Gentium Plus", serif;
+    font-feature-settings: "kern" 1, "liga" 1, "mark" 1, "mkmk" 1;
+    line-height: 1.5;
+  }
+
+  /* Combining vowel-length diacritics stacked above/outside tones: keep EB Garamond workhorse with Gentium Plus fallback and extra vertical room */
+  .greek-marked {
+    font-family: "EB Garamond", "Gentium Plus", serif;
+    font-feature-settings: "kern" 1, "liga" 1, "mark" 1, "mkmk" 1;
+    line-height: 1.65;
+  }
+
+  .ui-sans {
+    font-family: var(--font-sans);
+  }
+
+  .code-mono {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 2px solid var(--color-attic);
+    outline-offset: 2px;
+  }
+}
+
+/* Custom subtle scrollbars for dense tables & JSON viewer */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94A3B8;
+}

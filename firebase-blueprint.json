@@ -1,0 +1,145 @@
+{
+  "entities": {
+    "StagedLexiconEntry": {
+      "title": "StagedLexiconEntry",
+      "description": "Compact lexical candidate discovered via AI fallback (headword, class, genitive or principal parts, gloss, notes) staged for philological review before authoritative promotion.",
+      "type": "object",
+      "properties": {
+        "headword": { "type": "string", "description": "Polytonic Greek headword normalized with combining vowel-length diacritics." },
+        "normalizedKey": { "type": "string", "description": "ASCII-safe deterministic lookup key." },
+        "partOfSpeech": { "type": "string", "enum": ["noun", "adjective", "pronoun", "verb", "participle", "indeclinable"] },
+        "gloss": { "type": "string", "description": "Concise English lexical gloss." },
+        "inflectionClass": { "type": "string", "description": "Morphological class label." },
+        "dialectMode": { "type": "string", "enum": ["attic", "koine"] },
+        "genitive": { "type": "string", "description": "Genitive singular form for nominals." },
+        "gender": { "type": "string", "description": "Grammatical gender (Masc, Fem, Neut, Masc/Fem)." },
+        "principalParts": { "type": "array", "items": { "type": "string" }, "description": "Up to 6 verbal principal parts." },
+        "notes": { "type": "string", "description": "Brief philological notes or verification caveats." },
+        "provenance": { "type": "string", "enum": ["ai-assisted", "curated-lexicon"] },
+        "status": { "type": "string", "enum": ["pending-review", "approved", "rejected"] },
+        "createdByUid": { "type": "string", "description": "Firebase Auth UID of submitting user." },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" },
+        "reviewedByUid": { "type": "string", "description": "UID of curator who approved or rejected the entry." },
+        "reviewNotes": { "type": "string", "description": "Curator review rationale." }
+      },
+      "required": [
+        "headword",
+        "normalizedKey",
+        "partOfSpeech",
+        "gloss",
+        "inflectionClass",
+        "dialectMode",
+        "notes",
+        "provenance",
+        "status",
+        "createdByUid",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "EngineReport": {
+      "title": "EngineReport",
+      "description": "Deduplicated AI gap diagnosis or scholar-submitted issue report for improving deterministic engine rules, sandhi, or lexicons.",
+      "type": "object",
+      "properties": {
+        "category": {
+          "type": "string",
+          "enum": [
+            "missing-lexicon-entry",
+            "missing-regular-pattern",
+            "missing-sandhi-or-crasis",
+            "koine-variant-gap",
+            "user-correction"
+          ]
+        },
+        "source": { "type": "string", "enum": ["ai-gap", "user-flag"] },
+        "operation": { "type": "string", "enum": ["decline", "conjugate", "lemmatize", "analyze-excerpt", "general"] },
+        "query": { "type": "string", "description": "Input lemma, token, or excerpt snippet." },
+        "surfaceForm": { "type": "string", "description": "Optional specific inflected cell or principal part flagged." },
+        "summary": { "type": "string", "description": "Clear description of the morphological gap or error." },
+        "suggestedCodeChange": { "type": "string", "description": "Concrete rule or lexicon improvement suggestion." },
+        "dialectMode": { "type": "string", "enum": ["attic", "koine"] },
+        "status": { "type": "string", "enum": ["open", "resolved", "wont-fix"] },
+        "occurrenceCount": { "type": "integer", "description": "Deduplicated count of times this gap was encountered." },
+        "createdByUid": { "type": "string", "description": "Firebase Auth UID of reporter." },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" },
+        "resolutionNote": { "type": "string", "description": "Optional curator resolution note." }
+      },
+      "required": [
+        "category",
+        "source",
+        "operation",
+        "query",
+        "summary",
+        "suggestedCodeChange",
+        "dialectMode",
+        "status",
+        "occurrenceCount",
+        "createdByUid",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "AdminRole": {
+      "title": "AdminRole",
+      "description": "Curator/admin authorization document keyed by Firebase Auth UID.",
+      "type": "object",
+      "properties": {
+        "role": { "type": "string", "enum": ["admin"] },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["role", "createdAt"]
+    },
+    "LexiconOverride": {
+      "title": "LexiconOverride",
+      "description": "Public, PII-free curator-approved lexical override layered above the read-only open-corpus SQLite lexicon.",
+      "type": "object",
+      "properties": {
+        "headword": { "type": "string", "maxLength": 120, "description": "Polytonic Greek headword normalized with combining vowel-length diacritics." },
+        "bareHeadword": { "type": "string", "maxLength": 120, "description": "Diacritic-stripped lowercase Greek index key." },
+        "normalizedKey": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_-]+$" },
+        "partOfSpeech": { "type": "string", "enum": ["noun", "adjective", "pronoun", "verb", "participle", "indeclinable"] },
+        "gloss": { "type": "string", "maxLength": 300, "description": "Authoritative English gloss." },
+        "glossKoine": { "type": "string", "maxLength": 300, "description": "Optional Koine/Hellenistic English gloss." },
+        "inflectionClass": { "type": "string", "maxLength": 160, "description": "Morphological class or template label." },
+        "dialectMode": { "type": "string", "enum": ["attic", "koine"] },
+        "genitive": { "type": "string", "maxLength": 120 },
+        "gender": { "type": "string", "maxLength": 40 },
+        "principalParts": { "type": "array", "items": { "type": "string" }, "description": "Up to 6 verbal principal parts." },
+        "notes": { "type": "string", "maxLength": 1200 },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "headword",
+        "bareHeadword",
+        "normalizedKey",
+        "partOfSpeech",
+        "gloss",
+        "inflectionClass",
+        "dialectMode",
+        "notes",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/staged_lexicon/{entryId}": {
+      "schema": { "$ref": "#/entities/StagedLexiconEntry" },
+      "description": "Staged AI-discovered lexical entries awaiting philological curator approval."
+    },
+    "/lexicon_overrides/{entryId}": {
+      "schema": { "$ref": "#/entities/LexiconOverride" },
+      "description": "Public, PII-free curator-approved lexical overrides layered above the SQLite open-corpus base lexicon."
+    },
+    "/engine_reports/{reportId}": {
+      "schema": { "$ref": "#/entities/EngineReport" },
+      "description": "Deduplicated AI gap diagnoses and scholar-submitted engine improvement reports."
+    },
+    "/admins/{uid}": {
+      "schema": { "$ref": "#/entities/AdminRole" },
+      "description": "Authorized philological curator accounts."
+    }
+  }
+}

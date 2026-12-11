@@ -1,0 +1,6270 @@
+[
+  {
+    "rank": 1,
+    "headword": "ὁ",
+    "citation": "ὁ ἡ τό",
+    "pos": "pronoun",
+    "dccClass": "definite article",
+    "gloss": "the",
+    "semanticGroup": "Pronouns/Interrogatives"
+  },
+  {
+    "rank": 2,
+    "headword": "αὐτός",
+    "citation": "αὐτός αὐτή αὐτό",
+    "pos": "adjective",
+    "dccClass": "adjective: 1st and 2nd declension",
+    "gloss": "him- her- itself etc. (for emphasis); the same (with article); (pron.) him, her, it etc. (in oblique cases)",
+    "semanticGroup": "Pronouns/Interrogatives",
+    "feminine": "αὐτή",
+    "neuter": "αὐτό"
+  },
+  {
+    "rank": 3,
+    "headword": "καί",
+    "citation": "καί",
+    "pos": "indeclinable",
+    "dccClass": "conjunction: coordinating",
+    "gloss": "and, also, even; καί...καί both...and",
+    "semanticGroup": "Conjunctions/Adverbs"
+  },
+  {
+    "rank": 4,
+    "headword": "δέ",
+    "citation": "δέ",
+    "pos": "indeclinable",
+    "dccClass": "conjunction: coordinating",
+    "gloss": "and; but",
+    "semanticGroup": "Particles"
+  },
+  {
+    "rank": 5,
+    "headword": "τίς",
+    "citation": "τίς τί",
+    "pos": "pronoun",
+    "dccClass": "pronoun",
+    "gloss": "who? what? which? (interrog. pron./adj.)",
+    "semanticGroup": "Pronouns/Interrogatives"
+  },
+  {
+    "rank": 6,
+    "headword": "εἰμί",
+    "citation": "εἰμί, ἔσομαι, impf. ἦν, infin. εἶναι",
+    "pos": "verb",
+    "dccClass": "verb: irregular",
+    "gloss": "be, exist",
+    "semanticGroup": "Humanity and Being",
+    "principalParts": [
+      "εἰμί",
+      "ἔσομαι"
+    ]
+  },
+  {
+    "rank": 7,
+    "headword": "οὗτος",
+    "citation": "οὗτος αὕτη τοῦτο",
+    "pos": "pronoun",
+    "dccClass": "pronoun",
+    "gloss": "this, these; μετὰ ταῦτα after this",
+    "semanticGroup": "Pronouns/Interrogatives"
+  },
+  {
+    "rank": 9,
+    "headword": "ἐν",
+    "citation": "ἐν",
+    "pos": "indeclinable",
+    "dccClass": "preposition",
+    "gloss": "in, among (+dat.)",
+    "semanticGroup": "Direction"
+  },
+  {
+    "rank": 10,
+    "headword": "μέν",
+    "citation": "μέν...δέ",
+    "pos": "indeclinable",
+    "dccClass": "conjunction: coordinating",
+    "gloss": "on the one hand...on the other hand (often untranslated); μέν (by itself) indeed",
+    "semanticGroup": "Particles"
+  },
+  {
+    "rank": 11,
+    "headword": "ὅς",
+    "citation": "ὅς ἥ ὅ",
+    "pos": "pronoun",
+    "dccClass": "pronoun",
+    "gloss": "who, which, that",
+    "semanticGroup": "Pronouns/Interrogatives"
+  },
+  {
+    "rank": 12,
+    "headword": "γάρ",
+    "citation": "γάρ",
+    "pos": "indeclinable",
+    "dccClass": "conjunction: coordinating",
+    "gloss": "for (explanatory), indeed, in fact (confirming)",
+    "semanticGroup": "Conjunctions/Adverbs"
+  },
+  {
+    "rank": 13,
+    "headword": "οὐ",
+    "citation": "οὐ, οὐκ, οὐχ",
+    "pos": "indeclinable",
+    "dccClass": "adverb",
+    "gloss": "not (with indicative verbs)",
+    "semanticGroup": "Conjunctions/Adverbs"
+  },
+  {
+    "rank": 14,
+    "headword": "λέγω",
+    "citation": "λέγω, ἐρῶ, εἶπον, εἴρηκα, λέλεγμαι, ἐλέχθην and ἐρρήθην",
+    "pos": "verb",
+    "dccClass": "verb: -ω palatal stem",
+    "gloss": "say, speak (of), recount; pick up, collect, count",
+    "semanticGroup": "Writing and Talking",
+    "principalParts": [
+      "λέγω",
+      "ἐρῶ",
+      "εἶπον",
+      "εἴρηκα",
+      "λέλεγμαι",
+      "ἐλέχθην"
+    ]
+  },
+  {
+    "rank": 15,
+    "headword": "ὡς",
+    "citation": "ὡς",
+    "pos": "indeclinable",
+    "dccClass": "conjunction: subordinating",
+    "gloss": "as, since; (introducing purpose clause) so that (+subj./opt.); (introducing indir. statement) that",
+    "semanticGroup": "Conjunctions/Adverbs"
+  },
+  {
+    "rank": 16,
+    "headword": "τε",
+    "citation": "τε",
+    "pos": "indeclinable",
+    "dccClass": "conjunction: coordinating",
+    "gloss": "and; τε…τε both…and",
+    "semanticGroup": "Conjunctions/Adverbs"
+  },
+  {
+    "rank": 17,
+    "headword": "εἰς",
+    "citation": "εἰς",
+    "pos": "indeclinable",
+    "dccClass": "preposition",
+    "gloss": "into, to, towards (+acc.)",
+    "semanticGroup": "Direction"
+  },
+  {
+    "rank": 18,
+    "headword": "ἐπί",
+    "citation": "ἐπί",
+    "pos": "indeclinable",
+    "dccClass": "preposition",
+    "gloss": "at (+gen.); on (+dat.); on to, against (+acc.)",
+    "semanticGroup": "Direction"
+  },
+  {
+    "rank": 19,
+    "headword": "κατά",
+    "citation": "κατά",
+    "pos": "indeclinable",
+    "dccClass": "preposition",
+    "gloss": "down, down (from or along), throughout, according to; κατὰ γῆν by land; κατὰ φύσιν in accordance with nature; κατ’ ἔθνη by nations; καθ᾿ἕνα one by one.",
+    "semanticGroup": "Direction"
+  },
+  {
+    "rank": 20,
+    "headword": "ἐγώ",
+    "citation": "ἐγώ ἐμοῦ, (pl.) ἡμεῖς, ἡμῶν",
+    "pos": "pronoun",
+    "dccClass": "pronoun",
+    "gloss": "I, we",
+    "semanticGroup": "Pronouns/Interrogatives"
+  },
+  {
+    "rank": 22,
+    "headword": "πρός",
+    "citation": "πρός",
+    "pos": "indeclinable",
+    "dccClass": "preposition",
+    "gloss": "from the side of, in the presence of (+gen.); near, at, in addition to (+dat.); to, towards, in relation to (+acc.)",
+    "semanticGroup": "Direction"
+  },
+  {
+    "rank": 23,
+    "headword": "γίγνομαι",
+    "citation": "γίγνομαι, γενήσομαι, 2 aor. ἐγενόμην, γέγονα, γεγένημαι, ἐγενήθην",
+    "pos": "verb",
+    "dccClass": "verb: deponent",
+    "gloss": "become; be born; happen, be",
+    "semanticGroup": "Humanity and Being",
+    "principalParts": [
+      "γίγνομαι",
+      "γενήσομαι",
+      "ἐγενόμην",
+      "γέγονα",
+      "γεγένημαι",
+      "ἐγενήθην"
+    ]
+  },
+  {
+    "rank": 24,
+    "headword": "ἐάν",
+    "citation": "ἐάν (εἰ-ἄν)",
+    "pos": "indeclinable",
+    "dccClass": "conjunction: subordinating",
+    "gloss": "if (+subj.)",
+    "semanticGroup": "Conjunctions/Adverbs"
+  },
+  {
+    "rank": 25,
+    "headword": "διά",
+    "citation": "διά",
+    "pos": "indeclinable",
+    "dccClass": "preposition",
+    "gloss": "through, during, because of (+gen., acc.)",
+    "semanticGroup": "Prepositions without Direction"
+  },
+  {
+    "rank": 26,
+    "headword": "ἀλλά",
+    "citation": "ἀλλά",
+    "pos": "indeclinable",
+    "dccClass": "conjunction: coordinating",
+    "gloss": "but",
+    "semanticGroup": "Conjunctions/Adverbs"
+  },
+  {
+    "rank": 27,
+    "headword": "πᾶς",
+    "citation": "πᾶς πᾶσα πᾶν",
+    "pos": "adjective",
+    "dccClass": "noun: 3rd declension irregular",
+    "gloss": "every, all; whole (with article)",
+    "semanticGroup": "Measurement and Numerals",
+    "feminine": "πᾶσα",
+    "neuter": "πᾶν"
+  },
+  {
+    "rank": 28,
+    "headword": "ἔχω",
+    "citation": "ἔχω, ἕξω or σχήσω, 2 aor. ἔσχον, ἔσχηκα, impf. εἶχον",
+    "pos": "verb",
+    "dccClass": "verb: -ω palatal stem",
+    "gloss": "have, hold, keep",
+    "semanticGroup": "Taking and Giving",
+    "principalParts": [
+      "ἔχω",
+      "ἕξω",
+      "ἔσχον",
+      "ἔσχηκα"
+    ]
+  },
+  {
+    "rank": 29,
+    "headword": "ἐκ",
+    "citation": "ἐκ, ἐξ",
+    "pos": "indeclinable",
+    "dccClass": "preposition",
+    "gloss": "from, out of (+gen.)",
+    "semanticGroup": "Direction"
+  },
+  {
+    "rank": 30,
+    "headword": "πολύς",
+    "citation": "πολύς πολλή πολύ",
+    "pos": "adjective",
+    "dccClass": "noun: 3rd declension irregular",
+    "gloss": "much, many; ὡς ἐπὶ τὸ πολύ for the most part",
+    "semanticGroup": "Measurement and Numerals",
+    "feminine": "πολλή",
+    "neuter": "πολύ"
+  },
+  {
+    "rank": 31,
+    "headword": "περί",
+    "citation": "περί",
+    "pos": "indeclinable",
+    "dccClass": "preposition",
+    "gloss": "around, about; concerning (+gen.)",
+    "semanticGroup": "Direction"
+  },
+  {
+    "rank": 32,
+    "headword": "μή",
+    "citation": "μή",
+    "pos": "indeclinable",
+    "dccClass": "conjunction: subordinating",
+    "gloss": "not (marks the negative as subjective or conditional); εἰ μή if not, except",
+    "semanticGroup": "Conjunctions/Adverbs"
+  },
+  {
+    "rank": 33,
+    "headword": "ὅστις",
+    "citation": "ὅστις ἥτις ὅ τι",
+    "pos": "pronoun",
+    "dccClass": "pronoun",
+    "gloss": "anyone who, anything which; (in indir. quest.) who, which, what",
+    "semanticGroup": "Pronouns/Interrogatives"
+  },
+  {
+    "rank": 34,
+    "headword": "ἄν",
+    "citation": "ἄν",
+    "pos": "indeclinable",
+    "dccClass": "adverb",
+    "gloss": "[marks verbs as potential (with optative), or generalizing (with subjunctive)]",
+    "semanticGroup": "Particles"
+  },
+  {
+    "rank": 35,
+    "headword": "σύ",
+    "citation": "σύ, σοῦ, (pl.) ὑμεῖς, ὑμῶν",
+    "pos": "pronoun",
+    "dccClass": "pronoun",
+    "gloss": "you",
+    "semanticGroup": "Pronouns/Interrogatives"
+  },
+  {
+    "rank": 36,
+    "headword": "ἀνά",
+    "citation": "ἀνά",
+    "pos": "indeclinable",
+    "dccClass": "preposition",
+    "gloss": "up, on; throughout",
+    "semanticGroup": "Direction"
+  },
+  {
+    "rank": 37,
+    "headword": "ὅτι",
+    "citation": "ὅτι",
+    "pos": "indeclinable",
+    "dccClass": "conjunction: subordinating",
+    "gloss": "because, that; (with superl.) as...as possible",
+    "semanticGroup": "Conjunctions/Adverbs"
+  },
+  {
+    "rank": 38,
+    "headword": "εἰ",
+    "citation": "εἰ",
+    "pos": "indeclinable",
+    "dccClass": "conjunction: subordinating",
+    "gloss": "if (+indic. or opt.); εἴπερ if indeed",
+    "semanticGroup": "Conjunctions/Adverbs"
+  },
+  {
+    "rank": 39,
+    "headword": "ἄλλος",
+    "citation": "ἄλλος ἄλλη ἄλλο",
+    "pos": "adjective",
+    "dccClass": "adjective: 1st and 2nd declension",
+    "gloss": "other, another",
+    "semanticGroup": "Pronouns/Interrogatives",
+    "feminine": "ἄλλη",
+    "neuter": "ἄλλο"
+  },
+  {
+    "rank": 40,
+    "headword": "ἀπό",
+    "citation": "ἀπό",
+    "pos": "indeclinable",
+    "dccClass": "preposition",
+    "gloss": "from (+gen.)",
+    "semanticGroup": "Direction"
+  },
+  {
+    "rank": 41,
+    "headword": "φημί",
+    "citation": "φημί, φήσω, impf. ἔφην",
+    "pos": "verb",
+    "dccClass": "verb: -μι",
+    "gloss": "say, assert, declare; οὐ φημί deny, refuse, say that...not",
+    "semanticGroup": "Writing and Talking",
+    "principalParts": [
+      "φημί",
+      "φήσω"
+    ]
+  },
+  {
+    "rank": 42,
+    "headword": "ὑπό",
+    "citation": "ὑπό",
+    "pos": "indeclinable",
+    "dccClass": "preposition",
+    "gloss": "under (+gen., dat.); by (+gen. of personal agent); down under (+acc.)",
+    "semanticGroup": "Direction"
+  },
+  {
+    "rank": 43,
+    "headword": "ποιέω",
+    "citation": "ποιέω, ποιήσω, ἐποίησα, πεποίηκα, πεποίημαι, ἐποιήθην",
+    "pos": "verb",
+    "dccClass": "verb: contracted",
+    "gloss": "make, produce, cause, do; (mid.) consider, reckon",
+    "semanticGroup": "Work and Leisure",
+    "principalParts": [
+      "ποιέω",
+      "ποιήσω",
+      "ἐποίησα",
+      "πεποίηκα",
+      "πεποίημαι",
+      "ἐποιήθην"
+    ]
+  },
+  {
+    "rank": 44,
+    "headword": "οὖν",
+    "citation": "οὖν",
+    "pos": "indeclinable",
+    "dccClass": "adverb",
+    "gloss": "therefore, accordingly; at any rate",
+    "semanticGroup": "Particles"
+  },
+  {
+    "rank": 45,
+    "headword": "λόγος",
+    "citation": "λόγος λόγου, ὁ",
+    "pos": "noun",
+    "dccClass": "noun: 2nd declension",
+    "gloss": "word, speech, discourse; thought, reason, account",
+    "semanticGroup": "Writing and Talking",
+    "gender": "Masc",
+    "article": "ὁ",
+    "genitive": "λόγου"
+  },
+  {
+    "rank": 46,
+    "headword": "παρά",
+    "citation": "παρά",
+    "pos": "indeclinable",
+    "dccClass": "preposition",
+    "gloss": "from (+gen.); beside (+dat.); to, to the side of, contrary to (+acc.)",
+    "semanticGroup": "Direction"
+  },
+  {
+    "rank": 47,
+    "headword": "οὕτως",
+    "citation": "οὕτως",
+    "pos": "indeclinable",
+    "dccClass": "adverb",
+    "gloss": "in this way",
+    "semanticGroup": "Conjunctions/Adverbs"
+  },
+  {
+    "rank": 48,
+    "headword": "πρότερος",
+    "citation": "πρότερος προτέρα πρότερον",
+    "pos": "adjective",
+    "dccClass": "adjective: 1st and 2nd declension",
+    "gloss": "before, earlier; τὸ πρότερον previously, before",
+    "semanticGroup": "Time",
+    "feminine": "προτέρα",
+    "neuter": "πρότερον"
+  },
+  {
+    "rank": 49,
+    "headword": "θεός",
+    "citation": "θεός θεοῦ, ὁ/ἡ",
+    "pos": "noun",
+    "dccClass": "noun: 2nd declension",
+    "gloss": "god, goddess",
+    "semanticGroup": "Religion",
+    "gender": "Masc/Fem",
+    "article": "ὁ/ἡ",
+    "genitive": "θεοῦ"
+  },
+  {
+    "rank": 50,
+    "headword": "μετά",
+    "citation": "μετά",
+    "pos": "indeclinable",
+    "dccClass": "preposition",
+    "gloss": "with (+gen.); after (+acc.)",
+    "semanticGroup": "Prepositions without Direction"
+  },
+  {
+    "rank": 51,
+    "headword": "ἑαυτοῦ",
+    "citation": "ἑαυτοῦ ἑαυτῆς ἑαυτοῦ",
+    "pos": "pronoun",
+    "dccClass": "pronoun",
+    "gloss": "him- her- itself (reflexive pron.)",
+    "semanticGroup": "Pronouns/Interrogatives"
+  },
+  {
+    "rank": 52,
+    "headword": "μέγας",
+    "citation": "μέγας μεγάλη μέγα",
+    "pos": "adjective",
+    "dccClass": "adjective: 1st and 2nd declension",
+    "gloss": "big, great, powerful",
+    "semanticGroup": "Measurement and Numerals",
+    "feminine": "μεγάλη",
+    "neuter": "μέγα"
+  },
+  {
+    "rank": 53,
+    "headword": "οὐδέ",
+    "citation": "οὐδέ",
+    "pos": "indeclinable",
+    "dccClass": "conjunction: coordinating",
+    "gloss": "and not, but not, nor; οὐδέ...οὐδέ not even...nor yet",
+    "semanticGroup": "Conjunctions/Adverbs"
+  },
+  {
+    "rank": 54,
+    "headword": "ἐκεῖνος",
+    "citation": "ἐκεῖνος ἐκείνη ἐκεῖνον",
+    "pos": "pronoun",
+    "dccClass": "pronoun",
+    "gloss": "that person or thing; ἐκεῖνος…οὗτος the former…the latter",
+    "semanticGroup": "Pronouns/Interrogatives"
+  },
+  {
+    "rank": 55,
+    "headword": "τοιοῦτος",
+    "citation": "τοιοῦτος τοιαύτη τοιοῦτο",
+    "pos": "adjective",
+    "dccClass": "adjective: 1st and 2nd declension",
+    "gloss": "such, of such a sort",
+    "semanticGroup": "Pronouns/Interrogatives",
+    "feminine": "τοιαύτη",
+    "neuter": "τοιοῦτο"
+  },
+  {
+    "rank": 56,
+    "headword": "οὐδείς",
+    "citation": "οὐδείς οὐδεμία οὐδέν",
+    "pos": "pronoun",
+    "dccClass": "pronoun",
+    "gloss": "no one, nothing",
+    "semanticGroup": "Pronouns/Interrogatives"
+  },
+  {
+    "rank": 57,
+    "headword": "εἶπον",
+    "citation": "εἶπον",
+    "pos": "verb",
+    "dccClass": "verb: irregular",
+    "gloss": "I said, I spoke, 2 aor. → λέγω, φημί",
+    "semanticGroup": "Writing and Talking",
+    "principalParts": [
+      "εἶπον"
+    ]
+  },
+  {
+    "rank": 58,
+    "headword": "ἀγαθός",
+    "citation": "ἀγαθός –ή –όν",
+    "pos": "adjective",
+    "dccClass": "adjective: 1st and 2nd declension",
+    "gloss": "good, virtuous, brave, noble",
+    "semanticGroup": "Ethics and Morals",
+    "feminine": "ἀγαθή",
+    "neuter": "ἀγαθόν"
+  },
+  {
+    "rank": 59,
+    "headword": "γε",
+    "citation": "γε",
+    "pos": "indeclinable",
+    "dccClass": "adverb",
+    "gloss": "(enclitic) indeed; at least, at any rate",
+    "semanticGroup": "Particles"
+  },
+  {
+    "rank": 60,
+    "headword": "δή",
+    "citation": "δή",
+    "pos": "indeclinable",
+    "dccClass": "adverb",
+    "gloss": "surely, really, now, in fact, indeed (gives greater exactness)",
+    "semanticGroup": "Particles"
+  },
+  {
+    "rank": 61,
+    "headword": "πόλις",
+    "citation": "πόλις πόλεως, ἡ",
+    "pos": "noun",
+    "dccClass": "noun: 3rd declension ι-stem",
+    "gloss": "city, city-state",
+    "semanticGroup": "Government and Society",
+    "gender": "Fem",
+    "article": "ἡ",
+    "genitive": "πόλεως"
+  },
+  {
+    "rank": 62,
+    "headword": "εἷς",
+    "citation": "εἷς μία ἕν",
+    "pos": "adjective",
+    "dccClass": "adjective: numeral",
+    "gloss": "one",
+    "semanticGroup": "Measurements and Numerals",
+    "feminine": "μία",
+    "neuter": "ἕν"
+  },
+  {
+    "rank": 63,
+    "headword": "ἵημι",
+    "citation": "ἵημι, ἥσω, ἧκα, -εἷκα, εἷμαι, -εἵθην",
+    "pos": "verb",
+    "dccClass": "verb: -μι",
+    "gloss": "put in motion, let go, shoot; (mid.) hasten, rush",
+    "semanticGroup": "Work and Leisure",
+    "principalParts": [
+      "ἵημι",
+      "ἥσω",
+      "ἧκα",
+      "εἷκα",
+      "εἷμαι",
+      "εἵθην"
+    ]
+  },
+  {
+    "rank": 64,
+    "headword": "δέω",
+    "citation": "δέω, δεήσω, ἐδέησα, δεδέηκα, δεδέημαι, ἐδεήθην",
+    "pos": "verb",
+    "dccClass": "verb: contracted",
+    "gloss": "lack, miss, stand in need of (+gen.)",
+    "semanticGroup": "Taking and Giving",
+    "principalParts": [
+      "δέω",
+      "δεήσω",
+      "ἐδέησα",
+      "δεδέηκα",
+      "δεδέημαι",
+      "ἐδεήθην"
+    ]
+  },
+  {
+    "rank": 65,
+    "headword": "ἄνθρωπος",
+    "citation": "ἄνθρωπος –ου, ὁ/ἡ",
+    "pos": "noun",
+    "dccClass": "noun: 2nd declension",
+    "gloss": "human being",
+    "semanticGroup": "Humanity and Being",
+    "gender": "Masc/Fem",
+    "article": "ὁ/ἡ",
+    "genitive": "ἀνθρώπου"
+  },
+  {
+    "rank": 66,
+    "headword": "ὁράω",
+    "citation": "ὁράω, ὄψομαι, 2 aor. εἶδον, ἑόρακα and ἑώρακα, ὤφθην, impf. ἑώρων",
+    "pos": "verb",
+    "dccClass": "verb: contracted",
+    "gloss": "see, look (to)",
+    "semanticGroup": "The Senses and Feelings",
+    "principalParts": [
+      "ὁράω",
+      "ὄψομαι",
+      "εἶδον",
+      "ἑόρακα",
+      "ὤφθην"
+    ]
+  },
+  {
+    "rank": 67,
+    "headword": "μόνος",
+    "citation": "μόνος μόνη μόνον",
+    "pos": "adjective",
+    "dccClass": "adjective: 1st and 2nd declension",
+    "gloss": "alone, single",
+    "semanticGroup": "Measurement and Numerals",
+    "feminine": "μόνη",
+    "neuter": "μόνον"
+  },
+  {
+    "rank": 68,
+    "headword": "οὔτε",
+    "citation": "οὔτε...οὔτε",
+    "pos": "indeclinable",
+    "dccClass": "conjunction: coordinating",
+    "gloss": "neither...nor",
+    "semanticGroup": "Conjunctions/Adverbs"
+  },
+  {
+    "rank": 69,
+    "headword": "οἷος",
+    "citation": "οἷος οἵα οἷον",
+    "pos": "adjective",
+    "dccClass": "adjective: 1st and 2nd declension",
+    "gloss": "such as, of what sort, like, (exclam.) what a!, how! ; οἷός τε (+infin.) fit or able to; οἷόν τε (+infin.) it is possible to",
+    "semanticGroup": "Pronouns/Interrogatives",
+    "feminine": "οἵα",
+    "neuter": "οἷον"
+  },
+  {
+    "rank": 70,
+    "headword": "λαμβάνω",
+    "citation": "λαμβάνω, λήψομαι, ἔλαβον, εἴληφα, εἴλημμαι, ἐλήφθην",
+    "pos": "verb",
+    "dccClass": "verb: -ω liquid stem",
+    "gloss": "take, grasp, seize; receive, get",
+    "semanticGroup": "Taking and Giving",
+    "principalParts": [
+      "λαμβάνω",
+      "λήψομαι",
+      "ἔλαβον",
+      "εἴληφα",
+      "εἴλημμαι",
+      "ἐλήφθην"
+    ]
+  },
+  {
+    "rank": 71,
+    "headword": "δοκέω",
+    "citation": "δοκέω, δόξω, ἔδοξα",
+    "pos": "verb",
+    "dccClass": "verb: -ω palatal stem",
+    "gloss": "think, suppose, imagine (+acc. and infin.); seem, seem good; (impers.) δοκεῖ μοι it seems to me",
+    "semanticGroup": "The Mind, Perceiving and Learning",
+    "principalParts": [
+      "δοκέω",
+      "δόξω",
+      "ἔδοξα"
+    ]
+  },
+  {
+    "rank": 72,
+    "headword": "ἕτερος",
+    "citation": "ἕτερος ἑτέρα ἕτερον",
+    "pos": "adjective",
+    "dccClass": "adjective: 1st and 2nd declension",
+    "gloss": "the other (of two); other, another",
+    "semanticGroup": "Pronouns/Interrogatives",
+    "feminine": "ἑτέρα",
+    "neuter": "ἕτερον"
+  },
+  {
+    "rank": 73,
+    "headword": "κακός",
+    "citation": "κακός –ή –όν",
+    "pos": "adjective",
+    "dccClass": "adjective: 1st and 2nd declension",
+    "gloss": "bad, wicked, cowardly",
+    "semanticGroup": "Characteristics",
+    "feminine": "κακή",
+    "neuter": "κακόν"
+  },
+  {
+    "rank": 74,
+    "headword": "ἀνήρ",
+    "citation": "ἀνήρ ἀνδρός, ὁ",
+    "pos": "noun",
+    "dccClass": "noun: 3rd declension irregular",
+    "gloss": "man, husband",
+    "semanticGroup": "Humanity and Being",
+    "gender": "Masc",
+    "article": "ὁ",
+    "genitive": "ἀνδρός"
+  },
+  {
+    "rank": 75,
+    "headword": "ἐπεί",
+    "citation": "ἐπεί",
+    "pos": "indeclinable",
+    "dccClass": "conjunction: subordinating",
+    "gloss": "after, since, when",
+    "semanticGroup": "Time"
+  },
+  {
+    "rank": 76,
+    "headword": "ὅσος",
+    "citation": "ὅσος ὅση ὅσον",
+    "pos": "adjective",
+    "dccClass": "adjective: 1st and 2nd declension",
+    "gloss": "however much; as great as; (in pl.) as many as; ὅσον (adv.) as much as",
+    "semanticGroup": "Pronouns/Interrogatives",
+    "feminine": "ὅση",
+    "neuter": "ὅσον"
+  },
+  {
+    "rank": 77,
+    "headword": "καλέω",
+    "citation": "καλέω, καλῶ, ἐκάλεσα, κέκληκα, κέκλημαι, ἐκλήθην",
+    "pos": "verb",
+    "dccClass": "verb: contracted",
+    "gloss": "call, summon",
+    "semanticGroup": "Writing and Talking",
+    "principalParts": [
+      "καλέω",
+      "καλῶ",
+      "ἐκάλεσα",
+      "κέκληκα",
+      "κέκλημαι",
+      "ἐκλήθην"
+    ]
+  },
+  {
+    "rank": 78,
+    "headword": "σῶμα",
+    "citation": "σῶμα σώματος, τό",
+    "pos": "noun",
+    "dccClass": "noun: 3rd declension consonant stem",
+    "gloss": "body",
+    "semanticGroup": "Body Parts",
+    "gender": "Neut",
+    "article": "τό",
+    "genitive": "σώματος"
+  },
+  {
+    "rank": 79,
+    "headword": "δεῖ",
+    "citation": "δεῖ, δεήσει, impf. ἔδει",
+    "pos": "verb",
+    "dccClass": "verb: impersonal",
+    "gloss": "it is necessary, one must, one ought (+acc. and infin.)",
+    "semanticGroup": "Ethics and Morals",
+    "principalParts": [
+      "δεῖ",
+      "δεήσει"
+    ]
+  },
+  {
+    "rank": 80,
+    "headword": "ὥσπερ",
+    "citation": "ὥσπερ",
+    "pos": "indeclinable",
+    "dccClass": "conjunction: subordinating",
+    "gloss": "just as, as if",
+    "semanticGroup": "Conjunctions/Adverbs"
+  },
+  {
+    "rank": 81,
+    "headword": "δίδωμι",
+    "citation": "δίδωμι, δώσω, ἔδωκα, δέδωκα, δέδομαι, ἐδόθην",
+    "pos": "verb",
+    "dccClass": "verb: -μι",
+    "gloss": "give, grant, offer",
+    "semanticGroup": "Taking and Giving",
+    "principalParts": [
+      "δίδωμι",
+      "δώσω",
+      "ἔδωκα",
+      "δέδωκα",
+      "δέδομαι",
+      "ἐδόθην"
+    ]
+  },
+  {
+    "rank": 82,
+    "headword": "ἔτι",
+    "citation": "ἔτι",
+    "pos": "indeclinable",
+    "dccClass": "adverb",
+    "gloss": "still, yet",
+    "semanticGroup": "Time"
+  },
+  {
+    "rank": 83,
+    "headword": "φύσις",
+    "citation": "φύσις φύσεως, ἡ",
+    "pos": "noun",
+    "dccClass": "noun: 3rd declension ι-stem",
+    "gloss": "nature; (of the mind) one’s nature or disposition; regular order of nature",
+    "semanticGroup": "World Order",
+    "gender": "Fem",
+    "article": "ἡ",
+    "genitive": "φύσεως"
+  },
+  {
+    "rank": 84,
+    "headword": "μικρός",
+    "citation": "μικρός –ά –όν",
+    "pos": "adjective",
+    "dccClass": "adjective: 1st and 2nd declension",
+    "gloss": "small, little, short",
+    "semanticGroup": "Measurement and Numerals",
+    "feminine": "μικρά",
+    "neuter": "μικρόν"
+  },
+  {
+    "rank": 85,
+    "headword": "δύναμαι",
+    "citation": "δύναμαι, δυνήσομαι, ἐδυνήθην, δεδύνημαι",
+    "pos": "verb",
+    "dccClass": "verb: impersonal",
+    "gloss": "(+infin.) to be able (to), be strong enough (to)",
+    "semanticGroup": "Work and Leisure",
+    "principalParts": [
+      "δύναμαι",
+      "δυνήσομαι",
+      "ἐδυνήθην",
+      "δεδύνημαι"
+    ]
+  },
+  {
+    "rank": 86,
+    "headword": "ὥστε",
+    "citation": "ὥστε",
+    "pos": "indeclinable",
+    "dccClass": "conjunction: subordinating",
+    "gloss": "(introducing natural or actual result clause) so as, so that, (with the result) that",
+    "semanticGroup": "Conjunctions/Adverbs"
+  },
+  {
+    "rank": 87,
+    "headword": "ἀρχή",
+    "citation": "ἀρχή ἀρχῆς, ἡ",
+    "pos": "noun",
+    "dccClass": "noun: 1st declension",
+    "gloss": "beginning, origin; rule, empire, realm; magistracy",
+    "semanticGroup": "Time",
+    "gender": "Fem",
+    "article": "ἡ",
+    "genitive": "ἀρχῆς"
+  },
+  {
+    "rank": 88,
+    "headword": "ἕκαστος",
+    "citation": "ἕκαστος ἑκάστη ἕκαστον",
+    "pos": "pronoun",
+    "dccClass": "pronoun",
+    "gloss": "each (of several)",
+    "semanticGroup": "Pronouns/Interrogatives"
+  },
+  {
+    "rank": 89,
+    "headword": "ἡμέρα",
+    "citation": "ἡμέρα ἡμέρας, ἡ",
+    "pos": "noun",
+    "dccClass": "noun: 1st declension",
+    "gloss": "day",
+    "semanticGroup": "World Order",
+    "gender": "Fem",
+    "article": "ἡ",
+    "genitive": "ἡμέρας"
+  },
+  {
+    "rank": 90,
+    "headword": "φύω",
+    "citation": "φύω, φύσω, ἔφυσα",
+    "pos": "verb",
+    "dccClass": "verb: -ω vowel stem",
+    "gloss": "bring forth, produce, beget; 2 aor. ἔφυν grew, pf. πέφυκα be by nature",
+    "semanticGroup": "World Order",
+    "principalParts": [
+      "φύω",
+      "φύσω",
+      "ἔφυσα"
+    ]
+  },
+  {
+    "rank": 91,
+    "headword": "ἅπας",
+    "citation": "ἅπας ἅπασα ἅπαν",
+    "pos": "adjective",
+    "dccClass": "noun: 3rd declension irregular",
+    "gloss": "all together",
+    "semanticGroup": "Measurements and Numerals",
+    "feminine": "ἅπασα",
+    "neuter": "ἅπαν"
+  },
+  {
+    "rank": 92,
+    "headword": "ὅμοιος",
+    "citation": "ὅμοιος ὁμοία ὅμοιον",
+    "pos": "adjective",
+    "dccClass": "adjective: 1st and 2nd declension",
+    "gloss": "like, resembling (+dat.)",
+    "semanticGroup": "Characteristics",
+    "feminine": "ὁμοία",
+    "neuter": "ὅμοιον"
+  },
+  {
+    "rank": 93,
+    "headword": "νῦν",
+    "citation": "νῦν, νυνί",
+    "pos": "indeclinable",
+    "dccClass": "adverb",
+    "gloss": "now",
+    "semanticGroup": "Time"
+  },
+  {
+    "rank": 94,
+    "headword": "γῆ",
+    "citation": "γῆ γῆς, ἡ",
+    "pos": "noun",
+    "dccClass": "noun: 1st declension",
+    "gloss": "earth",
+    "semanticGroup": "Earth",
+    "gender": "Fem",
+    "article": "ἡ",
+    "genitive": "γῆς"
+  },
+  {
+    "rank": 95,
+    "headword": "δύναμις",
+    "citation": "δύναμις δυνάμεως, ἡ",
+    "pos": "noun",
+    "dccClass": "noun: 3rd declension ι-stem",
+    "gloss": "power, strength, ability",
+    "semanticGroup": "War and Peace",
+    "gender": "Fem",
+    "article": "ἡ",
+    "genitive": "δυνάμεως"
+  },
+  {
+    "rank": 96,
+    "headword": "καλός",
+    "citation": "καλός –ή –όν",
+    "pos": "adjective",
+    "dccClass": "adjective: 1st and 2nd declension",
+    "gloss": "beautiful, noble, honorable",
+    "semanticGroup": "Characteristics",
+    "feminine": "καλή",
+    "neuter": "καλόν"
+  },
+  {
+    "rank": 97,
+    "headword": "κύριος",
+    "citation": "κύριος κυρίου, ὁ",
+    "pos": "noun",
+    "dccClass": "noun: 2nd declension",
+    "gloss": "lord, master",
+    "semanticGroup": "Government and Society",
+    "gender": "Masc",
+    "article": "ὁ",
+    "genitive": "κυρίου"
+  },
+  {
+    "rank": 98,
+    "headword": "μᾶλλον",
+    "citation": "μᾶλλον",
+    "pos": "indeclinable",
+    "dccClass": "adverb",
+    "gloss": "more, rather; μᾶλλον...ἤ rather than",
+    "semanticGroup": "Conjunctions/Adverbs"
+  },
+  {
+    "rank": 99,
+    "headword": "ὅδε",
+    "citation": "ὅδε ἥδε τόδε",
+    "pos": "pronoun",
+    "dccClass": "pronoun",
+    "gloss": "this",
+    "semanticGroup": "Pronouns/Interrogatives"
+  },
+  {
+    "rank": 100,
+    "headword": "ὅλος",
+    "citation": "ὅλος ὅλη ὅλον",
+    "pos": "adjective",
+    "dccClass": "adjective: 1st and 2nd declension",
+    "gloss": "whole, entire, complete",
+    "semanticGroup": "Measurement and Numerals",
+    "feminine": "ὅλη",
+    "neuter": "ὅλον"
+  },
+  {
+    "rank": 101,
+    "headword": "μέρος",
+    "citation": "μέρος μέρους, τό",
+    "pos": "noun",
+    "dccClass": "noun: 3rd declension σ-stem",
+    "gloss": "part, share",
+    "semanticGroup": "Measurement and Numerals",
+    "gender": "Neut",
+    "article": "τό",
+    "genitive": "μέρους"
+  },
+  {
+    "rank": 103,
+    "headword": "ἐμός",
+    "citation": "ἐμός ἐμή ἐμόν",
+    "pos": "adjective",
+    "dccClass": "adjective: 1st and 2nd declension",
+    "gloss": "my, mine",
+    "semanticGroup": "Pronouns/Interrogatives",
+    "feminine": "ἐμή",
+    "neuter": "ἐμόν"
+  },
+  {
+    "rank": 104,
+    "headword": "χράομαι",
+    "citation": "χράομαι, χρήσομαι, ἐχρησάμην, κέχρημαι, ἐχρήσθην",
+    "pos": "verb",
+    "dccClass": "verb: deponent",
+    "gloss": "use, experience, suffer (+dat.); treat someone in a certain way (+dat. and adv.)",
+    "semanticGroup": "Government and Society",
+    "principalParts": [
+      "χράομαι",
+      "χρήσομαι",
+      "ἐχρησάμην",
+      "κέχρημαι",
+      "ἐχρήσθην"
+    ]
+  },
+  {
+    "rank": 105,
+    "headword": "δύο",
+    "citation": "δύο",
+    "pos": "adjective",
+    "dccClass": "adjective: numeral",
+    "gloss": "two",
+    "semanticGroup": "Measurements and Numerals"
+  },
+  {
+    "rank": 106,
+    "headword": "χρόνος",
+    "citation": "χρόνος χρόνου, ὁ",
+    "pos": "noun",
+    "dccClass": "noun: 2nd declension",
+    "gloss": "time",
+    "semanticGroup": "Time",
+    "gender": "Masc",
+    "article": "ὁ",
+    "genitive": "χρόνου"
+  },
+  {
+    "rank": 107,
+    "headword": "ἴσος",
+    "citation": "ἴσος ἴση ἴσον",
+    "pos": "adjective",
+    "dccClass": "adjective: 1st and 2nd declension",
+    "gloss": "equal, the same as (+dat.)",
+    "semanticGroup": "Measurement and Numerals",
+    "feminine": "ἴση",
+    "neuter": "ἴσον"
+  },
+  {
+    "rank": 108,
+    "headword": "ὅταν",
+    "citation": "ὅταν (ὅτε-ἄν)",
+    "pos": "indeclinable",
+    "dccClass": "conjunction: subordinating",
+    "gloss": "whenever (+subj.)",
+    "semanticGroup": "Conjunctions/Adverbs"
+  },
+  {
+    "rank": 109,
+    "headword": "μόνον",
+    "citation": "μόνον",
+    "pos": "indeclinable",
+    "dccClass": "adverb",
+    "gloss": "only",
+    "semanticGroup": "Conjunctions/Adverbs"
+  },
+  {
+    "rank": 110,
+    "headword": "οἶδα",
+    "citation": "οἶδα, infin. εἰδέναι, imper. ἴσθι, plupf. used as impf. ᾔδειν",
+    "pos": "verb",
+    "dccClass": "verb: irregular",
+    "gloss": "to know (pf. in pres. sense); to know how to (+infin.)",
+    "semanticGroup": "The Mind, Perceiving and Learning",
+    "principalParts": [
+      "οἶδα"
+    ]
+  },
+  {
+    "rank": 111,
+    "headword": "βασιλεύς",
+    "citation": "βασιλεύς βασιλέως, ὁ",
+    "pos": "noun",
+    "dccClass": "noun: 3rd declension -εύς, -έως",
+    "gloss": "king",
+    "semanticGroup": "Government and Society",
+    "gender": "Masc",
+    "article": "ὁ",
+    "genitive": "βασιλέως"
+  },
+  {
+    "rank": 112,
+    "headword": "ὦ",
+    "citation": "ὦ",
+    "pos": "indeclinable",
+    "dccClass": "interjection",
+    "gloss": "oh! (unemphatic when with the vocative)",
+    "semanticGroup": "Particles"
+  },
+  {
+    "rank": 113,
+    "headword": "βούλομαι",
+    "citation": "βούλομαι, βουλήσομαι, βεβούλημαι, ἐβουλήθην",
+    "pos": "verb",
+    "dccClass": "verb: deponent",
+    "gloss": "(+infin.) will, wish (to); be willing (to); ὁ βουλόμενος anyone who likes",
+    "semanticGroup": "The Senses and Feelings",
+    "principalParts": [
+      "βούλομαι",
+      "βουλήσομαι",
+      "βεβούλημαι",
+      "ἐβουλήθην"
+    ]
+  },
+  {
+    "rank": 114,
+    "headword": "φαίνω",
+    "citation": "φαίνω, φανῶ, ἔφηνα, πέφηνα, πέφασμαι, ἐφάνην",
+    "pos": "verb",
+    "dccClass": "verb: -ω liquid stem",
+    "gloss": "bring to light, make appear, make clear; (pass.) come to light, be seen, appear, appear to be (+ptc. or infin.)",
+    "semanticGroup": "Showing and Finding",
+    "principalParts": [
+      "φαίνω",
+      "φανῶ",
+      "ἔφηνα",
+      "πέφηνα",
+      "πέφασμαι",
+      "ἐφάνην"
+    ]
+  },
+  {
+    "rank": 115,
+    "headword": "γράφω",
+    "citation": "γράφω, γράψω, ἔγραψα, γέγραφα, γέγραμμαι, ἐγράφην",
+    "pos": "verb",
+    "dccClass": "verb: -ω labial stem",
+    "gloss": "write",
+    "semanticGroup": "Writing and Talking",
+    "principalParts": [
+      "γράφω",
+      "γράψω",
+      "ἔγραψα",
+      "γέγραφα",
+      "γέγραμμαι",
+      "ἐγράφην"
+    ]
+  },
+  {
+    "rank": 116,
+    "headword": "φέρω",
+    "citation": "φέρω, οἴσω, 1 aor. ἤνεγκα, 2 aor. ἤνεγκον, ἐνήνοχα, ἐνήνεγμαι, ἠνέχθην",
+    "pos": "verb",
+    "dccClass": "verb: irregular",
+    "gloss": "carry, bring, fetch; carry off or away; φέρε come now, well",
+    "semanticGroup": "Work and Leisure",
+    "principalParts": [
+      "φέρω",
+      "οἴσω",
+      "ἤνεγκα",
+      "ἤνεγκον",
+      "ἐνήνοχα",
+      "ἐνήνεγμαι"
+    ]
+  },
+  {
+    "rank": 117,
+    "headword": "ψυχή",
+    "citation": "ψυχή ψυχῆς, ἡ",
+    "pos": "noun",
+    "dccClass": "noun: 1st declension",
+    "gloss": "breath, life, soul",
+    "semanticGroup": "Humanity and Being",
+    "gender": "Fem",
+    "article": "ἡ",
+    "genitive": "ψυχῆς"
+  },
+  {
+    "rank": 118,
+    "headword": "μηδείς",
+    "citation": "μηδείς μηδεμία μηδέν",
+    "pos": "pronoun",
+    "dccClass": "pronoun",
+    "gloss": "no one, nothing",
+    "semanticGroup": "Pronouns/Interrogatives"
+  },
+  {
+    "rank": 119,
+    "headword": "αἴτιος",
+    "citation": "αἴτιος αἰτία αἴτιον",
+    "pos": "adjective",
+    "dccClass": "adjective: 1st and 2nd declension",
+    "gloss": "responsible, guilty",
+    "semanticGroup": "Law and Judgment",
+    "feminine": "αἰτία",
+    "neuter": "αἴτιον"
+  },
+  {
+    "rank": 120,
+    "headword": "πάλιν",
+    "citation": "πάλιν",
+    "pos": "indeclinable",
+    "dccClass": "adverb",
+    "gloss": "back, backwards; again",
+    "semanticGroup": "Direction"
+  },
+  {
+    "rank": 121,
+    "headword": "μάλιστα",
+    "citation": "μάλιστα",
+    "pos": "indeclinable",
+    "dccClass": "adverb",
+    "gloss": "most, most of all; (in replies) certainly",
+    "semanticGroup": "Conjunctions/Adverbs"
+  },
+  {
+    "rank": 122,
+    "headword": "ὑπάρχω",
+    "citation": "ὑπάρχω, ὑπάρξω, ὑπῆρξα, ὑπῆργμαι, ὑπήρχθην",
+    "pos": "verb",
+    "dccClass": "verb: -ω palatal stem",
+    "gloss": "exist, be, belong to; τὰ ὑπάρχοντα existing circumstances",
+    "semanticGroup": "Humanity and Being",
+    "principalParts": [
+      "ὑπάρχω",
+      "ὑπάρξω",
+      "ὑπῆρξα",
+      "ὑπῆργμαι",
+      "ὑπήρχθην"
+    ]
+  },
+  {
+    "rank": 123,
+    "headword": "ἄρχω",
+    "citation": "ἄρχω, ἄρξω, ἦρξα, ἦργμαι, ἤρχθην",
+    "pos": "verb",
+    "dccClass": "verb: -ω palatal stem",
+    "gloss": "begin (+gen.); lead, rule, govern (+gen.)",
+    "semanticGroup": "Time",
+    "principalParts": [
+      "ἄρχω",
+      "ἄρξω",
+      "ἦρξα",
+      "ἦργμαι",
+      "ἤρχθην"
+    ]
+  },
+  {
+    "rank": 124,
+    "headword": "γυνή",
+    "citation": "γυνή γυναικός, ἡ",
+    "pos": "noun",
+    "dccClass": "noun: 3rd declension irregular",
+    "gloss": "woman, wife",
+    "semanticGroup": "Humanity and Being",
+    "gender": "Fem",
+    "article": "ἡ",
+    "genitive": "γυναικός"
+  },
+  {
+    "rank": 125,
+    "headword": "ποτε",
+    "citation": "ποτε (enclitic)",
+    "pos": "indeclinable",
+    "dccClass": "adverb",
+    "gloss": "at some time, ever, in the world",
+    "semanticGroup": "Time"
+  },
+  {
+    "rank": 126,
+    "headword": "ἵνα",
+    "citation": "ἵνα",
+    "pos": "indeclinable",
+    "dccClass": "conjunction: subordinating",
+    "gloss": "in order that (conj. +subj. or opt.); where (rel. adv. +indic.)",
+    "semanticGroup": "Conjunctions/Adverbs"
+  },
+  {
+    "rank": 127,
+    "headword": "ὄνομα",
+    "citation": "ὄνομα ὀνόματος, τό",
+    "pos": "noun",
+    "dccClass": "noun: 3rd declension consonant stem",
+    "gloss": "name; fame",
+    "semanticGroup": "Writing and Talking",
+    "gender": "Neut",
+    "article": "τό",
+    "genitive": "ὀνόματος"
+  },
+  {
+    "rank": 128,
+    "headword": "ὑπέρ",
+    "citation": "ὑπέρ",
+    "pos": "indeclinable",
+    "dccClass": "preposition",
+    "gloss": "for (+gen), beyond (+acc.)",
+    "semanticGroup": "Prepositions without Direction"
+  },
+  {
+    "rank": 129,
+    "headword": "ἤδη",
+    "citation": "ἤδη",
+    "pos": "indeclinable",
+    "dccClass": "adverb",
+    "gloss": "already, now (of the immediate past); presently (of the immediate future)",
+    "semanticGroup": "Time"
+  },
+  {
+    "rank": 130,
+    "headword": "πατήρ",
+    "citation": "πατήρ πατρός, ὁ",
+    "pos": "noun",
+    "dccClass": "noun: 3rd declension irregular",
+    "gloss": "father",
+    "semanticGroup": "Family and Friendship and the Home",
+    "gender": "Masc",
+    "article": "ὁ",
+    "genitive": "πατρός"
+  },
+  {
+    "rank": 131,
+    "headword": "ἀκούω",
+    "citation": "ἀκούω, ἀκούσομαι, ἤκουσα, ἀκήκοα, plup. ἠκηκόη or ἀκηκόη, ἠκούσθην",
+    "pos": "verb",
+    "dccClass": "verb: -ω vowel stem",
+    "gloss": "listen (to), hear (of)",
+    "semanticGroup": "The Senses and Feelings",
+    "principalParts": [
+      "ἀκούω",
+      "ἀκούσομαι",
+      "ἤκουσα",
+      "ἀκήκοα",
+      "ἠκούσθην"
+    ]
+  },
+  {
+    "rank": 132,
+    "headword": "γένος",
+    "citation": "γένος γένους, τό",
+    "pos": "noun",
+    "dccClass": "noun: 3rd declension σ-stem",
+    "gloss": "race, family; kind, class",
+    "semanticGroup": "Family and Friendship and the Home",
+    "gender": "Neut",
+    "article": "τό",
+    "genitive": "γένους"
+  },
+  {
+    "rank": 133,
+    "headword": "τόπος",
+    "citation": "τόπος τόπου, ὁ",
+    "pos": "noun",
+    "dccClass": "noun: 2nd declension",
+    "gloss": "place; topic",
+    "semanticGroup": "Earth",
+    "gender": "Masc",
+    "article": "ὁ",
+    "genitive": "τόπου"
+  },
+  {
+    "rank": 134,
+    "headword": "πράσσω",
+    "citation": "πράσσω, πράξω, ἔπραξα, πέπραχα, πέπραγμαι, ἐπράχθην",
+    "pos": "verb",
+    "dccClass": "verb: -ω dental stem",
+    "gloss": "do, achieve, accomplish; do or fare in a certain way (+adv.)",
+    "semanticGroup": "Work and Leisure",
+    "principalParts": [
+      "πράσσω",
+      "πράξω",
+      "ἔπραξα",
+      "πέπραχα",
+      "πέπραγμαι",
+      "ἐπράχθην"
+    ]
+  },
+  {
+    "rank": 135,
+    "headword": "πρῶτος",
+    "citation": "πρῶτος πρώτη πρῶτον",
+    "pos": "adjective",
+    "dccClass": "adjective: 1st and 2nd declension",
+    "gloss": "first, foremost, earliest; (adv.) τὸ πρῶτον in the first place",
+    "semanticGroup": "Measurement and Numerals",
+    "feminine": "πρώτη",
+    "neuter": "πρῶτον"
+  },
+  {
+    "rank": 136,
+    "headword": "εὑρίσκω",
+    "citation": "εὑρίσκω, εὑρήσω, 2 aor. ηὗρον or εὗρον, ηὕρηκα or εὕρηκα, εὕρημαι, εὑρέθην",
+    "pos": "verb",
+    "dccClass": "verb: -ω palatal stem",
+    "gloss": "find (out), discover, devise",
+    "semanticGroup": "Showing and Finding",
+    "principalParts": [
+      "εὑρίσκω",
+      "εὑρήσω",
+      "ηὗρον",
+      "ηὕρηκα",
+      "εὕρημαι",
+      "εὑρέθην"
+    ]
+  },
+  {
+    "rank": 137,
+    "headword": "παῖς",
+    "citation": "παῖς παιδός, ὁ/ἡ",
+    "pos": "noun",
+    "dccClass": "noun: 3rd declension consonant stem",
+    "gloss": "son, daughter, child; slave",
+    "semanticGroup": "Family and Friendship and the Home",
+    "gender": "Masc/Fem",
+    "article": "ὁ/ἡ",
+    "genitive": "παιδός"
+  },
+  {
+    "rank": 138,
+    "headword": "ἔρχομαι",
+    "citation": "ἔρχομαι, fut. εἶμι or ἐλεύσομαι, 2 aor. ἦλθον, ἐλήλυθα",
+    "pos": "verb",
+    "dccClass": "verb: deponent",
+    "gloss": "come, go",
+    "semanticGroup": "Movement",
+    "principalParts": [
+      "ἔρχομαι",
+      "εἶμι",
+      "ἦλθον",
+      "ἐλήλυθα"
+    ]
+  },
+  {
+    "rank": 139,
+    "headword": "υἱός",
+    "citation": "υἱός υἱοῦ, ὁ",
+    "pos": "noun",
+    "dccClass": "noun: 2nd declension",
+    "gloss": "son",
+    "semanticGroup": "Family and Friendship and the Home",
+    "gender": "Masc",
+    "article": "ὁ",
+    "genitive": "υἱοῦ"
+  },
+  {
+    "rank": 140,
+    "headword": "ὕδωρ",
+    "citation": "ὕδωρ ὕδατος, τό",
+    "pos": "noun",
+    "dccClass": "noun: 3rd declension consonant stem",
+    "gloss": "water",
+    "semanticGroup": "World Order",
+    "gender": "Neut",
+    "article": "τό",
+    "genitive": "ὕδατος"
+  },
+  {
+    "rank": 141,
+    "headword": "ἴδιος",
+    "citation": "ἴδιος ἰδία ἴδιον",
+    "pos": "adjective",
+    "dccClass": "adjective: 1st and 2nd declension",
+    "gloss": "one’s own; peculiar, separate, distinct",
+    "semanticGroup": "Pronouns/Interrogatives",
+    "feminine": "ἰδία",
+    "neuter": "ἴδιον"
+  },
+  {
+    "rank": 142,
+    "headword": "σός",
+    "citation": "σός σή σόν",
+    "pos": "adjective",
+    "dccClass": "adjective: 1st and 2nd declension",
+    "gloss": "your, yours (sg.; ὑμέτερος = pl.)",
+    "semanticGroup": "Pronouns/Interrogatives",
+    "feminine": "σή",
+    "neuter": "σόν"
+  },
+  {
+    "rank": 143,
+    "headword": "γιγνώσκω",
+    "citation": "γιγνώσκω, γνώσομαι, ἔγνων, ἔγνωκα, ἔγνωσμαι, ἐγνώσθην",
+    "pos": "verb",
+    "dccClass": "verb: -ω palatal stem",
+    "gloss": "come to know, learn; judge, think, or determine that (+acc. and infin.)",
+    "semanticGroup": "The Mind, Perceiving and Learning",
+    "principalParts": [
+      "γιγνώσκω",
+      "γνώσομαι",
+      "ἔγνων",
+      "ἔγνωκα",
+      "ἔγνωσμαι",
+      "ἐγνώσθην"
+    ]
+  },
+  {
+    "rank": 144,
+    "headword": "τυγχάνω",
+    "citation": "τυγχάνω, τεύξομαι, ἔτυχον, τετύχηκα. τέτυγμαι, ἐτύχθην",
+    "pos": "verb",
+    "dccClass": "verb: -ω liquid stem",
+    "gloss": "hit, light upon, meet by chance (+gen.); reach, gain, obtain; happen to be (+ptc.)",
+    "semanticGroup": "Humanity and Being",
+    "principalParts": [
+      "τυγχάνω",
+      "τεύξομαι",
+      "ἔτυχον",
+      "τετύχηκα",
+      "ἐτύχθην"
+    ]
+  },
+  {
+    "rank": 145,
+    "headword": "ἵστημι",
+    "citation": "ἵστημι στήσω will set, ἔστησα set, caused to stand, 2 aor. ἔστην stood, ἕστηκα stand, plup. εἱστήκη stood, ἐστάθην stood",
+    "pos": "verb",
+    "dccClass": "verb: -μι",
+    "gloss": "make to stand, set",
+    "semanticGroup": "Work and Leisure",
+    "principalParts": [
+      "ἵστημι",
+      "ἔστησα",
+      "ἔστην",
+      "ἕστηκα",
+      "ἐστάθην"
+    ]
+  },
+  {
+    "rank": 146,
+    "headword": "ἅμα",
+    "citation": "ἅμα",
+    "pos": "indeclinable",
+    "dccClass": "adverb",
+    "gloss": "at the same time; (prep.) together with (+dat.)",
+    "semanticGroup": "Time"
+  },
+  {
+    "rank": 147,
+    "headword": "ἄγω",
+    "citation": "ἄγω, ἄξω, ἤγαγον, ἦχα, ἦγμαι, ἤχθην",
+    "pos": "verb",
+    "dccClass": "verb: -ω palatal stem",
+    "gloss": "lead, carry, bring; pass (time)",
+    "semanticGroup": "Movement",
+    "principalParts": [
+      "ἄγω",
+      "ἄξω",
+      "ἤγαγον",
+      "ἦχα",
+      "ἦγμαι",
+      "ἤχθην"
+    ]
+  },
+  {
+    "rank": 148,
+    "headword": "τρόπος",
+    "citation": "τρόπος τρόπου, ὁ",
+    "pos": "noun",
+    "dccClass": "noun: 2nd declension",
+    "gloss": "way, manner, fashion; way of life, habit, custom",
+    "semanticGroup": "Characteristics",
+    "gender": "Masc",
+    "article": "ὁ",
+    "genitive": "τρόπου"
+  },
+  {
+    "rank": 149,
+    "headword": "μήτε",
+    "citation": "μήτε...μήτε",
+    "pos": "indeclinable",
+    "dccClass": "conjunction: coordinating",
+    "gloss": "neither...nor",
+    "semanticGroup": "Conjunctions/Adverbs"
+  },
+  {
+    "rank": 150,
+    "headword": "μέσος",
+    "citation": "μέσος μέση μέσον",
+    "pos": "adjective",
+    "dccClass": "adjective: 1st and 2nd declension",
+    "gloss": "middle, in the middle, moderate; τὸ μέσον midst",
+    "semanticGroup": "Measurement and Numerals",
+    "feminine": "μέση",
+    "neuter": "μέσον"
+  },
+  {
+    "rank": 151,
+    "headword": "ἀλλήλων",
+    "citation": "ἀλλήλων –οις",
+    "pos": "pronoun",
+    "dccClass": "pronoun",
+    "gloss": "(oblique cases plural only) one another, each other",
+    "semanticGroup": "Pronouns/Interrogatives"
+  },
+  {
+    "rank": 152,
+    "headword": "ἀεί",
+    "citation": "ἀεί",
+    "pos": "indeclinable",
+    "dccClass": "adverb",
+    "gloss": "always",
+    "semanticGroup": "Time"
+  },
+  {
+    "rank": 153,
+    "headword": "φίλος",
+    "citation": "φίλος φίλη φίλον",
+    "pos": "adjective",
+    "dccClass": "adjective: 1st and 2nd declension",
+    "gloss": "beloved, dear; friendly",
+    "semanticGroup": "Family and Friendship and the Home",
+    "feminine": "φίλη",
+    "neuter": "φίλον"
+  },
+  {
+    "rank": 154,
+    "headword": "συμβαίνω",
+    "citation": "συμβαίνω, συμβήσομαι, 2 aor. συνέβην, συμβέβηκα",
+    "pos": "verb",
+    "dccClass": "verb: -ω liquid stem",
+    "gloss": "meet, come to an agreement, correspond; happen, occur, come to pass; turn out in a certain way (+adv.), result",
+    "semanticGroup": "Family and Friendship and the Home",
+    "principalParts": [
+      "συμβαίνω",
+      "συμβήσομαι",
+      "συνέβην",
+      "συμβέβηκα"
+    ]
+  },
+  {
+    "rank": 155,
+    "headword": "ἔργον",
+    "citation": "ἔργον ἔργου, τό",
+    "pos": "noun",
+    "dccClass": "noun: 2nd declension",
+    "gloss": "work, achievement, exploit",
+    "semanticGroup": "Work and Leisure",
+    "gender": "Neut",
+    "article": "τό",
+    "genitive": "ἔργου"
+  },
+  {
+    "rank": 156,
+    "headword": "πλέω",
+    "citation": "πλέω, πλεύσομαι, ἔπλευσα, πέπλευκα, πέπλευσμαι, ἐπλεύσθην",
+    "pos": "verb",
+    "dccClass": "verb: contracted",
+    "gloss": "sail",
+    "semanticGroup": "Government and Society",
+    "principalParts": [
+      "πλέω",
+      "πλεύσομαι",
+      "ἔπλευσα",
+      "πέπλευκα",
+      "πέπλευσμαι",
+      "ἐπλεύσθην"
+    ]
+  },
+  {
+    "rank": 157,
+    "headword": "τότε",
+    "citation": "τότε",
+    "pos": "indeclinable",
+    "dccClass": "adverb",
+    "gloss": "then, at that time; οἱ τότε the men of that time (opp. οἱ νῦν)",
+    "semanticGroup": "Time"
+  },
+  {
+    "rank": 158,
+    "headword": "μήν",
+    "citation": "μήν",
+    "pos": "indeclinable",
+    "dccClass": "adverb",
+    "gloss": "[emphasizes preceding particle]",
+    "semanticGroup": "Particles"
+  },
+  {
+    "rank": 159,
+    "headword": "χρή",
+    "citation": "χρή, impf. χρῆν or ἐχρῆν, infin. χρῆναι",
+    "pos": "verb",
+    "dccClass": "verb: impersonal",
+    "gloss": "it is necessary, it is fated, one ought (+infin. or +acc. and infin.)",
+    "semanticGroup": "Ethics and Morals",
+    "principalParts": [
+      "χρή"
+    ]
+  },
+  {
+    "rank": 160,
+    "headword": "δείκνυμι",
+    "citation": "δείκνυμι, δείξω, ἔδειξα, δέδειχα, δέδειγμαι, ἐδείχθην",
+    "pos": "verb",
+    "dccClass": "verb: -μι",
+    "gloss": "show, point out",
+    "semanticGroup": "Showing and Finding",
+    "principalParts": [
+      "δείκνυμι",
+      "δείξω",
+      "ἔδειξα",
+      "δέδειχα",
+      "δέδειγμαι",
+      "ἐδείχθην"
+    ]
+  },
+  {
+    "rank": 161,
+    "headword": "ζῷον",
+    "citation": "ζῷον ζῴου, τό",
+    "pos": "noun",
+    "dccClass": "noun: 2nd declension",
+    "gloss": "living being, animal",
+    "semanticGroup": "Animals and Plants",
+    "gender": "Neut",
+    "article": "τό",
+    "genitive": "ζῴου"
+  },
+  {
+    "rank": 162,
+    "headword": "πρᾶγμα",
+    "citation": "πρᾶγμα πράγματος, τό",
+    "pos": "noun",
+    "dccClass": "noun: 3rd declension consonant stem",
+    "gloss": "thing; (pl.) circumstances, affairs, business",
+    "semanticGroup": "Work and Leisure",
+    "gender": "Neut",
+    "article": "τό",
+    "genitive": "πράγματος"
+  },
+  {
+    "rank": 163,
+    "headword": "ἐναντίος",
+    "citation": "ἐναντίος ἐναντία ἐναντίον",
+    "pos": "indeclinable",
+    "dccClass": "preposition",
+    "gloss": "opposite, facing; opposing",
+    "semanticGroup": "Direction"
+  },
+  {
+    "rank": 164,
+    "headword": "τίθημι",
+    "citation": "τίθημι, θήσω, ἔθηκα, τέθηκα, τέθειμαι (but usu. κεῖμαι instead), ἐτέθην",
+    "pos": "verb",
+    "dccClass": "verb: -μι",
+    "gloss": "to put, place; establish, ordain, institute; put in a certain state",
+    "semanticGroup": "Work and Leisure",
+    "principalParts": [
+      "τίθημι",
+      "θήσω",
+      "ἔθηκα",
+      "τέθηκα",
+      "τέθειμαι",
+      "ἐτέθην"
+    ]
+  },
+  {
+    "rank": 165,
+    "headword": "εἶδον",
+    "citation": "εἶδον, 2 aor. of ὁράω, act. infin. ἰδεῖν, mid.infin. ἰδέσθαι",
+    "pos": "verb",
+    "dccClass": "verb: irregular",
+    "gloss": "I saw",
+    "semanticGroup": "The Senses and Feelings",
+    "principalParts": [
+      "εἶδον",
+      "ὁράω"
+    ]
+  },
+  {
+    "rank": 166,
+    "headword": "χείρ",
+    "citation": "χείρ χειρός, ἡ",
+    "pos": "noun",
+    "dccClass": "noun: 3rd declension consonant stem",
+    "gloss": "hand",
+    "semanticGroup": "Body Parts",
+    "gender": "Fem",
+    "article": "ἡ",
+    "genitive": "χειρός"
+  },
+  {
+    "rank": 167,
+    "headword": "μηδέ",
+    "citation": "μηδέ",
+    "pos": "indeclinable",
+    "dccClass": "conjunction: coordinating",
+    "gloss": "and not",
+    "semanticGroup": "Conjunctions/Adverbs"
+  },
+  {
+    "rank": 168,
+    "headword": "ὀλίγος",
+    "citation": "ὀλίγος ὀλίγη ὀλίγον",
+    "pos": "adjective",
+    "dccClass": "adjective: 1st and 2nd declension",
+    "gloss": "little, small, few",
+    "semanticGroup": "Measurement and Numerals",
+    "feminine": "ὀλίγη",
+    "neuter": "ὀλίγον"
+  },
+  {
+    "rank": 169,
+    "headword": "νόμος",
+    "citation": "νόμος νόμου, ὁ",
+    "pos": "noun",
+    "dccClass": "noun: 2nd declension",
+    "gloss": "custom, tradition, law",
+    "semanticGroup": "Law and Judgment",
+    "gender": "Masc",
+    "article": "ὁ",
+    "genitive": "νόμου"
+  },
+  {
+    "rank": 170,
+    "headword": "κοινός",
+    "citation": "κοινός –ή –όν",
+    "pos": "adjective",
+    "dccClass": "adjective: 1st and 2nd declension",
+    "gloss": "common, shared, mutual",
+    "semanticGroup": "Government and Society",
+    "feminine": "κοινή",
+    "neuter": "κοινόν"
+  },
+  {
+    "rank": 171,
+    "headword": "οἴομαι",
+    "citation": "οἴομαι or οἶμαι, οἰήσομαι, impf. ᾤμην, aor. ᾠήθην",
+    "pos": "verb",
+    "dccClass": "verb: deponent",
+    "gloss": "think, suppose, imagine (+acc. and infin.)",
+    "semanticGroup": "The Mind, Perceiving and Learning",
+    "principalParts": [
+      "οἴομαι",
+      "οἰήσομαι",
+      "ᾠήθην"
+    ]
+  },
+  {
+    "rank": 172,
+    "headword": "κινέω",
+    "citation": "κινέω, κινήσω, ἐκίνησα, κεκίνηκα, κεκίνημαι, ἐκινήθην",
+    "pos": "verb",
+    "dccClass": "verb: contracted",
+    "gloss": "set in motion, move, rouse",
+    "semanticGroup": "Movement",
+    "principalParts": [
+      "κινέω",
+      "κινήσω",
+      "ἐκίνησα",
+      "κεκίνηκα",
+      "κεκίνημαι",
+      "ἐκινήθην"
+    ]
+  },
+  {
+    "rank": 173,
+    "headword": "πάσχω",
+    "citation": "πάσχω, πείσομαι, ἔπαθον, πέπονθα",
+    "pos": "verb",
+    "dccClass": "verb: -ω palatal stem",
+    "gloss": "suffer, experience, be affected in a certain way (+adv.)",
+    "semanticGroup": "Life and Death",
+    "principalParts": [
+      "πάσχω",
+      "πείσομαι",
+      "ἔπαθον",
+      "πέπονθα"
+    ]
+  },
+  {
+    "rank": 174,
+    "headword": "πῶς",
+    "citation": "πῶς",
+    "pos": "indeclinable",
+    "dccClass": "adverb",
+    "gloss": "how?",
+    "semanticGroup": "Pronouns/Interrogatives"
+  },
+  {
+    "rank": 175,
+    "headword": "ὅσπερ",
+    "citation": "ὅσπερ ἥπερ ὅπερ",
+    "pos": "pronoun",
+    "dccClass": "pronoun",
+    "gloss": "the very one who, the very thing which",
+    "semanticGroup": "Pronouns/Interrogatives"
+  },
+  {
+    "rank": 176,
+    "headword": "τοσοῦτος",
+    "citation": "τοσοῦτος –αύτη –οῦτο(ν)",
+    "pos": "adjective",
+    "dccClass": "adjective: 1st and 2nd declension",
+    "gloss": "so large, so much",
+    "semanticGroup": "Measurement and Numerals",
+    "feminine": "τοσουταύτη",
+    "neuter": "τοσουτοῦτο"
+  },
+  {
+    "rank": 177,
+    "headword": "σύν",
+    "citation": "σύν",
+    "pos": "indeclinable",
+    "dccClass": "preposition",
+    "gloss": "with (+ dat. of accompaniment or means)",
+    "semanticGroup": "Prepositions without Direction"
+  },
+  {
+    "rank": 178,
+    "headword": "εἶτα",
+    "citation": "εἶτα",
+    "pos": "indeclinable",
+    "dccClass": "adverb",
+    "gloss": "then, next",
+    "semanticGroup": "Conjunctions/Adverbs"
+  },
+  {
+    "rank": 179,
+    "headword": "ἀληθής",
+    "citation": "ἀληθής –ές",
+    "pos": "adjective",
+    "dccClass": "adjective: 3rd declension -ης, -ες",
+    "gloss": "true",
+    "semanticGroup": "Ethics and Morals",
+    "neuter": "ἀληθές"
+  },
+  {
+    "rank": 180,
+    "headword": "δίκαιος",
+    "citation": "δίκαιος δικαία δίκαιον",
+    "pos": "adjective",
+    "dccClass": "adjective: 1st and 2nd declension",
+    "gloss": "right, just",
+    "semanticGroup": "Law and Judgment",
+    "feminine": "δικαία",
+    "neuter": "δίκαιον"
+  },
+  {
+    "rank": 181,
+    "headword": "μέλλω",
+    "citation": "μέλλω, μελλήσω, ἐμέλλησα",
+    "pos": "verb",
+    "dccClass": "verb: -ω liquid stem",
+    "gloss": "(+infin.) think of doing, intend to, be about to",
+    "semanticGroup": "The Senses and Feelings",
+    "principalParts": [
+      "μέλλω",
+      "μελλήσω",
+      "ἐμέλλησα"
+    ]
+  },
+  {
+    "rank": 182,
+    "headword": "ἐθέλω",
+    "citation": "ἐθέλω, ἐθελήσω, ἠθέλησα, ἠθέληκα",
+    "pos": "verb",
+    "dccClass": "verb: -ω liquid stem",
+    "gloss": "(+infin.) wish (to); be willing (to)",
+    "semanticGroup": "The Senses and Feelings",
+    "principalParts": [
+      "ἐθέλω",
+      "ἐθελήσω",
+      "ἠθέλησα",
+      "ἠθέληκα"
+    ]
+  },
+  {
+    "rank": 183,
+    "headword": "λοιπός",
+    "citation": "λοιπός –ή –όν",
+    "pos": "adjective",
+    "dccClass": "adjective: 1st and 2nd declension",
+    "gloss": "rest, remaining, rest-of-the",
+    "semanticGroup": "Measurement and Numerals",
+    "feminine": "λοιπή",
+    "neuter": "λοιπόν"
+  },
+  {
+    "rank": 184,
+    "headword": "ἀνάγκη",
+    "citation": "ἀνάγκη ἀνάγκης, ἡ",
+    "pos": "noun",
+    "dccClass": "noun: 1st declension",
+    "gloss": "necessity",
+    "semanticGroup": "World Order",
+    "gender": "Fem",
+    "article": "ἡ",
+    "genitive": "ἀνάγκης"
+  },
+  {
+    "rank": 185,
+    "headword": "ὅτε",
+    "citation": "ὅτε",
+    "pos": "indeclinable",
+    "dccClass": "conjunction: subordinating",
+    "gloss": "when, whenever (+indic. or opt.)",
+    "semanticGroup": "Time"
+  },
+  {
+    "rank": 186,
+    "headword": "δεύτερος",
+    "citation": "δεύτερος –α –ον",
+    "pos": "adjective",
+    "dccClass": "adjective: numeral",
+    "gloss": "second",
+    "semanticGroup": "Measurements and Numerals",
+    "feminine": "δευτέρα",
+    "neuter": "δεύτερον"
+  },
+  {
+    "rank": 187,
+    "headword": "πόλεμος",
+    "citation": "πόλεμος πολέμου ὁ",
+    "pos": "noun",
+    "dccClass": "noun: 2nd declension",
+    "gloss": "war",
+    "semanticGroup": "War and Peace",
+    "gender": "Masc",
+    "article": "ὁ",
+    "genitive": "πολέμου"
+  },
+  {
+    "rank": 188,
+    "headword": "χώρα",
+    "citation": "χώρα χώρας, ἡ",
+    "pos": "noun",
+    "dccClass": "noun: 1st declension",
+    "gloss": "land; place",
+    "semanticGroup": "Earth",
+    "gender": "Fem",
+    "article": "ἡ",
+    "genitive": "χώρας"
+  },
+  {
+    "rank": 189,
+    "headword": "ζάω",
+    "citation": "ζάω, ζήσω, ἔζησα, ἔζηκα",
+    "pos": "verb",
+    "dccClass": "verb: contracted",
+    "gloss": "live",
+    "semanticGroup": "Life and Death",
+    "principalParts": [
+      "ζάω",
+      "ζήσω",
+      "ἔζησα",
+      "ἔζηκα"
+    ]
+  },
+  {
+    "rank": 190,
+    "headword": "πλῆθος",
+    "citation": "πλῆθος πλήθους, τό",
+    "pos": "noun",
+    "dccClass": "noun: 3rd declension σ-stem",
+    "gloss": "mass, throng, crowd",
+    "semanticGroup": "Government and Society",
+    "gender": "Neut",
+    "article": "τό",
+    "genitive": "πλήθους"
+  },
+  {
+    "rank": 191,
+    "headword": "ἥλιος",
+    "citation": "ἥλιος ἡλίου, ὁ",
+    "pos": "noun",
+    "dccClass": "noun: 2nd declension",
+    "gloss": "sun",
+    "semanticGroup": "World Order",
+    "gender": "Masc",
+    "article": "ὁ",
+    "genitive": "ἡλίου"
+  },
+  {
+    "rank": 192,
+    "headword": "αἰτία",
+    "citation": "αἰτία αἰτίας, ἡ",
+    "pos": "noun",
+    "dccClass": "noun: 1st declension",
+    "gloss": "cause, origin; charge, accusation",
+    "semanticGroup": "Law and Judgment",
+    "gender": "Fem",
+    "article": "ἡ",
+    "genitive": "αἰτίας"
+  },
+  {
+    "rank": 193,
+    "headword": "πείθω",
+    "citation": "πείθω, πείσω, ἔπεισα, πέποιθα, πέπεισμαι, ἐπείσθην",
+    "pos": "verb",
+    "dccClass": "verb: -ω dental stem",
+    "gloss": "persuade, win over; (mid. and pass.) obey, believe in, trust in (+dat.)",
+    "semanticGroup": "Writing and Talking",
+    "principalParts": [
+      "πείθω",
+      "πείσω",
+      "ἔπεισα",
+      "πέποιθα",
+      "πέπεισμαι",
+      "ἐπείσθην"
+    ]
+  },
+  {
+    "rank": 194,
+    "headword": "πάρειμι",
+    "citation": "πάρειμι",
+    "pos": "verb",
+    "dccClass": "verb: irregular",
+    "gloss": "be present, be ready or at hand; (impers.) πάρεστί μοι it depends on me, it is in my power; τὰ παρόντα the present circumstances; τὸ παρόν just now",
+    "semanticGroup": "Humanity and Being",
+    "principalParts": [
+      "πάρειμι"
+    ]
+  },
+  {
+    "rank": 195,
+    "headword": "πλεῖστος",
+    "citation": "πλεῖστος πλείστη πλεῖστον",
+    "pos": "adjective",
+    "dccClass": "adjective: 1st and 2nd declension",
+    "gloss": "most, greatest, largest (superl. of πολύς)",
+    "semanticGroup": "Measurement and Numerals",
+    "feminine": "πλείστη",
+    "neuter": "πλεῖστον"
+  },
+  {
+    "rank": 196,
+    "headword": "εἶδος",
+    "citation": "εἶδος εἴδους, τό",
+    "pos": "noun",
+    "dccClass": "noun: 3rd declension σ-stem",
+    "gloss": "form, shape, figure; class, kind, sort",
+    "semanticGroup": "Measurements and Numerals",
+    "gender": "Neut",
+    "article": "τό",
+    "genitive": "εἴδους"
+  },
+  {
+    "rank": 197,
+    "headword": "ὅπως",
+    "citation": "ὅπως",
+    "pos": "indeclinable",
+    "dccClass": "conjunction: subordinating",
+    "gloss": "how, as; so that, in order that (+subj. or opt.)",
+    "semanticGroup": "Conjunctions/Adverbs"
+  },
+  {
+    "rank": 198,
+    "headword": "τρεῖς",
+    "citation": "τρεῖς τρία",
+    "pos": "adjective",
+    "dccClass": "adjective: numeral",
+    "gloss": "three",
+    "semanticGroup": "Measurements and Numerals",
+    "neuter": "τρία"
+  },
+  {
+    "rank": 199,
+    "headword": "βίος",
+    "citation": "βίος βίου, ὁ",
+    "pos": "noun",
+    "dccClass": "noun: 2nd declension",
+    "gloss": "life",
+    "semanticGroup": "Life and Death",
+    "gender": "Masc",
+    "article": "ὁ",
+    "genitive": "βίου"
+  },
+  {
+    "rank": 200,
+    "headword": "νομίζω",
+    "citation": "νομίζω, νομιῶ, ἐνόμισα, νενόμικα, νενόμισμαι, ἐνομίσθην",
+    "pos": "verb",
+    "dccClass": "verb: -ω dental stem",
+    "gloss": "think, believe that (+acc. and infin.); hold as a custom, be accustomed to (+infin.)",
+    "semanticGroup": "The Mind, Perceiving and Learning",
+    "principalParts": [
+      "νομίζω",
+      "νομιῶ",
+      "ἐνόμισα",
+      "νενόμικα",
+      "νενόμισμαι",
+      "ἐνομίσθην"
+    ]
+  },
+  {
+    "rank": 201,
+    "headword": "κύκλος",
+    "citation": "κύκλος κύκλου, ὁ",
+    "pos": "noun",
+    "dccClass": "noun: 2nd declension",
+    "gloss": "circle, ring, orb, disc, circular motion",
+    "semanticGroup": "Measurement and Numerals",
+    "gender": "Masc",
+    "article": "ὁ",
+    "genitive": "κύκλου"
+  },
+  {
+    "rank": 201,
+    "headword": "πάθος",
+    "citation": "πάθος πάθους, τό",
+    "pos": "noun",
+    "dccClass": "noun: 3rd declension σ-stem",
+    "gloss": "incident, accident, misfortune, experience; passion, emotion; state, condition",
+    "semanticGroup": "The Senses and Feelings",
+    "gender": "Neut",
+    "article": "τό",
+    "genitive": "πάθους"
+  },
+  {
+    "rank": 202,
+    "headword": "πρό",
+    "citation": "πρό",
+    "pos": "indeclinable",
+    "dccClass": "preposition",
+    "gloss": "before, in front of (+gen.)",
+    "semanticGroup": "Time"
+  },
+  {
+    "rank": 203,
+    "headword": "ὀνομάζω",
+    "citation": "ὀνομάζω, ὀνομάσω, ὠνόμασα, ὠνόμακα, ὠνόμασμαι, ὠνομάσθην",
+    "pos": "verb",
+    "dccClass": "verb: -ω dental stem",
+    "gloss": "call by name",
+    "semanticGroup": "Writing and Talking",
+    "principalParts": [
+      "ὀνομάζω",
+      "ὀνομάσω",
+      "ὠνόμασα",
+      "ὠνόμακα",
+      "ὠνόμασμαι",
+      "ὠνομάσθην"
+    ]
+  },
+  {
+    "rank": 204,
+    "headword": "μέντοι",
+    "citation": "μέντοι",
+    "pos": "indeclinable",
+    "dccClass": "adverb",
+    "gloss": "however; of course",
+    "semanticGroup": "Particles"
+  },
+  {
+    "rank": 205,
+    "headword": "ἀρετή",
+    "citation": "ἀρετή ἀρετῆς, ἡ",
+    "pos": "noun",
+    "dccClass": "noun: 1st declension",
+    "gloss": "goodness, excellence; virtue; valor, bravery",
+    "semanticGroup": "Ethics and Morals",
+    "gender": "Fem",
+    "article": "ἡ",
+    "genitive": "ἀρετῆς"
+  },
+  {
+    "rank": 206,
+    "headword": "ὑμέτερος",
+    "citation": "ὑμέτερος ὑμετέρα ὑμέτερον",
+    "pos": "adjective",
+    "dccClass": "adjective: 1st and 2nd declension",
+    "gloss": "your, yours (pl.; σός = sg.)",
+    "semanticGroup": "Pronouns/Interrogatives",
+    "feminine": "ὑμετέρα",
+    "neuter": "ὑμέτερον"
+  },
+  {
+    "rank": 207,
+    "headword": "ἔτος",
+    "citation": "ἔτος ἔτους, τό",
+    "pos": "noun",
+    "dccClass": "noun: 3rd declension σ-stem",
+    "gloss": "year",
+    "semanticGroup": "Time",
+    "gender": "Neut",
+    "article": "τό",
+    "genitive": "ἔτους"
+  },
+  {
+    "rank": 208,
+    "headword": "ἀντί",
+    "citation": "ἀντί",
+    "pos": "indeclinable",
+    "dccClass": "preposition",
+    "gloss": "opposite (+gen.)",
+    "semanticGroup": "Direction"
+  },
+  {
+    "rank": 209,
+    "headword": "ναῦς",
+    "citation": "ναῦς νεώς, ἡ",
+    "pos": "noun",
+    "dccClass": "noun: 3rd declension irregular",
+    "gloss": "ship",
+    "semanticGroup": "Work and Leisure",
+    "gender": "Fem",
+    "article": "ἡ",
+    "genitive": "νεώς"
+  },
+  {
+    "rank": 210,
+    "headword": "τρίτος",
+    "citation": "τρίτος –η –ον",
+    "pos": "adjective",
+    "dccClass": "adjective: numeral",
+    "gloss": "third",
+    "semanticGroup": "Measurements and Numerals",
+    "feminine": "τρίτη",
+    "neuter": "τρίτον"
+  },
+  {
+    "rank": 211,
+    "headword": "πνεῦμα",
+    "citation": "πνεῦμα πνεύματος, τό",
+    "pos": "noun",
+    "dccClass": "noun: 3rd declension consonant stem",
+    "gloss": "wind, breath, spirit",
+    "semanticGroup": "Earth",
+    "gender": "Neut",
+    "article": "τό",
+    "genitive": "πνεύματος"
+  },
+  {
+    "rank": 212,
+    "headword": "ὀρθός",
+    "citation": "ὀρθός –ή –όν",
+    "pos": "adjective",
+    "dccClass": "adjective: 1st and 2nd declension",
+    "gloss": "upright, straight, true, regular",
+    "semanticGroup": "Measurement and Numerals",
+    "feminine": "ὀρθή",
+    "neuter": "ὀρθόν"
+  },
+  {
+    "rank": 213,
+    "headword": "θάλασσα",
+    "citation": "θάλασσα θαλάσσης, ἡ",
+    "pos": "noun",
+    "dccClass": "noun: 1st declension",
+    "gloss": "the sea",
+    "semanticGroup": "Earth",
+    "gender": "Fem",
+    "article": "ἡ",
+    "genitive": "θαλάσσης"
+  },
+  {
+    "rank": 214,
+    "headword": "διαφέρω",
+    "citation": "διαφέρω, διοίσω, 1 aor. διήνεγκα, 2 aor. διήνεγκον, διενήνοχα, διενήνεγμαι",
+    "pos": "verb",
+    "dccClass": "verb: -ω liquid stem",
+    "gloss": "carry in different ways, spread; differ; (impers.) διαφέρει it makes a difference to (+dat.)",
+    "semanticGroup": "Work and Leisure",
+    "principalParts": [
+      "διαφέρω",
+      "διοίσω",
+      "διήνεγκα",
+      "διήνεγκον",
+      "διενήνοχα",
+      "διενήνεγμαι"
+    ]
+  },
+  {
+    "rank": 215,
+    "headword": "μέχρι",
+    "citation": "μέχρι (+gen.)",
+    "pos": "indeclinable",
+    "dccClass": "conjunction: subordinating",
+    "gloss": "until; (prep.) as far as, up to (+gen.)",
+    "semanticGroup": "Time"
+  },
+  {
+    "rank": 216,
+    "headword": "δόξα",
+    "citation": "δόξα δόξης, ἡ",
+    "pos": "noun",
+    "dccClass": "noun: 1st declension",
+    "gloss": "opinion, judgment; reputation, honor, glory",
+    "semanticGroup": "Ethics and Morals",
+    "gender": "Fem",
+    "article": "ἡ",
+    "genitive": "δόξης"
+  },
+  {
+    "rank": 217,
+    "headword": "κεφαλή",
+    "citation": "κεφαλή –ῆς, ἡ",
+    "pos": "noun",
+    "dccClass": "noun: 1st declension",
+    "gloss": "head",
+    "semanticGroup": "Body Parts",
+    "gender": "Fem",
+    "article": "ἡ",
+    "genitive": "κεφαλῆς"
+  },
+  {
+    "rank": 218,
+    "headword": "πῦρ",
+    "citation": "πῦρ πυρός, τό",
+    "pos": "noun",
+    "dccClass": "noun: 3rd declension consonant stem",
+    "gloss": "fire",
+    "semanticGroup": "World Order",
+    "gender": "Neut",
+    "article": "τό",
+    "genitive": "πυρός"
+  },
+  {
+    "rank": 219,
+    "headword": "ἐλάσσων",
+    "citation": "ἐλάσσων ἔλασσον",
+    "pos": "adjective",
+    "dccClass": "adjective: 3rd declension -ων, -ον",
+    "gloss": "smaller, less, fewer (comp. of μικρός)",
+    "semanticGroup": "Measurement and Numerals",
+    "neuter": "ἔλασσον"
+  },
+  {
+    "rank": 220,
+    "headword": "πούς",
+    "citation": "πούς ποδός, ὁ",
+    "pos": "noun",
+    "dccClass": "noun: 3rd declension consonant stem",
+    "gloss": "foot",
+    "semanticGroup": "Body Parts",
+    "gender": "Masc",
+    "article": "ὁ",
+    "genitive": "ποδός"
+  },
+  {
+    "rank": 221,
+    "headword": "ἱερός",
+    "citation": "ἱερός –ά –όν",
+    "pos": "adjective",
+    "dccClass": "adjective: 1st and 2nd declension",
+    "gloss": "holy, venerated, divine",
+    "semanticGroup": "Religion",
+    "feminine": "ἱερά",
+    "neuter": "ἱερόν"
+  },
+  {
+    "rank": 222,
+    "headword": "εὐθύς",
+    "citation": "εὐθύς εὐθεῖα εὐθύ",
+    "pos": "adjective",
+    "dccClass": "adjective: -ύς, -εῖα, -ύ",
+    "gloss": "straight, direct; (adv.) immediately",
+    "semanticGroup": "Measurement and Numerals",
+    "feminine": "εὐθεῖα",
+    "neuter": "εὐθύ"
+  },
+  {
+    "rank": 223,
+    "headword": "εἶμι",
+    "citation": "εἶμι, infin. ἰέναι, ptc. ἰών, ἰοῦσα, ἰόν",
+    "pos": "verb",
+    "dccClass": "verb: -μι",
+    "gloss": "I will go (fut. of ἔρχομαι)",
+    "semanticGroup": "Movement",
+    "principalParts": [
+      "εἶμι",
+      "ἰοῦσα",
+      "ἰόν"
+    ]
+  },
+  {
+    "rank": 224,
+    "headword": "ταχύς",
+    "citation": "ταχύς ταχεῖα ταχύ",
+    "pos": "adjective",
+    "dccClass": "adjective: -ύς, -εῖα, -ύ",
+    "gloss": "quick, fast; (adv.) τάχα quickly; perhaps",
+    "semanticGroup": "Characteristics",
+    "feminine": "ταχεῖα",
+    "neuter": "ταχύ"
+  },
+  {
+    "rank": 225,
+    "headword": "ποταμός",
+    "citation": "ποταμός –οῦ, ὁ",
+    "pos": "noun",
+    "dccClass": "noun: 2nd declension",
+    "gloss": "river, stream",
+    "semanticGroup": "Earth",
+    "gender": "Masc",
+    "article": "ὁ",
+    "genitive": "ποταμοῦ"
+  },
+  {
+    "rank": 226,
+    "headword": "οὐσία",
+    "citation": "οὐσία οὐσίας, ἡ",
+    "pos": "noun",
+    "dccClass": "noun: 1st declension",
+    "gloss": "substance, property; essence",
+    "semanticGroup": "Family and Friendship and the Home",
+    "gender": "Fem",
+    "article": "ἡ",
+    "genitive": "οὐσίας"
+  },
+  {
+    "rank": 227,
+    "headword": "ἀριθμός",
+    "citation": "ἀριθμός –οῦ, ὁ",
+    "pos": "noun",
+    "dccClass": "noun: 2nd declension",
+    "gloss": "number",
+    "semanticGroup": "Measurements and Numerals",
+    "gender": "Masc",
+    "article": "ὁ",
+    "genitive": "ἀριθμοῦ"
+  },
+  {
+    "rank": 228,
+    "headword": "ὕστερος",
+    "citation": "ὕστερος ὑστέρα ὕστερον",
+    "pos": "adjective",
+    "dccClass": "adjective: 1st and 2nd declension",
+    "gloss": "coming after, following (+gen.); next, later; (adv.) ὕστερον afterwards",
+    "semanticGroup": "Direction",
+    "feminine": "ὑστέρα",
+    "neuter": "ὕστερον"
+  },
+  {
+    "rank": 229,
+    "headword": "φυλάσσω",
+    "citation": "φυλάσσω, φυλάξω, ἐφύλαξα, πεφύλαχα, πεφύλαγμαι, ἐφυλάχθην",
+    "pos": "verb",
+    "dccClass": "verb: -ω palatal stem",
+    "gloss": "watch, guard, defend; (mid.) be on one’s guard against (+acc.)",
+    "semanticGroup": "War and Peace",
+    "principalParts": [
+      "φυλάσσω",
+      "φυλάξω",
+      "ἐφύλαξα",
+      "πεφύλαχα",
+      "πεφύλαγμαι",
+      "ἐφυλάχθην"
+    ]
+  },
+  {
+    "rank": 230,
+    "headword": "καιρός",
+    "citation": "καιρός καιροῦ, ὁ",
+    "pos": "noun",
+    "dccClass": "noun: 2nd declension",
+    "gloss": "the right time",
+    "semanticGroup": "Time",
+    "gender": "Masc",
+    "article": "ὁ",
+    "genitive": "καιροῦ"
+  },
+  {
+    "rank": 231,
+    "headword": "οἰκέω",
+    "citation": "οἰκέω, οἰκήσω, ᾤκησα, ᾤκηκα, ᾠκήθην",
+    "pos": "verb",
+    "dccClass": "verb: contracted",
+    "gloss": "inhabit, occupy",
+    "semanticGroup": "Family and Friendship and the Home",
+    "principalParts": [
+      "οἰκέω",
+      "οἰκήσω",
+      "ᾤκησα",
+      "ᾤκηκα",
+      "ᾠκήθην"
+    ]
+  },
+  {
+    "rank": 232,
+    "headword": "ἀμφότερος",
+    "citation": "ἀμφότερος ἀμφοτέρα ἀμφότερον",
+    "pos": "adjective",
+    "dccClass": "adjective: 1st and 2nd declension",
+    "gloss": "both",
+    "semanticGroup": "Measurements and Numerals",
+    "feminine": "ἀμφοτέρα",
+    "neuter": "ἀμφότερον"
+  },
+  {
+    "rank": 233,
+    "headword": "σημεῖον",
+    "citation": "σημεῖον σημείου, τό",
+    "pos": "noun",
+    "dccClass": "noun: 2nd declension",
+    "gloss": "sign, signal, mark",
+    "semanticGroup": "Showing and Finding",
+    "gender": "Neut",
+    "article": "τό",
+    "genitive": "σημείου"
+  },
+  {
+    "rank": 234,
+    "headword": "παρέχω",
+    "citation": "παρέχω, παρέξω, παρέσχον, παρέσχηκα, impf. παρεῖχον",
+    "pos": "verb",
+    "dccClass": "verb: -ω palatal stem",
+    "gloss": "provide",
+    "semanticGroup": "Taking and Giving",
+    "principalParts": [
+      "παρέχω",
+      "παρέξω",
+      "παρέσχον",
+      "παρέσχηκα"
+    ]
+  },
+  {
+    "rank": 235,
+    "headword": "ἑκάτερος",
+    "citation": "ἑκάτερος ἑκατέρα ἑκάτερον",
+    "pos": "pronoun",
+    "dccClass": "pronoun",
+    "gloss": "each (of two)",
+    "semanticGroup": "Pronouns/Interrogatives"
+  },
+  {
+    "rank": 236,
+    "headword": "δηλόω",
+    "citation": "δηλόω, δηλώσω, ἐδήλωσα, δεδήλωκα, ἐδηλώθην",
+    "pos": "verb",
+    "dccClass": "verb: contracted",
+    "gloss": "show, declare, explain",
+    "semanticGroup": "Showing and Finding",
+    "principalParts": [
+      "δηλόω",
+      "δηλώσω",
+      "ἐδήλωσα",
+      "δεδήλωκα",
+      "ἐδηλώθην"
+    ]
+  },
+  {
+    "rank": 237,
+    "headword": "οἰκεῖος",
+    "citation": "οἰκεῖος οἰκεία οἰκεῖον",
+    "pos": "adjective",
+    "dccClass": "adjective: 1st and 2nd declension",
+    "gloss": "domestic, of the house; one’s own; fitting, suitable",
+    "semanticGroup": "Family and Friendship and the Home",
+    "feminine": "οἰκεία",
+    "neuter": "οἰκεῖον"
+  },
+  {
+    "rank": 238,
+    "headword": "κελεύω",
+    "citation": "κελεύω, κελεύσω, ἐκέλευσα, κεκέλευκα, κεκέλευσμαι, ἐκελεύσθην",
+    "pos": "verb",
+    "dccClass": "verb: -ω vowel stem",
+    "gloss": "order, bid, command (+acc. and infin.)",
+    "semanticGroup": "Law and Judgment",
+    "principalParts": [
+      "κελεύω",
+      "κελεύσω",
+      "ἐκέλευσα",
+      "κεκέλευκα",
+      "κεκέλευσμαι",
+      "ἐκελεύσθην"
+    ]
+  },
+  {
+    "rank": 239,
+    "headword": "τέλος",
+    "citation": "τέλος τέλους, τό",
+    "pos": "noun",
+    "dccClass": "noun: 3rd declension σ-stem",
+    "gloss": "end, fulfillment, achievement",
+    "semanticGroup": "Life and Death",
+    "gender": "Neut",
+    "article": "τό",
+    "genitive": "τέλους"
+  },
+  {
+    "rank": 240,
+    "headword": "ἡγέομαι",
+    "citation": "ἡγέομαι, ἡγήσομαι, ἡγησάμην, ἥγημαι",
+    "pos": "verb",
+    "dccClass": "verb: deponent",
+    "gloss": "lead, be the leader; regard, believe, think",
+    "semanticGroup": "The Mind, Perceiving and Learning",
+    "principalParts": [
+      "ἡγέομαι",
+      "ἡγήσομαι",
+      "ἡγησάμην",
+      "ἥγημαι"
+    ]
+  },
+  {
+    "rank": 241,
+    "headword": "ἄξιος",
+    "citation": "ἄξιος ἀξία ἄξιον",
+    "pos": "adjective",
+    "dccClass": "adjective: 1st and 2nd declension",
+    "gloss": "worthy, deserving",
+    "semanticGroup": "Ethics and Morals",
+    "feminine": "ἀξία",
+    "neuter": "ἄξιον"
+  },
+  {
+    "rank": 242,
+    "headword": "ἦ",
+    "citation": "ἦ",
+    "pos": "indeclinable",
+    "dccClass": "adverb",
+    "gloss": "truly (emphasizes what follows)",
+    "semanticGroup": "Particles"
+  },
+  {
+    "rank": 243,
+    "headword": "δῆλος",
+    "citation": "δῆλος δήλη δῆλον",
+    "pos": "adjective",
+    "dccClass": "adjective: 1st and 2nd declension",
+    "gloss": "visible, clear, manifest",
+    "semanticGroup": "Showing and Finding",
+    "feminine": "δήλη",
+    "neuter": "δῆλον"
+  },
+  {
+    "rank": 244,
+    "headword": "τοίνυν",
+    "citation": "τοίνυν (τοί-νυν)",
+    "pos": "indeclinable",
+    "dccClass": "adverb",
+    "gloss": "therefore, accordingly (inferential); further, moreover (transitional)",
+    "semanticGroup": "Particles"
+  },
+  {
+    "rank": 245,
+    "headword": "πολέμιος",
+    "citation": "πολέμιος πολεμία πολέμιον",
+    "pos": "adjective",
+    "dccClass": "adjective: 1st and 2nd declension",
+    "gloss": "hostile; οἱ πολέμιοι the enemy",
+    "semanticGroup": "War and Peace",
+    "feminine": "πολεμία",
+    "neuter": "πολέμιον"
+  },
+  {
+    "rank": 246,
+    "headword": "ἔρομαι",
+    "citation": "ἔρομαι, ἐρήσομαι, 2 aor. ἠρόμην",
+    "pos": "verb",
+    "dccClass": "verb: deponent",
+    "gloss": "ask, ask one about (+double acc.)",
+    "semanticGroup": "Writing and Talking",
+    "principalParts": [
+      "ἔρομαι",
+      "ἐρήσομαι",
+      "ἠρόμην"
+    ]
+  },
+  {
+    "rank": 247,
+    "headword": "ἀδελφός",
+    "citation": "ἀδελφός –οῦ, ὁ",
+    "pos": "noun",
+    "dccClass": "noun: 2nd declension",
+    "gloss": "brother",
+    "semanticGroup": "Family and Friendship and the Home",
+    "gender": "Masc",
+    "article": "ὁ",
+    "genitive": "ἀδελφοῦ"
+  },
+  {
+    "rank": 248,
+    "headword": "μέγεθος",
+    "citation": "μέγεθος μεγέθους, τό",
+    "pos": "noun",
+    "dccClass": "noun: 3rd declension σ-stem",
+    "gloss": "greatness, size, magnitude",
+    "semanticGroup": "Measurement and Numerals",
+    "gender": "Neut",
+    "article": "τό",
+    "genitive": "μεγέθους"
+  },
+  {
+    "rank": 249,
+    "headword": "εἴτε",
+    "citation": "εἴτε…εἴτε",
+    "pos": "indeclinable",
+    "dccClass": "conjunction: coordinating",
+    "gloss": "whether…or",
+    "semanticGroup": "Conjunctions/Adverbs"
+  },
+  {
+    "rank": 250,
+    "headword": "κεῖμαι",
+    "citation": "κεῖμαι, κείσομαι",
+    "pos": "verb",
+    "dccClass": "verb: deponent",
+    "gloss": "to lie, be situated, be laid up in store, be set up, be established or ordained (used as pf. pass. of τίθημι)",
+    "semanticGroup": "Work and Leisure",
+    "principalParts": [
+      "κεῖμαι",
+      "κείσομαι"
+    ]
+  },
+  {
+    "rank": 251,
+    "headword": "πολλάκις",
+    "citation": "πολλάκις",
+    "pos": "indeclinable",
+    "dccClass": "adverb",
+    "gloss": "often",
+    "semanticGroup": "Time"
+  },
+  {
+    "rank": 252,
+    "headword": "πίνω",
+    "citation": "πίνω, πίομαι, 2 aor. ἔπιον, πέπωκα, -πέπομαι, -επόθην",
+    "pos": "verb",
+    "dccClass": "verb: -ω liquid stem",
+    "gloss": "drink",
+    "semanticGroup": "The Senses and Feelings",
+    "principalParts": [
+      "πίνω",
+      "πίομαι",
+      "ἔπιον",
+      "πέπωκα",
+      "πέπομαι",
+      "επόθην"
+    ]
+  },
+  {
+    "rank": 253,
+    "headword": "χάρις",
+    "citation": "χάρις χάριτος, ἡ",
+    "pos": "noun",
+    "dccClass": "noun: 3rd declension consonant stem",
+    "gloss": "splendor, honor, glory; favor, goodwill, gratitude, thanks",
+    "semanticGroup": "Ethics and Morals",
+    "gender": "Fem",
+    "article": "ἡ",
+    "genitive": "χάριτος"
+  },
+  {
+    "rank": 254,
+    "headword": "ἔπειτα",
+    "citation": "ἔπειτα",
+    "pos": "indeclinable",
+    "dccClass": "adverb",
+    "gloss": "then, next",
+    "semanticGroup": "Time"
+  },
+  {
+    "rank": 254,
+    "headword": "ζητέω",
+    "citation": "ζητέω, ζητήσω, ἐζήτησα, ἐζήτηκα",
+    "pos": "verb",
+    "dccClass": "verb: contracted",
+    "gloss": "seek",
+    "semanticGroup": "Showing and Finding",
+    "principalParts": [
+      "ζητέω",
+      "ζητήσω",
+      "ἐζήτησα",
+      "ἐζήτηκα"
+    ]
+  },
+  {
+    "rank": 256,
+    "headword": "σχῆμα",
+    "citation": "σχῆμα σχήματος, τό",
+    "pos": "noun",
+    "dccClass": "noun: 3rd declension consonant stem",
+    "gloss": "form, figure, appearance, character",
+    "semanticGroup": "Measurement and Numerals",
+    "gender": "Neut",
+    "article": "τό",
+    "genitive": "σχήματος"
+  },
+  {
+    "rank": 257,
+    "headword": "τροφή",
+    "citation": "τροφή τροφῆς, ἡ",
+    "pos": "noun",
+    "dccClass": "noun: 1st declension",
+    "gloss": "nourishment, food",
+    "semanticGroup": "Life and Death",
+    "gender": "Fem",
+    "article": "ἡ",
+    "genitive": "τροφῆς"
+  },
+  {
+    "rank": 258,
+    "headword": "μανθάνω",
+    "citation": "μανθάνω, μαθήσομαι, ἔμαθον, μεμάθηκα",
+    "pos": "verb",
+    "dccClass": "verb: -ω liquid stem",
+    "gloss": "learn, ascertain",
+    "semanticGroup": "The Mind, Perceiving and Learning",
+    "principalParts": [
+      "μανθάνω",
+      "μαθήσομαι",
+      "ἔμαθον",
+      "μεμάθηκα"
+    ]
+  },
+  {
+    "rank": 259,
+    "headword": "ἐνταῦθα",
+    "citation": "ἐνταῦθα",
+    "pos": "indeclinable",
+    "dccClass": "adverb",
+    "gloss": "here, there",
+    "semanticGroup": "Direction"
+  },
+  {
+    "rank": 260,
+    "headword": "φεύγω",
+    "citation": "φεύγω, φεύξομαι, ἔφυγον, πέφευγα",
+    "pos": "verb",
+    "dccClass": "verb: -ω palatal stem",
+    "gloss": "flee, run away, avoid, shun",
+    "semanticGroup": "Movement",
+    "principalParts": [
+      "φεύγω",
+      "φεύξομαι",
+      "ἔφυγον",
+      "πέφευγα"
+    ]
+  },
+  {
+    "rank": 261,
+    "headword": "ἵππος",
+    "citation": "ἵππος ἵππου, ὁ",
+    "pos": "noun",
+    "dccClass": "noun: 2nd declension",
+    "gloss": "horse",
+    "semanticGroup": "Animals and Plants",
+    "gender": "Masc",
+    "article": "ὁ",
+    "genitive": "ἵππου"
+  },
+  {
+    "rank": 262,
+    "headword": "κόσμος",
+    "citation": "κόσμος κόσμου, ὁ",
+    "pos": "noun",
+    "dccClass": "noun: 2nd declension",
+    "gloss": "order; ornament, decoration, adornment; world, universe",
+    "semanticGroup": "World Order",
+    "gender": "Masc",
+    "article": "ὁ",
+    "genitive": "κόσμου"
+  },
+  {
+    "rank": 263,
+    "headword": "αἷμα",
+    "citation": "αἷμα αἵματος, τό",
+    "pos": "noun",
+    "dccClass": "noun: 3rd declension consonant stem",
+    "gloss": "blood",
+    "semanticGroup": "Body Parts",
+    "gender": "Neut",
+    "article": "τό",
+    "genitive": "αἵματος"
+  },
+  {
+    "rank": 264,
+    "headword": "αἱρέω",
+    "citation": "αἱρέω, αἱρήσω, 2 aor. εἷλον, ᾕρηκα, ᾕρημαι, ᾑρέθην",
+    "pos": "verb",
+    "dccClass": "verb: contracted",
+    "gloss": "take, grasp, take by force; (mid.) choose",
+    "semanticGroup": "Taking and Giving",
+    "principalParts": [
+      "αἱρέω",
+      "αἱρήσω",
+      "εἷλον",
+      "ᾕρηκα",
+      "ᾕρημαι",
+      "ᾑρέθην"
+    ]
+  },
+  {
+    "rank": 265,
+    "headword": "προστίθημι",
+    "citation": "προστίθημι, προσθήσω, προσέθηκα, προστέθηκα, προστέθειμαι (but commonly προσκεῖμαι instead), προσετέθην",
+    "pos": "verb",
+    "dccClass": "verb: -μι",
+    "gloss": "add; (med.) join",
+    "semanticGroup": "Taking and Giving",
+    "principalParts": [
+      "προστίθημι",
+      "προσθήσω",
+      "προσέθηκα",
+      "προστέθηκα",
+      "προστέθειμαι",
+      "προσετέθην"
+    ]
+  },
+  {
+    "rank": 266,
+    "headword": "ἀξιόω",
+    "citation": "ἀξιόω, ἀξιώσω, ἠξίωσα, ἠξίωκα, ἠξίωμαι, ἠξιώθην",
+    "pos": "verb",
+    "dccClass": "verb: contracted",
+    "gloss": "consider worthy",
+    "semanticGroup": "Ethics and Morals",
+    "principalParts": [
+      "ἀξιόω",
+      "ἀξιώσω",
+      "ἠξίωσα",
+      "ἠξίωκα",
+      "ἠξίωμαι",
+      "ἠξιώθην"
+    ]
+  },
+  {
+    "rank": 267,
+    "headword": "ἕως",
+    "citation": "ἕως",
+    "pos": "indeclinable",
+    "dccClass": "conjunction: subordinating",
+    "gloss": "until; while, so long as",
+    "semanticGroup": "Time"
+  },
+  {
+    "rank": 268,
+    "headword": "νέος",
+    "citation": "νέος νέα νέον",
+    "pos": "adjective",
+    "dccClass": "adjective: 1st and 2nd declension",
+    "gloss": "young, new, fresh",
+    "semanticGroup": "Characteristics",
+    "feminine": "νέα",
+    "neuter": "νέον"
+  },
+  {
+    "rank": 269,
+    "headword": "ἔοικα",
+    "citation": "ἔοικα, ptc. εἰκώς",
+    "pos": "verb",
+    "dccClass": "verb: irregular",
+    "gloss": "be like, look like (+dat.); seem; befit",
+    "semanticGroup": "Characteristics",
+    "principalParts": [
+      "ἔοικα"
+    ]
+  },
+  {
+    "rank": 270,
+    "headword": "κἄν",
+    "citation": "κἄν (καὶ-ἄν)",
+    "pos": "indeclinable",
+    "dccClass": "conjunction: subordinating",
+    "gloss": "even if (+subj.)",
+    "semanticGroup": "Conjunctions/Adverbs"
+  },
+  {
+    "rank": 271,
+    "headword": "καθίστημι",
+    "citation": "καθίστημι, καταστήσω, κατέστησα, κατέστην, καθέστηκα, plupf. καθειστήκη, κατεστάθην",
+    "pos": "verb",
+    "dccClass": "verb: -μι",
+    "gloss": "set down, establish; bring into a certain state, render",
+    "semanticGroup": "Work and Leisure",
+    "principalParts": [
+      "καθίστημι",
+      "καταστήσω",
+      "κατέστησα",
+      "κατέστην",
+      "καθέστηκα",
+      "κατεστάθην"
+    ]
+  },
+  {
+    "rank": 272,
+    "headword": "τέχνη",
+    "citation": "τέχνη τέχνης, ἡ",
+    "pos": "noun",
+    "dccClass": "noun: 1st declension",
+    "gloss": "art, skill, craft",
+    "semanticGroup": "Government and Society",
+    "gender": "Fem",
+    "article": "ἡ",
+    "genitive": "τέχνης"
+  },
+  {
+    "rank": 273,
+    "headword": "χρῆμα",
+    "citation": "χρῆμα χρήματος, τό",
+    "pos": "noun",
+    "dccClass": "noun: 3rd declension consonant stem",
+    "gloss": "thing, matter; (more commonly in pl.) goods or property, esp. money",
+    "semanticGroup": "Government and Society",
+    "gender": "Neut",
+    "article": "τό",
+    "genitive": "χρήματος"
+  },
+  {
+    "rank": 274,
+    "headword": "σῴζω",
+    "citation": "σῴζω, σώσω, ἔσωσα, σέσωκα, ἐσώθην",
+    "pos": "verb",
+    "dccClass": "verb: -ω dental stem",
+    "gloss": "save",
+    "semanticGroup": "Help and Safety",
+    "principalParts": [
+      "σῴζω",
+      "σώσω",
+      "ἔσωσα",
+      "σέσωκα",
+      "ἐσώθην"
+    ]
+  },
+  {
+    "rank": 275,
+    "headword": "πέμπω",
+    "citation": "πέμπω, πέμψω, ἔπεμψα, πέπομφα, πέπεμμαι, ἐπέμφθην",
+    "pos": "verb",
+    "dccClass": "verb: -ω labial stem",
+    "gloss": "send",
+    "semanticGroup": "Movement",
+    "principalParts": [
+      "πέμπω",
+      "πέμψω",
+      "ἔπεμψα",
+      "πέπομφα",
+      "πέπεμμαι",
+      "ἐπέμφθην"
+    ]
+  },
+  {
+    "rank": 276,
+    "headword": "φωνή",
+    "citation": "φωνή φωνῆς, ἡ",
+    "pos": "noun",
+    "dccClass": "noun: 1st declension",
+    "gloss": "sound, voice",
+    "semanticGroup": "The Senses and Feelings",
+    "gender": "Fem",
+    "article": "ἡ",
+    "genitive": "φωνῆς"
+  },
+  {
+    "rank": 277,
+    "headword": "ἕνεκα",
+    "citation": "ἕνεκα",
+    "pos": "indeclinable",
+    "dccClass": "preposition",
+    "gloss": "on account of, for the sake of (+gen.)",
+    "semanticGroup": "Prepositions without Direction"
+  },
+  {
+    "rank": 278,
+    "headword": "ἀπόλλυμι",
+    "citation": "ἀπόλλυμι, ἀπολῶ, ἀπώλεσα, 2 aor. mid. ἀπωλόμην, pf. ἀπολώλεκα (“I have utterly destroyed”) or ἀπόλωλα (“I am undone”)",
+    "pos": "verb",
+    "dccClass": "verb: -μι",
+    "gloss": "kill, destroy; (mid.) perish, die",
+    "semanticGroup": "Life and Death",
+    "principalParts": [
+      "ἀπόλλυμι",
+      "ἀπολῶ",
+      "ἀπώλεσα",
+      "ἀπωλόμην",
+      "ἀπολώλεκα"
+    ]
+  },
+  {
+    "rank": 279,
+    "headword": "θάνατος",
+    "citation": "θάνατος θανάτου, ὁ",
+    "pos": "noun",
+    "dccClass": "noun: 2nd declension",
+    "gloss": "death",
+    "semanticGroup": "Life and Death",
+    "gender": "Masc",
+    "article": "ὁ",
+    "genitive": "θανάτου"
+  },
+  {
+    "rank": 280,
+    "headword": "νύξ",
+    "citation": "νύξ νυκτός, ἡ",
+    "pos": "noun",
+    "dccClass": "noun: 3rd declension consonant stem",
+    "gloss": "night",
+    "semanticGroup": "World Order",
+    "gender": "Fem",
+    "article": "ἡ",
+    "genitive": "νυκτός"
+  },
+  {
+    "rank": 281,
+    "headword": "ὁδός",
+    "citation": "ὁδός ὁδοῦ, ἡ",
+    "pos": "noun",
+    "dccClass": "noun: 2nd declension",
+    "gloss": "road, way, path",
+    "semanticGroup": "Government and Society",
+    "gender": "Fem",
+    "article": "ἡ",
+    "genitive": "ὁδοῦ"
+  },
+  {
+    "rank": 282,
+    "headword": "ἔθνος",
+    "citation": "ἔθνος ἔθνους, τό",
+    "pos": "noun",
+    "dccClass": "noun: 3rd declension σ-stem",
+    "gloss": "nation",
+    "semanticGroup": "Government and Society",
+    "gender": "Neut",
+    "article": "τό",
+    "genitive": "ἔθνους"
+  },
+  {
+    "rank": 283,
+    "headword": "ἀποδίδωμι",
+    "citation": "ἀποδίδωμι, ἀποδώσω, ἀπέδωκα, ἀποδέδωκα, ἀποδέδομαι, ἀπεδόθην",
+    "pos": "verb",
+    "dccClass": "verb: -μι",
+    "gloss": "give back; render; allow; (mid.) sell",
+    "semanticGroup": "Taking and Giving",
+    "principalParts": [
+      "ἀποδίδωμι",
+      "ἀποδώσω",
+      "ἀπέδωκα",
+      "ἀποδέδωκα",
+      "ἀποδέδομαι",
+      "ἀπεδόθην"
+    ]
+  },
+  {
+    "rank": 284,
+    "headword": "νοῦς",
+    "citation": "νοῦς (νόος), νοῦ (νόου), ὁ",
+    "pos": "noun",
+    "dccClass": "noun: 2nd declension",
+    "gloss": "mind, perception, sense",
+    "semanticGroup": "The Mind, Perceiving and Learning",
+    "gender": "Masc",
+    "article": "ὁ",
+    "genitive": "νόος"
+  },
+  {
+    "rank": 285,
+    "headword": "μένω",
+    "citation": "μένω, μενῶ, ἔμεινα, μεμένηκα",
+    "pos": "verb",
+    "dccClass": "verb: -ω liquid stem",
+    "gloss": "stay, remain, endure, await",
+    "semanticGroup": "Movement",
+    "principalParts": [
+      "μένω",
+      "μενῶ",
+      "ἔμεινα",
+      "μεμένηκα"
+    ]
+  },
+  {
+    "rank": 286,
+    "headword": "ἀποθνῄσκω",
+    "citation": "ἀποθνῄσκω, ἀποθανοῦμαι, 2 aor. ἀπέθανον, ἀποτέθνηκα",
+    "pos": "verb",
+    "dccClass": "verb: -ω palatal stem",
+    "gloss": "die",
+    "semanticGroup": "Life and Death",
+    "principalParts": [
+      "ἀποθνῄσκω",
+      "ἀποθανοῦμαι",
+      "ἀπέθανον",
+      "ἀποτέθνηκα"
+    ]
+  },
+  {
+    "rank": 287,
+    "headword": "πάνυ",
+    "citation": "πάνυ",
+    "pos": "indeclinable",
+    "dccClass": "adverb",
+    "gloss": "altogether, entirely",
+    "semanticGroup": "Conjunctions/Adverbs"
+  },
+  {
+    "rank": 288,
+    "headword": "εὖ",
+    "citation": "εὖ",
+    "pos": "indeclinable",
+    "dccClass": "adverb",
+    "gloss": "well (opp. κακῶς); thoroughly, competently; happily, fortunately",
+    "semanticGroup": "Conjunctions/Adverbs"
+  },
+  {
+    "rank": 289,
+    "headword": "κρίνω",
+    "citation": "κρίνω, κρινῶ, ἔκρινα, κέκρικα, κέκριμαι, ἐκρίθην",
+    "pos": "verb",
+    "dccClass": "verb: -ω liquid stem",
+    "gloss": "judge, decide, determine",
+    "semanticGroup": "Law and Judgment",
+    "principalParts": [
+      "κρίνω",
+      "κρινῶ",
+      "ἔκρινα",
+      "κέκρικα",
+      "κέκριμαι",
+      "ἐκρίθην"
+    ]
+  },
+  {
+    "rank": 290,
+    "headword": "ἀναιρέω",
+    "citation": "ἀναιρέω, ἀναιρήσω, ἀνεῖλον, ἀνῄρηκα, ἀνῄρημαι, ἀνῃρέθην",
+    "pos": "verb",
+    "dccClass": "verb: contracted",
+    "gloss": "raise, take up; kill, destroy",
+    "semanticGroup": "War and Peace",
+    "principalParts": [
+      "ἀναιρέω",
+      "ἀναιρήσω",
+      "ἀνεῖλον",
+      "ἀνῄρηκα",
+      "ἀνῄρημαι",
+      "ἀνῃρέθην"
+    ]
+  },
+  {
+    "rank": 291,
+    "headword": "μακρός",
+    "citation": "μακρός –ά –όν",
+    "pos": "adjective",
+    "dccClass": "adjective: 1st and 2nd declension",
+    "gloss": "long, tall, large, long-lasting",
+    "semanticGroup": "Measurement and Numerals",
+    "feminine": "μακρά",
+    "neuter": "μακρόν"
+  },
+  {
+    "rank": 292,
+    "headword": "ἥκω",
+    "citation": "ἥκω, ἥξω, pf. ἧκα",
+    "pos": "verb",
+    "dccClass": "verb: -ω palatal stem",
+    "gloss": "I have come, I am present",
+    "semanticGroup": "Movement",
+    "principalParts": [
+      "ἥκω",
+      "ἥξω",
+      "ἧκα"
+    ]
+  },
+  {
+    "rank": 293,
+    "headword": "ἡδονή",
+    "citation": "ἡδονή –ῆς, ἡ",
+    "pos": "noun",
+    "dccClass": "noun: 1st declension",
+    "gloss": "pleasure, enjoyment",
+    "semanticGroup": "Work and Leisure",
+    "gender": "Fem",
+    "article": "ἡ",
+    "genitive": "ἡδονῆς"
+  },
+  {
+    "rank": 294,
+    "headword": "μήτηρ",
+    "citation": "μήτηρ μητρός, ἡ",
+    "pos": "noun",
+    "dccClass": "noun: 3rd declension irregular",
+    "gloss": "mother",
+    "semanticGroup": "Family and Friendship and the Home",
+    "gender": "Fem",
+    "article": "ἡ",
+    "genitive": "μητρός"
+  },
+  {
+    "rank": 295,
+    "headword": "δεινός",
+    "citation": "δεινός –ή –όν",
+    "pos": "adjective",
+    "dccClass": "adjective: 1st and 2nd declension",
+    "gloss": "awesome, terrible; clever, clever at (+infin.)",
+    "semanticGroup": "Characteristics",
+    "feminine": "δεινή",
+    "neuter": "δεινόν"
+  },
+  {
+    "rank": 296,
+    "headword": "διαφορά",
+    "citation": "διαφορά –ᾶς, ἡ",
+    "pos": "noun",
+    "dccClass": "noun: 1st declension",
+    "gloss": "difference, disagreement",
+    "semanticGroup": "Law and Judgment",
+    "gender": "Fem",
+    "article": "ἡ",
+    "genitive": "διαφορᾶς"
+  },
+  {
+    "rank": 297,
+    "headword": "κρατέω",
+    "citation": "κρατέω, κρατήσω, ἐκράτησα, κεκράτηκα, κεκράτημαι, ἐκρατήθην",
+    "pos": "verb",
+    "dccClass": "verb: contracted",
+    "gloss": "be victorious, conquer, rule, surpass, excel (+gen.)",
+    "semanticGroup": "Government and Society",
+    "principalParts": [
+      "κρατέω",
+      "κρατήσω",
+      "ἐκράτησα",
+      "κεκράτηκα",
+      "κεκράτημαι",
+      "ἐκρατήθην"
+    ]
+  },
+  {
+    "rank": 298,
+    "headword": "δῆμος",
+    "citation": "δῆμος δήμου, ὁ",
+    "pos": "noun",
+    "dccClass": "noun: 2nd declension",
+    "gloss": "the (common) people; country district (opp. πόλις)",
+    "semanticGroup": "Humanity and Being",
+    "gender": "Masc",
+    "article": "ὁ",
+    "genitive": "δήμου"
+  },
+  {
+    "rank": 299,
+    "headword": "οὐρανός",
+    "citation": "οὐρανός –οῦ, ὁ",
+    "pos": "noun",
+    "dccClass": "noun: 2nd declension",
+    "gloss": "sky, heaven",
+    "semanticGroup": "World Order",
+    "gender": "Masc",
+    "article": "ὁ",
+    "genitive": "οὐρανοῦ"
+  },
+  {
+    "rank": 300,
+    "headword": "ἕπομαι",
+    "citation": "ἕπομαι ἕψομαι, 2 aor. ἑσπόμην",
+    "pos": "verb",
+    "dccClass": "verb: deponent",
+    "gloss": "follow",
+    "semanticGroup": "Movement",
+    "principalParts": [
+      "ἕπομαι",
+      "ἑσπόμην"
+    ]
+  },
+  {
+    "rank": 301,
+    "headword": "ἥσσων",
+    "citation": "ἥσσων ἧσσον",
+    "pos": "adjective",
+    "dccClass": "adjective: 3rd declension -ων, -ον",
+    "gloss": "less, weaker (comp. of κακός or μικρός)",
+    "semanticGroup": "Characteristics",
+    "neuter": "ἧσσον"
+  },
+  {
+    "rank": 302,
+    "headword": "ὄρος",
+    "citation": "ὄρος ὄρους, τό",
+    "pos": "noun",
+    "dccClass": "noun: 3rd declension σ-stem",
+    "gloss": "mountain, hill",
+    "semanticGroup": "Earth",
+    "gender": "Neut",
+    "article": "τό",
+    "genitive": "ὄρους"
+  },
+  {
+    "rank": 303,
+    "headword": "πλήν",
+    "citation": "πλήν",
+    "pos": "indeclinable",
+    "dccClass": "preposition",
+    "gloss": "(prep.) except (+gen.); (conj.) except that, unless, but",
+    "semanticGroup": "Prepositions without Direction"
+  },
+  {
+    "rank": 304,
+    "headword": "τέτταρες",
+    "citation": "τέτταρες τέτταρα",
+    "pos": "adjective",
+    "dccClass": "adjective: numeral",
+    "gloss": "four",
+    "semanticGroup": "Measurements and Numerals",
+    "neuter": "τέτταρα"
+  },
+  {
+    "rank": 305,
+    "headword": "δυνατός",
+    "citation": "δυνατός –ή –όν",
+    "pos": "adjective",
+    "dccClass": "adjective: 1st and 2nd declension",
+    "gloss": "strong, powerful, able",
+    "semanticGroup": "Characteristics",
+    "feminine": "δυνατή",
+    "neuter": "δυνατόν"
+  },
+  {
+    "rank": 306,
+    "headword": "οἶκος",
+    "citation": "οἶκος οἴκου, ὁ",
+    "pos": "noun",
+    "dccClass": "noun: 2nd declension",
+    "gloss": "house, home, family",
+    "semanticGroup": "Family and Friendship and the Home",
+    "gender": "Masc",
+    "article": "ὁ",
+    "genitive": "οἴκου"
+  },
+  {
+    "rank": 307,
+    "headword": "ἄριστος",
+    "citation": "ἄριστος ἀρίστη ἄριστον",
+    "pos": "adjective",
+    "dccClass": "adjective: 1st and 2nd declension",
+    "gloss": "best, noblest (superl. of ἀγαθός)",
+    "semanticGroup": "Ethics and Morals",
+    "feminine": "ἀρίστη",
+    "neuter": "ἄριστον"
+  },
+  {
+    "rank": 308,
+    "headword": "ῥᾴδιος",
+    "citation": "ῥᾴδιος ῥᾳδία ῥᾴδιον",
+    "pos": "adjective",
+    "dccClass": "adjective: 1st and 2nd declension",
+    "gloss": "easy",
+    "semanticGroup": "Characteristics",
+    "feminine": "ῥᾳδία",
+    "neuter": "ῥᾴδιον"
+  },
+  {
+    "rank": 309,
+    "headword": "ἀφαιρέω",
+    "citation": "ἀφαιρέω, ἀφαιρήσω, ἀφεῖλον, ἀφῄρηκα, ἀφῄρημαι, ἀφῃρέθην",
+    "pos": "verb",
+    "dccClass": "verb: contracted",
+    "gloss": "take from, take away",
+    "semanticGroup": "Taking and Giving",
+    "principalParts": [
+      "ἀφαιρέω",
+      "ἀφαιρήσω",
+      "ἀφεῖλον",
+      "ἀφῄρηκα",
+      "ἀφῄρημαι",
+      "ἀφῃρέθην"
+    ]
+  },
+  {
+    "rank": 310,
+    "headword": "τύχη",
+    "citation": "τύχη τύχης, ἡ",
+    "pos": "noun",
+    "dccClass": "noun: 1st declension",
+    "gloss": "luck, fortune (good or bad), fate, chance",
+    "semanticGroup": "Life and Death",
+    "gender": "Fem",
+    "article": "ἡ",
+    "genitive": "τύχης"
+  },
+  {
+    "rank": 311,
+    "headword": "πρόσωπον",
+    "citation": "πρόσωπον προσώπου, τό",
+    "pos": "noun",
+    "dccClass": "noun: 2nd declension",
+    "gloss": "face, mask, person",
+    "semanticGroup": "Body Parts",
+    "gender": "Neut",
+    "article": "τό",
+    "genitive": "προσώπου"
+  },
+  {
+    "rank": 312,
+    "headword": "πιστεύω",
+    "citation": "πιστεύω, πιστεύσω, ἐπίστευσα, πεπίστευκα, πεπίστευμαι, ἐπιστεύθην",
+    "pos": "verb",
+    "dccClass": "verb: -ω vowel stem",
+    "gloss": "trust, rely on, believe in (+dat.)",
+    "semanticGroup": "The Senses and Feelings",
+    "principalParts": [
+      "πιστεύω",
+      "πιστεύσω",
+      "ἐπίστευσα",
+      "πεπίστευκα",
+      "πεπίστευμαι",
+      "ἐπιστεύθην"
+    ]
+  },
+  {
+    "rank": 313,
+    "headword": "διδάσκω",
+    "citation": "διδάσκω, διδάξω, ἐδίδαξα, δεδίδαχα, δεδίδαγμαι, ἐδιδάχθην",
+    "pos": "verb",
+    "dccClass": "verb: -ω palatal stem",
+    "gloss": "teach",
+    "semanticGroup": "The Mind, Perceiving and Learning",
+    "principalParts": [
+      "διδάσκω",
+      "διδάξω",
+      "ἐδίδαξα",
+      "δεδίδαχα",
+      "δεδίδαγμαι",
+      "ἐδιδάχθην"
+    ]
+  },
+  {
+    "rank": 314,
+    "headword": "ἄνω",
+    "citation": "ἄνω",
+    "pos": "indeclinable",
+    "dccClass": "adverb",
+    "gloss": "up, upwards",
+    "semanticGroup": "Direction"
+  },
+  {
+    "rank": 315,
+    "headword": "τάσσω",
+    "citation": "τάσσω, τάξω, ἔταξα, τέταχα, τέταγμαι, ἐτάχθην",
+    "pos": "verb",
+    "dccClass": "verb: -ω palatal stem",
+    "gloss": "arrange, put in order",
+    "semanticGroup": "Government and Society",
+    "principalParts": [
+      "τάσσω",
+      "τάξω",
+      "ἔταξα",
+      "τέταχα",
+      "τέταγμαι",
+      "ἐτάχθην"
+    ]
+  },
+  {
+    "rank": 316,
+    "headword": "ὀφθαλμός",
+    "citation": "ὀφθαλμός –οῦ, ὁ",
+    "pos": "noun",
+    "dccClass": "noun: 2nd declension",
+    "gloss": "eye",
+    "semanticGroup": "Body Parts",
+    "gender": "Masc",
+    "article": "ὁ",
+    "genitive": "ὀφθαλμοῦ"
+  },
+  {
+    "rank": 317,
+    "headword": "δέχομαι",
+    "citation": "δέχομαι, δέξομαι, ἐδεξάμην, δέδεγμαι, -εδέχθην",
+    "pos": "verb",
+    "dccClass": "verb: deponent",
+    "gloss": "take, accept; welcome, entertain",
+    "semanticGroup": "Family and Friendship and the Home",
+    "principalParts": [
+      "δέχομαι",
+      "δέξομαι",
+      "ἐδεξάμην",
+      "δέδεγμαι",
+      "εδέχθην"
+    ]
+  },
+  {
+    "rank": 318,
+    "headword": "ἀφικνέομαι",
+    "citation": "ἀφικνέομαι, ἀφίξομαι, 2 aor. ἀφικόμην, ἀφῖγμαι",
+    "pos": "verb",
+    "dccClass": "verb: deponent",
+    "gloss": "come to, arrive at",
+    "semanticGroup": "Movement",
+    "principalParts": [
+      "ἀφικνέομαι",
+      "ἀφίξομαι",
+      "ἀφικόμην",
+      "ἀφῖγμαι"
+    ]
+  },
+  {
+    "rank": 319,
+    "headword": "ἱκανός",
+    "citation": "ἱκανός –ή –όν",
+    "pos": "adjective",
+    "dccClass": "adjective: 1st and 2nd declension",
+    "gloss": "sufficient, enough; competent, able to (+infin.)",
+    "semanticGroup": "Help and Safety",
+    "feminine": "ἱκανή",
+    "neuter": "ἱκανόν"
+  },
+  {
+    "rank": 320,
+    "headword": "ἐργάζομαι",
+    "citation": "ἐργάζομαι, ἐργάσομαι, εἰργασάμην, εἴργασμαι",
+    "pos": "verb",
+    "dccClass": "verb: deponent",
+    "gloss": "work, labor",
+    "semanticGroup": "Work and Leisure",
+    "principalParts": [
+      "ἐργάζομαι",
+      "ἐργάσομαι",
+      "εἰργασάμην",
+      "εἴργασμαι"
+    ]
+  },
+  {
+    "rank": 321,
+    "headword": "μάχη",
+    "citation": "μάχη μάχης, ἡ",
+    "pos": "noun",
+    "dccClass": "noun: 1st declension",
+    "gloss": "battle",
+    "semanticGroup": "War and Peace",
+    "gender": "Fem",
+    "article": "ἡ",
+    "genitive": "μάχης"
+  },
+  {
+    "rank": 322,
+    "headword": "τρέφω",
+    "citation": "τρέφω, θρέψω, ἔθρεψα, τέθραμμαι, ἐτράφην",
+    "pos": "verb",
+    "dccClass": "verb: -ω labial stem",
+    "gloss": "nourish, feed, support, maintain; rear, educate",
+    "semanticGroup": "Life and Death",
+    "principalParts": [
+      "τρέφω",
+      "θρέψω",
+      "ἔθρεψα",
+      "τέθραμμαι",
+      "ἐτράφην"
+    ]
+  },
+  {
+    "rank": 323,
+    "headword": "ἀδύνατος",
+    "citation": "ἀδύνατος –ον",
+    "pos": "adjective",
+    "dccClass": "adjective: 1st and 2nd declension",
+    "gloss": "impossible; powerless",
+    "semanticGroup": "Government and Society",
+    "neuter": "ἀδύνατον"
+  },
+  {
+    "rank": 324,
+    "headword": "ἀκριβής",
+    "citation": "ἀκριβής –ές",
+    "pos": "indeclinable",
+    "dccClass": "adjective",
+    "gloss": "exact, accurate, precise",
+    "semanticGroup": "adjective: 3rd declension -ης, -ες"
+  },
+  {
+    "rank": 326,
+    "headword": "ὅθεν",
+    "citation": "ὅθεν",
+    "pos": "indeclinable",
+    "dccClass": "adverb",
+    "gloss": "from where, whence",
+    "semanticGroup": "Direction"
+  },
+  {
+    "rank": 327,
+    "headword": "στόμα",
+    "citation": "στόμα στόματος, τό",
+    "pos": "noun",
+    "dccClass": "noun: 3rd declension consonant stem",
+    "gloss": "mouth, face, opening",
+    "semanticGroup": "Body Parts",
+    "gender": "Neut",
+    "article": "τό",
+    "genitive": "στόματος"
+  },
+  {
+    "rank": 328,
+    "headword": "χωρίς",
+    "citation": "χωρίς",
+    "pos": "indeclinable",
+    "dccClass": "adverb",
+    "gloss": "separately, apart; (+gen.) without, separate from",
+    "semanticGroup": "Direction"
+  },
+  {
+    "rank": 329,
+    "headword": "κρείσσων",
+    "citation": "κρείσσων κρεῖσσον",
+    "pos": "adjective",
+    "dccClass": "adjective: 3rd declension -ων, -ον",
+    "gloss": "stronger, mightier; better, more excellent (comp. of ἀγαθός)",
+    "semanticGroup": "Characteristics",
+    "neuter": "κρεῖσσον"
+  },
+  {
+    "rank": 330,
+    "headword": "βραχύς",
+    "citation": "βραχύς βραχεῖα βραχύ",
+    "pos": "adjective",
+    "dccClass": "adjective: -ύς, -εῖα, -ύ",
+    "gloss": "brief, short",
+    "semanticGroup": "Characteristics",
+    "feminine": "βραχεῖα",
+    "neuter": "βραχύ"
+  },
+  {
+    "rank": 331,
+    "headword": "ἰσχυρός",
+    "citation": "ἰσχυρός –ά –όν",
+    "pos": "adjective",
+    "dccClass": "adjective: 1st and 2nd declension",
+    "gloss": "strong",
+    "semanticGroup": "Characteristics",
+    "feminine": "ἰσχυρά",
+    "neuter": "ἰσχυρόν"
+  },
+  {
+    "rank": 332,
+    "headword": "ἀλήθεια",
+    "citation": "ἀλήθεια ἀληθείας, ἡ",
+    "pos": "noun",
+    "dccClass": "noun: 1st declension",
+    "gloss": "truth",
+    "semanticGroup": "Ethics and Morals",
+    "gender": "Fem",
+    "article": "ἡ",
+    "genitive": "ἀληθείας"
+  },
+  {
+    "rank": 333,
+    "headword": "δίκη",
+    "citation": "δίκη δίκης, ἡ",
+    "pos": "noun",
+    "dccClass": "noun: 1st declension",
+    "gloss": "justice, lawsuit, trial, penalty",
+    "semanticGroup": "Law and Judgment",
+    "gender": "Fem",
+    "article": "ἡ",
+    "genitive": "δίκης"
+  },
+  {
+    "rank": 334,
+    "headword": "χωρίον",
+    "citation": "χωρίον χωρίου, τό",
+    "pos": "noun",
+    "dccClass": "noun: 2nd declension",
+    "gloss": "place, spot, district",
+    "semanticGroup": "Earth",
+    "gender": "Neut",
+    "article": "τό",
+    "genitive": "χωρίου"
+  },
+  {
+    "rank": 335,
+    "headword": "ἡδύς",
+    "citation": "ἡδύς ἡδεῖα ἡδύ",
+    "pos": "adjective",
+    "dccClass": "adjective: -ύς, -εῖα, -ύ",
+    "gloss": "sweet, pleasant",
+    "semanticGroup": "Characteristics",
+    "feminine": "ἡδεῖα",
+    "neuter": "ἡδύ"
+  },
+  {
+    "rank": 336,
+    "headword": "νόσος",
+    "citation": "νόσος νόσου, ὁ",
+    "pos": "noun",
+    "dccClass": "noun: 2nd declension",
+    "gloss": "disease, sickness",
+    "semanticGroup": "Life and Death",
+    "gender": "Masc",
+    "article": "ὁ",
+    "genitive": "νόσου"
+  },
+  {
+    "rank": 337,
+    "headword": "λίθος",
+    "citation": "λίθος λίθου, ὁ",
+    "pos": "noun",
+    "dccClass": "noun: 2nd declension",
+    "gloss": "stone",
+    "semanticGroup": "Earth",
+    "gender": "Masc",
+    "article": "ὁ",
+    "genitive": "λίθου"
+  },
+  {
+    "rank": 338,
+    "headword": "παλαιός",
+    "citation": "παλαιός –ά –όν",
+    "pos": "adjective",
+    "dccClass": "adjective: 1st and 2nd declension",
+    "gloss": "old, ancient",
+    "semanticGroup": "Characteristics",
+    "feminine": "παλαιά",
+    "neuter": "παλαιόν"
+  },
+  {
+    "rank": 339,
+    "headword": "ἀφίημι",
+    "citation": "ἀφίημι, ἀφήσω, ἀφῆκα, ἀφεῖκα, ἀφεῖμαι, ἀφείθην",
+    "pos": "verb",
+    "dccClass": "verb: -μι",
+    "gloss": "send away, let go; let alone, neglect",
+    "semanticGroup": "Taking and Giving",
+    "principalParts": [
+      "ἀφίημι",
+      "ἀφήσω",
+      "ἀφῆκα",
+      "ἀφεῖκα",
+      "ἀφεῖμαι",
+      "ἀφείθην"
+    ]
+  },
+  {
+    "rank": 340,
+    "headword": "ἄλλως",
+    "citation": "ἄλλως",
+    "pos": "indeclinable",
+    "dccClass": "adverb",
+    "gloss": "otherwise",
+    "semanticGroup": "Pronouns/Interrogatives"
+  },
+  {
+    "rank": 341,
+    "headword": "πρᾶξις",
+    "citation": "πρᾶξις πράξεως, ἡ",
+    "pos": "noun",
+    "dccClass": "noun: 3rd declension ι-stem",
+    "gloss": "action, transaction, business",
+    "semanticGroup": "Work and Leisure",
+    "gender": "Fem",
+    "article": "ἡ",
+    "genitive": "πράξεως"
+  },
+  {
+    "rank": 342,
+    "headword": "σαφής",
+    "citation": "σαφής σαφές",
+    "pos": "adjective",
+    "dccClass": "adjective: 3rd declension -ης, -ες",
+    "gloss": "clear, distinct, plain",
+    "semanticGroup": "Showing and Finding",
+    "neuter": "σαφές"
+  },
+  {
+    "rank": 343,
+    "headword": "σοφός",
+    "citation": "σοφός –ή –όν",
+    "pos": "adjective",
+    "dccClass": "adjective: 1st and 2nd declension",
+    "gloss": "wise, clever, skilled",
+    "semanticGroup": "Characteristics",
+    "feminine": "σοφή",
+    "neuter": "σοφόν"
+  },
+  {
+    "rank": 344,
+    "headword": "νικάω",
+    "citation": "νικάω, νικήσω, ἐνίκησα, νενίκηκα, νενίκημαι, ἐνικήθην",
+    "pos": "verb",
+    "dccClass": "verb: contracted",
+    "gloss": "conquer, win",
+    "semanticGroup": "War and Peace",
+    "principalParts": [
+      "νικάω",
+      "νικήσω",
+      "ἐνίκησα",
+      "νενίκηκα",
+      "νενίκημαι",
+      "ἐνικήθην"
+    ]
+  },
+  {
+    "rank": 345,
+    "headword": "ὁμολογέω",
+    "citation": "ὁμολογέω, ὁμολογήσω, ὡμολόγησα, ὡμολόγηκα, ὡμολόγημαι, ὡμολογήθην",
+    "pos": "verb",
+    "dccClass": "verb: contracted",
+    "gloss": "agree with, say the same thing as (+dat.)",
+    "semanticGroup": "Law and Judgment",
+    "principalParts": [
+      "ὁμολογέω",
+      "ὁμολογήσω",
+      "ὡμολόγησα",
+      "ὡμολόγηκα",
+      "ὡμολόγημαι",
+      "ὡμολογήθην"
+    ]
+  },
+  {
+    "rank": 346,
+    "headword": "ναός",
+    "citation": "ναός (νεώς) ναοῦ (νεώ), ὁ",
+    "pos": "noun",
+    "dccClass": "noun: 2nd declension",
+    "gloss": "temple",
+    "semanticGroup": "Religion",
+    "gender": "Masc",
+    "article": "ὁ",
+    "genitive": "νεώς"
+  },
+  {
+    "rank": 347,
+    "headword": "αὖ",
+    "citation": "αὖ, αὖθις",
+    "pos": "indeclinable",
+    "dccClass": "adverb",
+    "gloss": "moreover; on the other hand; back (again)",
+    "semanticGroup": "Particles"
+  },
+  {
+    "rank": 348,
+    "headword": "πατρίς",
+    "citation": "πατρίς πατρίδος, ἡ",
+    "pos": "noun",
+    "dccClass": "noun: 3rd declension consonant stem",
+    "gloss": "fatherland",
+    "semanticGroup": "Government and Society",
+    "gender": "Fem",
+    "article": "ἡ",
+    "genitive": "πατρίδος"
+  },
+  {
+    "rank": 349,
+    "headword": "ὀξύς",
+    "citation": "ὀξύς ὀξεῖα ὀξύ",
+    "pos": "adjective",
+    "dccClass": "adjective: -ύς, -εῖα, -ύ",
+    "gloss": "sharp, keen, shrill, pungent",
+    "semanticGroup": "Characteristics",
+    "feminine": "ὀξεῖα",
+    "neuter": "ὀξύ"
+  },
+  {
+    "rank": 350,
+    "headword": "καίτοι",
+    "citation": "καίτοι (καί-τοι)",
+    "pos": "indeclinable",
+    "dccClass": "adverb",
+    "gloss": "and indeed, and yet",
+    "semanticGroup": "Particles"
+  },
+  {
+    "rank": 351,
+    "headword": "πλέον",
+    "citation": "πλέον",
+    "pos": "indeclinable",
+    "dccClass": "adverb",
+    "gloss": "more, rather",
+    "semanticGroup": "Measurement and Numerals"
+  },
+  {
+    "rank": 352,
+    "headword": "πλέων",
+    "citation": "πλέων πλέον",
+    "pos": "adjective",
+    "dccClass": "adjective: 3rd declension -ων, -ον",
+    "gloss": "more, larger (comp. of πολύς)",
+    "semanticGroup": "Measurement and Numerals",
+    "neuter": "πλέον"
+  },
+  {
+    "rank": 353,
+    "headword": "γνώμη",
+    "citation": "γνώμη γνώμης, ἡ",
+    "pos": "noun",
+    "dccClass": "noun: 1st declension",
+    "gloss": "thought, intelligence, opinion, purpose",
+    "semanticGroup": "The Mind, Perceiving and Learning",
+    "gender": "Fem",
+    "article": "ἡ",
+    "genitive": "γνώμης"
+  },
+  {
+    "rank": 354,
+    "headword": "τιμή",
+    "citation": "τιμή τιμῆς, ἡ",
+    "pos": "noun",
+    "dccClass": "noun: 1st declension",
+    "gloss": "honor, esteem; price, value; office, magistracy",
+    "semanticGroup": "Ethics and Morals",
+    "gender": "Fem",
+    "article": "ἡ",
+    "genitive": "τιμῆς"
+  },
+  {
+    "rank": 355,
+    "headword": "μεταξύ",
+    "citation": "μεταξύ",
+    "pos": "indeclinable",
+    "dccClass": "adverb",
+    "gloss": "between",
+    "semanticGroup": "Direction"
+  },
+  {
+    "rank": 356,
+    "headword": "προσήκω",
+    "citation": "προσήκω προσήξω",
+    "pos": "verb",
+    "dccClass": "verb: -ω palatal stem",
+    "gloss": "belong to, have to do with; be fitting for (+dat.); arrive at; οἱ προσήκοντες relatives; τὰ προσήκoντα duties",
+    "semanticGroup": "Ethics and Morals",
+    "principalParts": [
+      "προσήκω"
+    ]
+  },
+  {
+    "rank": 357,
+    "headword": "πρίν",
+    "citation": "πρίν",
+    "pos": "indeclinable",
+    "dccClass": "conjunction: subordinating",
+    "gloss": "before, until",
+    "semanticGroup": "Time"
+  },
+  {
+    "rank": 358,
+    "headword": "ἀδικέω",
+    "citation": "ἀδικέω, ἀδικήσω, ἠδίκησα, ἠδίκηκα, ἠδίκημαι, ἠδικήθην",
+    "pos": "verb",
+    "dccClass": "verb: contracted",
+    "gloss": "do wrong; injure",
+    "semanticGroup": "Ethics and Morals",
+    "principalParts": [
+      "ἀδικέω",
+      "ἀδικήσω",
+      "ἠδίκησα",
+      "ἠδίκηκα",
+      "ἠδίκημαι",
+      "ἠδικήθην"
+    ]
+  },
+  {
+    "rank": 359,
+    "headword": "στρατηγός",
+    "citation": "στρατηγός –οῦ, ὁ",
+    "pos": "noun",
+    "dccClass": "noun: 2nd declension",
+    "gloss": "leader of an army, commander, general",
+    "semanticGroup": "War and Peace",
+    "gender": "Masc",
+    "article": "ὁ",
+    "genitive": "στρατηγοῦ"
+  },
+  {
+    "rank": 360,
+    "headword": "οὐκέτι",
+    "citation": "οὐκέτι",
+    "pos": "indeclinable",
+    "dccClass": "adverb",
+    "gloss": "no longer, no more",
+    "semanticGroup": "Time"
+  },
+  {
+    "rank": 361,
+    "headword": "πρέσβυς",
+    "citation": "πρέσβυς πρέσβεως, ὁ",
+    "pos": "noun",
+    "dccClass": "noun: 3rd declension -εύς, -έως",
+    "gloss": "old man; (pl.) ambassadors",
+    "semanticGroup": "Government and Society",
+    "gender": "Masc",
+    "article": "ὁ",
+    "genitive": "πρέσβεως"
+  },
+  {
+    "rank": 362,
+    "headword": "παύω",
+    "citation": "παύω, παύσω, ἔπαυσα, πέπαυκα, πέπαυμαι, ἐπαύθην",
+    "pos": "verb",
+    "dccClass": "verb: -ω vowel stem",
+    "gloss": "stop, put an end to; (mid.) cease",
+    "semanticGroup": "Movement",
+    "principalParts": [
+      "παύω",
+      "παύσω",
+      "ἔπαυσα",
+      "πέπαυκα",
+      "πέπαυμαι",
+      "ἐπαύθην"
+    ]
+  },
+  {
+    "rank": 363,
+    "headword": "τελευτάω",
+    "citation": "τελευτάω, τελευτήσω, ἐτελεύτησα, τετελεύτηκα, τετελεύτημαι, ἐτελευτήθην",
+    "pos": "verb",
+    "dccClass": "verb: contracted",
+    "gloss": "finish; die",
+    "semanticGroup": "Life and Death",
+    "principalParts": [
+      "τελευτάω",
+      "τελευτήσω",
+      "ἐτελεύτησα",
+      "τετελεύτηκα",
+      "τετελεύτημαι",
+      "ἐτελευτήθην"
+    ]
+  },
+  {
+    "rank": 364,
+    "headword": "μίγνυμι",
+    "citation": "μίγνυμι, μείξω, ἔμειξα, μέμειγμαι, ἐμείχθην",
+    "pos": "verb",
+    "dccClass": "verb: -μι",
+    "gloss": "mix, mingle",
+    "semanticGroup": "Work and Leisure",
+    "principalParts": [
+      "μίγνυμι",
+      "μείξω",
+      "ἔμειξα",
+      "μέμειγμαι",
+      "ἐμείχθην"
+    ]
+  },
+  {
+    "rank": 365,
+    "headword": "λαός",
+    "citation": "λαός λαοῦ, ὁ",
+    "pos": "noun",
+    "dccClass": "noun: 2nd declension",
+    "gloss": "the people, folk",
+    "semanticGroup": "Humanity and Being",
+    "gender": "Masc",
+    "article": "ὁ",
+    "genitive": "λαοῦ"
+  },
+  {
+    "rank": 366,
+    "headword": "θυγάτηρ",
+    "citation": "θυγάτηρ θυγατρός, ἡ",
+    "pos": "noun",
+    "dccClass": "noun: 3rd declension irregular",
+    "gloss": "daughter",
+    "semanticGroup": "Family and Friendship and the Home",
+    "gender": "Fem",
+    "article": "ἡ",
+    "genitive": "θυγατρός"
+  },
+  {
+    "rank": 367,
+    "headword": "οἰκία",
+    "citation": "οἰκία οἰκίας, ἡ",
+    "pos": "noun",
+    "dccClass": "noun: 1st declension",
+    "gloss": "building, house, dwelling",
+    "semanticGroup": "Family and Friendship and the Home",
+    "gender": "Fem",
+    "article": "ἡ",
+    "genitive": "οἰκίας"
+  },
+  {
+    "rank": 368,
+    "headword": "παραδίδωμι",
+    "citation": "παραδίδωμι, παραδώσω, παρέδωκα, παραδέδωκα, παραδέδομαι, παρεδόθην",
+    "pos": "verb",
+    "dccClass": "verb: -μι",
+    "gloss": "transmit, hand over, surrender",
+    "semanticGroup": "Taking and Giving",
+    "principalParts": [
+      "παραδίδωμι",
+      "παραδώσω",
+      "παρέδωκα",
+      "παραδέδωκα",
+      "παραδέδομαι",
+      "παρεδόθην"
+    ]
+  },
+  {
+    "rank": 369,
+    "headword": "ἔξω",
+    "citation": "ἔξω",
+    "pos": "indeclinable",
+    "dccClass": "adverb",
+    "gloss": "outside; except",
+    "semanticGroup": "Direction"
+  },
+  {
+    "rank": 370,
+    "headword": "νῆσος",
+    "citation": "νῆσος νήσου, ἡ",
+    "pos": "noun",
+    "dccClass": "noun: 2nd declension",
+    "gloss": "island",
+    "semanticGroup": "Earth",
+    "gender": "Fem",
+    "article": "ἡ",
+    "genitive": "νήσου"
+  },
+  {
+    "rank": 371,
+    "headword": "ἐκεῖ",
+    "citation": "ἐκεῖ",
+    "pos": "indeclinable",
+    "dccClass": "adverb",
+    "gloss": "there",
+    "semanticGroup": "Direction"
+  },
+  {
+    "rank": 372,
+    "headword": "ἐπιστήμη",
+    "citation": "ἐπιστήμη –ης, ἡ",
+    "pos": "noun",
+    "dccClass": "noun: 1st declension",
+    "gloss": "knowledge, understanding, skill",
+    "semanticGroup": "The Mind, Perceiving and Learning",
+    "gender": "Fem",
+    "article": "ἡ",
+    "genitive": "ἐπιστήμης"
+  },
+  {
+    "rank": 373,
+    "headword": "ἐάω",
+    "citation": "ἐάω, ἐάσω, εἴασα",
+    "pos": "verb",
+    "dccClass": "verb: contracted",
+    "gloss": "allow, permit (+acc. and infin.); let be, let alone",
+    "semanticGroup": "Law and Judgment",
+    "principalParts": [
+      "ἐάω",
+      "ἐάσω",
+      "εἴασα"
+    ]
+  },
+  {
+    "rank": 374,
+    "headword": "θαυμάζω",
+    "citation": "θαυμάζω, θαυμάσομαι, ἐθαύμασα, τεθαύμακα, τεθαύμασμαι, ἐθαυμάσθην",
+    "pos": "verb",
+    "dccClass": "verb: -ω dental stem",
+    "gloss": "to be in awe (of), be astonished (at)",
+    "semanticGroup": "The Senses and Feelings",
+    "principalParts": [
+      "θαυμάζω",
+      "θαυμάσομαι",
+      "ἐθαύμασα",
+      "τεθαύμακα",
+      "τεθαύμασμαι",
+      "ἐθαυμάσθην"
+    ]
+  },
+  {
+    "rank": 375,
+    "headword": "αἰσθάνομαι",
+    "citation": "αἰσθάνομαι, αἰσθήσομαι, 2 aor. ᾐσθόμην, ᾔσθημαι",
+    "pos": "verb",
+    "dccClass": "verb: deponent",
+    "gloss": "perceive, understand, hear, learn",
+    "semanticGroup": "The Mind, Perceiving and Learning",
+    "principalParts": [
+      "αἰσθάνομαι",
+      "αἰσθήσομαι",
+      "ᾐσθόμην",
+      "ᾔσθημαι"
+    ]
+  },
+  {
+    "rank": 376,
+    "headword": "χαίρω",
+    "citation": "χαίρω, χαιρήσω, κεχάρηκα, κεχάρημαι, ἐχάρην",
+    "pos": "verb",
+    "dccClass": "verb: -ω liquid stem",
+    "gloss": "to be happy, rejoice at (+dat.), take joy in (+ptc.); χαῖρε, (pl.) χαίρετε hello, goodbye",
+    "semanticGroup": "The Senses and Feelings",
+    "principalParts": [
+      "χαίρω",
+      "χαιρήσω",
+      "κεχάρηκα",
+      "κεχάρημαι",
+      "ἐχάρην"
+    ]
+  },
+  {
+    "rank": 377,
+    "headword": "χαλεπός",
+    "citation": "χαλεπός –ή –όν",
+    "pos": "adjective",
+    "dccClass": "adjective: 1st and 2nd declension",
+    "gloss": "difficult, troublesome",
+    "semanticGroup": "Characteristics",
+    "feminine": "χαλεπή",
+    "neuter": "χαλεπόν"
+  },
+  {
+    "rank": 378,
+    "headword": "τέκνον",
+    "citation": "τέκνον τέκνου, τό",
+    "pos": "noun",
+    "dccClass": "noun: 2nd declension",
+    "gloss": "child",
+    "semanticGroup": "Family and Friendship and the Home",
+    "gender": "Neut",
+    "article": "τό",
+    "genitive": "τέκνου"
+  },
+  {
+    "rank": 379,
+    "headword": "καταλαμβάνω",
+    "citation": "καταλαμβάνω, καταλήψομαι, κατέλαβον, κατείληφα, κατείλημμαι, κατελήφθην",
+    "pos": "verb",
+    "dccClass": "verb: -ω liquid stem",
+    "gloss": "seize, catch up with, arrest, compel",
+    "semanticGroup": "War and Peace",
+    "principalParts": [
+      "καταλαμβάνω",
+      "καταλήψομαι",
+      "κατέλαβον",
+      "κατείληφα",
+      "κατείλημμαι",
+      "κατελήφθην"
+    ]
+  },
+  {
+    "rank": 380,
+    "headword": "μάχομαι",
+    "citation": "μάχομαι, μαχοῦμαι, ἐμαχεσάμην, μεμάχημαι",
+    "pos": "verb",
+    "dccClass": "verb: deponent",
+    "gloss": "fight (against) (+dat.)",
+    "semanticGroup": "War and Peace",
+    "principalParts": [
+      "μάχομαι",
+      "μαχοῦμαι",
+      "ἐμαχεσάμην",
+      "μεμάχημαι"
+    ]
+  },
+  {
+    "rank": 381,
+    "headword": "μιμνήσκω",
+    "citation": "μιμνήσκω, -μνήσω, -έμνησα, pf. μέμνημαι, ἐμνήσθην",
+    "pos": "verb",
+    "dccClass": "verb: -ω palatal stem",
+    "gloss": "remind; (in pf. mid.) remember",
+    "semanticGroup": "The Mind, Perceiving and Learning",
+    "principalParts": [
+      "μιμνήσκω",
+      "μνήσω",
+      "έμνησα",
+      "μέμνημαι",
+      "ἐμνήσθην"
+    ]
+  },
+  {
+    "rank": 382,
+    "headword": "λύω",
+    "citation": "λύω, λύσω, ἔλυσα, λέλυκα, λέλυμαι, ἐλύθην",
+    "pos": "verb",
+    "dccClass": "verb: -ω vowel stem",
+    "gloss": "loosen, unbind, set free; undo, destroy",
+    "semanticGroup": "War and Peace",
+    "principalParts": [
+      "λύω",
+      "λύσω",
+      "ἔλυσα",
+      "λέλυκα",
+      "λέλυμαι",
+      "ἐλύθην"
+    ]
+  },
+  {
+    "rank": 383,
+    "headword": "θνῄσκω",
+    "citation": "θνῄσκω, 2 aor. -έθανον, τέθνηκα, θανοῦμαι",
+    "pos": "verb",
+    "dccClass": "verb: -ω palatal stem",
+    "gloss": "to die, be dying",
+    "semanticGroup": "Life and Death",
+    "principalParts": [
+      "θνῄσκω",
+      "έθανον",
+      "τέθνηκα",
+      "θανοῦμαι"
+    ]
+  },
+  {
+    "rank": 384,
+    "headword": "τιμάω",
+    "citation": "τιμάω, τιμήσω, ἐτίμησα, τετίμηκα, τετίμημαι, ἐτιμήθην",
+    "pos": "verb",
+    "dccClass": "verb: contracted",
+    "gloss": "to honor",
+    "semanticGroup": "Ethics and Morals",
+    "principalParts": [
+      "τιμάω",
+      "τιμήσω",
+      "ἐτίμησα",
+      "τετίμηκα",
+      "τετίμημαι",
+      "ἐτιμήθην"
+    ]
+  },
+  {
+    "rank": 385,
+    "headword": "τεῖχος",
+    "citation": "τεῖχος τείχους, τό",
+    "pos": "noun",
+    "dccClass": "noun: 3rd declension σ-stem",
+    "gloss": "wall",
+    "semanticGroup": "Government and Society",
+    "gender": "Neut",
+    "article": "τό",
+    "genitive": "τείχους"
+  },
+  {
+    "rank": 386,
+    "headword": "ἴσως",
+    "citation": "ἴσως",
+    "pos": "indeclinable",
+    "dccClass": "adverb",
+    "gloss": "equally, probably, perhaps",
+    "semanticGroup": "Conjunctions/Adverbs"
+  },
+  {
+    "rank": 387,
+    "headword": "αἴρω",
+    "citation": "αἴρω, ἀρῶ, ἦρα, ἦρκα, ἦρμαι, ἤρθην",
+    "pos": "verb",
+    "dccClass": "verb: -ω palatal stem",
+    "gloss": "take up, lift up; remove",
+    "semanticGroup": "Movement",
+    "principalParts": [
+      "αἴρω",
+      "ἀρῶ",
+      "ἦρα",
+      "ἦρκα",
+      "ἦρμαι",
+      "ἤρθην"
+    ]
+  },
+  {
+    "rank": 388,
+    "headword": "ἀποκτείνω",
+    "citation": "ἀποκτείνω, ἀποκτενῶ, ἀπέκτεινα, ἀπέκτονα",
+    "pos": "verb",
+    "dccClass": "verb: -ω liquid stem",
+    "gloss": "kill",
+    "semanticGroup": "War and Peace",
+    "principalParts": [
+      "ἀποκτείνω",
+      "ἀποκτενῶ",
+      "ἀπέκτεινα",
+      "ἀπέκτονα"
+    ]
+  },
+  {
+    "rank": 389,
+    "headword": "στρατιώτης",
+    "citation": "στρατιώτης –ου, ὁ",
+    "pos": "noun",
+    "dccClass": "noun: 2nd declension",
+    "gloss": "soldier",
+    "semanticGroup": "War and Peace",
+    "gender": "Masc",
+    "article": "ὁ",
+    "genitive": "στρατιώτου"
+  },
+  {
+    "rank": 390,
+    "headword": "ἄνευ",
+    "citation": "ἄνευ",
+    "pos": "indeclinable",
+    "dccClass": "preposition",
+    "gloss": "without (+gen.)",
+    "semanticGroup": "Prepositions without direction"
+  },
+  {
+    "rank": 391,
+    "headword": "πότερος",
+    "citation": "πότερος ποτέρα πότερον",
+    "pos": "adjective",
+    "dccClass": "adjective: 1st and 2nd declension",
+    "gloss": "which of the two? πότερον whether",
+    "semanticGroup": "Pronouns/Interrogatives",
+    "feminine": "ποτέρα",
+    "neuter": "πότερον"
+  },
+  {
+    "rank": 392,
+    "headword": "ἁπλῶς",
+    "citation": "ἁπλῶς",
+    "pos": "indeclinable",
+    "dccClass": "adverb",
+    "gloss": "simply, singly, in one way",
+    "semanticGroup": "Measurements and Numerals"
+  },
+  {
+    "rank": 393,
+    "headword": "πίπτω",
+    "citation": "πίπτω, πεσοῦμαι, ἔπεσον, πέπτωκα",
+    "pos": "verb",
+    "dccClass": "verb: -ω dental stem",
+    "gloss": "fall, fall down",
+    "semanticGroup": "War and Peace",
+    "principalParts": [
+      "πίπτω",
+      "πεσοῦμαι",
+      "ἔπεσον",
+      "πέπτωκα"
+    ]
+  },
+  {
+    "rank": 394,
+    "headword": "τέταρτος",
+    "citation": "τέταρτος –η –ον",
+    "pos": "adjective",
+    "dccClass": "adjective: numeral",
+    "gloss": "fourth",
+    "semanticGroup": "Measurements and Numerals",
+    "feminine": "τετάρτη",
+    "neuter": "τέταρτον"
+  },
+  {
+    "rank": 395,
+    "headword": "κατασκευάζω",
+    "citation": "κατασκευάζω, κατασκευάσω, κατεσκεύασα",
+    "pos": "verb",
+    "dccClass": "verb: -ω dental stem",
+    "gloss": "equip, furnish, make ready",
+    "semanticGroup": "Work and Leisure",
+    "principalParts": [
+      "κατασκευάζω",
+      "κατασκευάσω",
+      "κατεσκεύασα"
+    ]
+  },
+  {
+    "rank": 396,
+    "headword": "ἐχθρός",
+    "citation": "ἐχθρός –ά –όν",
+    "pos": "adjective",
+    "dccClass": "adjective: 1st and 2nd declension",
+    "gloss": "hated, hateful; hostile to (+dat.)",
+    "semanticGroup": "Characteristics",
+    "feminine": "ἐχθρά",
+    "neuter": "ἐχθρόν"
+  },
+  {
+    "rank": 397,
+    "headword": "ἀγών",
+    "citation": "ἀγών ἀγῶνος, ὁ",
+    "pos": "noun",
+    "dccClass": "noun: 3rd declension consonant stem",
+    "gloss": "contest; struggle",
+    "semanticGroup": "Government and Society",
+    "gender": "Masc",
+    "article": "ὁ",
+    "genitive": "ἀγῶνος"
+  },
+  {
+    "rank": 398,
+    "headword": "κωλύω",
+    "citation": "κωλύω, κωλύσω, ἐκώλυσα, κεκώλυκα, κεκώλυμαι, ἐκωλύθην",
+    "pos": "verb",
+    "dccClass": "verb: -ω vowel stem",
+    "gloss": "hinder, check, prevent (+acc. and infin.)",
+    "semanticGroup": "War and Peace",
+    "principalParts": [
+      "κωλύω",
+      "κωλύσω",
+      "ἐκώλυσα",
+      "κεκώλυκα",
+      "κεκώλυμαι",
+      "ἐκωλύθην"
+    ]
+  },
+  {
+    "rank": 399,
+    "headword": "ἁμαρτάνω",
+    "citation": "ἁμαρτάνω, ἁμαρτήσομαι, ἡμάρτησα, 2 aor. ἥμαρτον, ἡμάρτηκα, ἡμάρτημαι, ἡμαρτήθην",
+    "pos": "verb",
+    "dccClass": "verb: -ω liquid stem",
+    "gloss": "miss the mark (+gen.); fail, be wrong, make a mistake",
+    "semanticGroup": "Ethics and Morals",
+    "principalParts": [
+      "ἁμαρτάνω",
+      "ἁμαρτήσομαι",
+      "ἡμάρτησα",
+      "ἥμαρτον",
+      "ἡμάρτηκα",
+      "ἡμάρτημαι"
+    ]
+  },
+  {
+    "rank": 400,
+    "headword": "διαφθείρω",
+    "citation": "διαφθείρω, διαφθερῶ, διέφθειρα, διέφθαρκα, διέφθαρμαι, διεφθάρην",
+    "pos": "verb",
+    "dccClass": "verb: -ω liquid stem",
+    "gloss": "destroy; corrupt",
+    "semanticGroup": "War and Peace",
+    "principalParts": [
+      "διαφθείρω",
+      "διαφθερῶ",
+      "διέφθειρα",
+      "διέφθαρκα",
+      "διέφθαρμαι",
+      "διεφθάρην"
+    ]
+  },
+  {
+    "rank": 402,
+    "headword": "πόνος",
+    "citation": "πόνος πόνου, ὁ",
+    "pos": "noun",
+    "dccClass": "noun: 2nd declension",
+    "gloss": "work, labor; stress, trouble, pain",
+    "semanticGroup": "Work and Leisure",
+    "gender": "Masc",
+    "article": "ὁ",
+    "genitive": "πόνου"
+  },
+  {
+    "rank": 403,
+    "headword": "ἔνθα",
+    "citation": "ἔνθα",
+    "pos": "indeclinable",
+    "dccClass": "adverb",
+    "gloss": "there",
+    "semanticGroup": "Direction"
+  },
+  {
+    "rank": 404,
+    "headword": "τάξις",
+    "citation": "τάξις τάξεως, ἡ",
+    "pos": "noun",
+    "dccClass": "noun: 3rd declension ι-stem",
+    "gloss": "arrangement, order; military unit",
+    "semanticGroup": "War and Peace",
+    "gender": "Fem",
+    "article": "ἡ",
+    "genitive": "τάξεως"
+  },
+  {
+    "rank": 405,
+    "headword": "πειράω",
+    "citation": "πειράω (usually mid. πειράομαι), πειράσομαι, ἐπείρασα, πεπείραμαι, ἐπειράθην",
+    "pos": "verb",
+    "dccClass": "verb: contracted",
+    "gloss": "attempt, try, make a trial of (+gen.)",
+    "semanticGroup": "Work and Leisure",
+    "principalParts": [
+      "πειράω",
+      "πειράσομαι",
+      "ἐπείρασα",
+      "πεπείραμαι",
+      "ἐπειράθην"
+    ]
+  },
+  {
+    "rank": 406,
+    "headword": "φοβέω",
+    "citation": "φοβέω, φοβήσω, ἐφόβησα, πεφόβημαι, ἐφοβήθην",
+    "pos": "verb",
+    "dccClass": "verb: contracted",
+    "gloss": "put to flight; (mid. and pass.) flee, fear",
+    "semanticGroup": "The Senses and Feelings",
+    "principalParts": [
+      "φοβέω",
+      "φοβήσω",
+      "ἐφόβησα",
+      "πεφόβημαι",
+      "ἐφοβήθην"
+    ]
+  },
+  {
+    "rank": 407,
+    "headword": "βάλλω",
+    "citation": "βάλλω, βαλῶ, 2 aor. ἔβαλον, βέβληκα, βέβλημαι, ἐβλήθην",
+    "pos": "verb",
+    "dccClass": "verb: -ω liquid stem",
+    "gloss": "throw, hurl; throw at, hit (acc.) with (dat.)",
+    "semanticGroup": "Movement",
+    "principalParts": [
+      "βάλλω",
+      "βαλῶ",
+      "ἔβαλον",
+      "βέβληκα",
+      "βέβλημαι",
+      "ἐβλήθην"
+    ]
+  },
+  {
+    "rank": 408,
+    "headword": "πονηρός",
+    "citation": "πονηρός –ά –όν",
+    "pos": "adjective",
+    "dccClass": "adjective: 1st and 2nd declension",
+    "gloss": "worthless, bad, wicked",
+    "semanticGroup": "Characteristics",
+    "feminine": "πονηρά",
+    "neuter": "πονηρόν"
+  },
+  {
+    "rank": 409,
+    "headword": "ξένος",
+    "citation": "ξένος ξένου, ὁ",
+    "pos": "noun",
+    "dccClass": "noun: 2nd declension",
+    "gloss": "guest-friend; foreigner, stranger",
+    "semanticGroup": "Government and Society",
+    "gender": "Masc",
+    "article": "ὁ",
+    "genitive": "ξένου"
+  },
+  {
+    "rank": 410,
+    "headword": "βάρβαρος",
+    "citation": "βάρβαρος –ον",
+    "pos": "adjective",
+    "dccClass": "adjective: 1st and 2nd declension",
+    "gloss": "non-Greek, foreign; barbarous",
+    "semanticGroup": "Government and Society",
+    "neuter": "βάρβαρον"
+  },
+  {
+    "rank": 411,
+    "headword": "ὅπου",
+    "citation": "ὅπου",
+    "pos": "indeclinable",
+    "dccClass": "conjunction: subordinating",
+    "gloss": "where, wherever",
+    "semanticGroup": "Conjunctions/Adverbs"
+  },
+  {
+    "rank": 412,
+    "headword": "συμφέρω",
+    "citation": "συμφέρω, συνοίσω, 1 aor. συνήνεγκα",
+    "pos": "verb",
+    "dccClass": "verb: irregular",
+    "gloss": "benefit, be useful or profitable to (+dat.); (impers.) συμφέρει it is of use, expedient (+infin.); τὸ συμφέρον use, profit, advantage",
+    "semanticGroup": "Help and Safety",
+    "principalParts": [
+      "συμφέρω",
+      "συνοίσω",
+      "συνήνεγκα"
+    ]
+  },
+  {
+    "rank": 413,
+    "headword": "πυνθάνομαι",
+    "citation": "πυνθάνομαι, πεύσομαι, 2 aor. ἐπυθόμην, πέπυσμαι",
+    "pos": "verb",
+    "dccClass": "verb: deponent",
+    "gloss": "learn, hear, inquire concerning (+gen.)",
+    "semanticGroup": "The Mind, Perceiving and Learning",
+    "principalParts": [
+      "πυνθάνομαι",
+      "πεύσομαι",
+      "ἐπυθόμην",
+      "πέπυσμαι"
+    ]
+  },
+  {
+    "rank": 414,
+    "headword": "δοῦλος",
+    "citation": "δοῦλος δούλου, ὁ",
+    "pos": "noun",
+    "dccClass": "noun: 2nd declension",
+    "gloss": "slave",
+    "semanticGroup": "Government and Society",
+    "gender": "Masc",
+    "article": "ὁ",
+    "genitive": "δούλου"
+  },
+  {
+    "rank": 415,
+    "headword": "τέμνω",
+    "citation": "τέμνω, τεμῶ, 2 aor. ἔτεμον, -τέτμηκα, τέτμημαι, ἐτμήθην",
+    "pos": "verb",
+    "dccClass": "verb: -ω liquid stem",
+    "gloss": "cut, cut down, cut to pieces",
+    "semanticGroup": "War and Peace",
+    "principalParts": [
+      "τέμνω",
+      "τεμῶ",
+      "ἔτεμον",
+      "τέτμηκα",
+      "τέτμημαι",
+      "ἐτμήθην"
+    ]
+  },
+  {
+    "rank": 416,
+    "headword": "χρήσιμος",
+    "citation": "χρήσιμος χρησίμη χρήσιμον",
+    "pos": "adjective",
+    "dccClass": "adjective: 1st and 2nd declension",
+    "gloss": "useful, serviceable",
+    "semanticGroup": "Characteristics",
+    "feminine": "χρησίμη",
+    "neuter": "χρήσιμον"
+  },
+  {
+    "rank": 417,
+    "headword": "ποῖος",
+    "citation": "ποῖος ποία ποῖον",
+    "pos": "adjective",
+    "dccClass": "adjective: 1st and 2nd declension",
+    "gloss": "what sort of?",
+    "semanticGroup": "Pronouns/Interrogatives",
+    "feminine": "ποία",
+    "neuter": "ποῖον"
+  },
+  {
+    "rank": 418,
+    "headword": "ὅπλον",
+    "citation": "ὅπλον ὅπλου, τό",
+    "pos": "noun",
+    "dccClass": "noun: 2nd declension",
+    "gloss": "weapon, tool, implement (mostly pl.)",
+    "semanticGroup": "War and Peace",
+    "gender": "Neut",
+    "article": "τό",
+    "genitive": "ὅπλου"
+  },
+  {
+    "rank": 419,
+    "headword": "πίστις",
+    "citation": "πίστις πίστεως, ἡ",
+    "pos": "noun",
+    "dccClass": "noun: 3rd declension ι-stem",
+    "gloss": "trust in others, faith; that which gives confidence, assurance, pledge, guarantee",
+    "semanticGroup": "The Senses and Feelings",
+    "gender": "Fem",
+    "article": "ἡ",
+    "genitive": "πίστεως"
+  },
+  {
+    "rank": 420,
+    "headword": "ὑπολαμβάνω",
+    "citation": "ὑπολαμβάνω, ὑπολήψομαι, ὑπέλαβον, ὑπείληφα, ὑπείλημμαι, ὑπελήφθην",
+    "pos": "verb",
+    "dccClass": "verb: -ω liquid stem",
+    "gloss": "take up, seize; answer, reply; assume, suppose",
+    "semanticGroup": "The Mind, Perceiving and Learning",
+    "principalParts": [
+      "ὑπολαμβάνω",
+      "ὑπολήψομαι",
+      "ὑπέλαβον",
+      "ὑπείληφα",
+      "ὑπείλημμαι",
+      "ὑπελήφθην"
+    ]
+  },
+  {
+    "rank": 421,
+    "headword": "ποιητής",
+    "citation": "ποιητής –οῦ, ὁ",
+    "pos": "noun",
+    "dccClass": "noun: 2nd declension",
+    "gloss": "creator, poet",
+    "semanticGroup": "Writing and Talking",
+    "gender": "Masc",
+    "article": "ὁ",
+    "genitive": "ποιητοῦ"
+  },
+  {
+    "rank": 422,
+    "headword": "λανθάνω",
+    "citation": "λανθάνω, λήσω, ἔλαθον, λέληθα",
+    "pos": "verb",
+    "dccClass": "verb: -ω liquid stem",
+    "gloss": "escape the notice of (+acc. and nom. participle), be unknown; (mid. and pass.) forget",
+    "semanticGroup": "Government and Society",
+    "principalParts": [
+      "λανθάνω",
+      "λήσω",
+      "ἔλαθον",
+      "λέληθα"
+    ]
+  },
+  {
+    "rank": 423,
+    "headword": "βελτίων",
+    "citation": "βελτίων βέλτιον",
+    "pos": "adjective",
+    "dccClass": "adjective: 3rd declension -ων, -ον",
+    "gloss": "better (comp. of ἀγαθός)",
+    "semanticGroup": "Ethics and Morals",
+    "neuter": "βέλτιον"
+  },
+  {
+    "rank": 424,
+    "headword": "πάντως",
+    "citation": "πάντως",
+    "pos": "indeclinable",
+    "dccClass": "adverb",
+    "gloss": "altogether, in all ways; at any rate",
+    "semanticGroup": "Conjunctions/Adverbs"
+  },
+  {
+    "rank": 425,
+    "headword": "πορεύω",
+    "citation": "πορεύω, πορεύσω, ἐπόρευσα, πεπόρευμαι, ἐπορεύθην",
+    "pos": "verb",
+    "dccClass": "verb: -ω vowel stem",
+    "gloss": "carry; (mid. and pass) go, walk, march",
+    "semanticGroup": "Work and Leisure",
+    "principalParts": [
+      "πορεύω",
+      "πορεύσω",
+      "ἐπόρευσα",
+      "πεπόρευμαι",
+      "ἐπορεύθην"
+    ]
+  },
+  {
+    "rank": 426,
+    "headword": "ἀποκρίνω",
+    "citation": "ἀποκρίνω, ἀποκρινῶ, ἀπεκρινάμην, ἀπεκρίθη",
+    "pos": "verb",
+    "dccClass": "verb: -ω liquid stem",
+    "gloss": "separate, set apart; (mid.) answer, reply",
+    "semanticGroup": "Writing and Talking",
+    "principalParts": [
+      "ἀποκρίνω",
+      "ἀποκρινῶ",
+      "ἀπεκρινάμην",
+      "ἀπεκρίθη"
+    ]
+  },
+  {
+    "rank": 427,
+    "headword": "πέντε",
+    "citation": "πέντε",
+    "pos": "adjective",
+    "dccClass": "adjective: numeral",
+    "gloss": "five",
+    "semanticGroup": "Measurements and Numerals"
+  },
+  {
+    "rank": 428,
+    "headword": "κίνδυνος",
+    "citation": "κίνδυνος κινδύνου, ὁ",
+    "pos": "noun",
+    "dccClass": "noun: 2nd declension",
+    "gloss": "danger",
+    "semanticGroup": "War and Peace",
+    "gender": "Masc",
+    "article": "ὁ",
+    "genitive": "κινδύνου"
+  },
+  {
+    "rank": 429,
+    "headword": "κατηγορέω",
+    "citation": "κατηγορέω, κατηγορήσω, κατηγόρησα, κατηγόρηκα, κατηγόρημαι, κατηγορήθην",
+    "pos": "verb",
+    "dccClass": "verb: contracted",
+    "gloss": "to speak against, to accuse (+gen.)",
+    "semanticGroup": "Law and Judgment",
+    "principalParts": [
+      "κατηγορέω",
+      "κατηγορήσω",
+      "κατηγόρησα",
+      "κατηγόρηκα",
+      "κατηγόρημαι",
+      "κατηγορήθην"
+    ]
+  },
+  {
+    "rank": 430,
+    "headword": "τρέπω",
+    "citation": "τρέπω, τρέψω, ἔτρεψα, τέτροφα, ἐτράπην",
+    "pos": "verb",
+    "dccClass": "verb: -ω labial stem",
+    "gloss": "turn, direct towards a thing; put to flight, defeat; (pass.) turn one’s steps in a certain direction, go",
+    "semanticGroup": "Movement",
+    "principalParts": [
+      "τρέπω",
+      "τρέψω",
+      "ἔτρεψα",
+      "τέτροφα",
+      "ἐτράπην"
+    ]
+  },
+  {
+    "rank": 431,
+    "headword": "ὅμως",
+    "citation": "ὅμως",
+    "pos": "indeclinable",
+    "dccClass": "adverb",
+    "gloss": "nevertheless, all the same, notwithstanding",
+    "semanticGroup": "Conjunctions/Adverbs"
+  },
+  {
+    "rank": 432,
+    "headword": "θεῖος",
+    "citation": "θεῖος θεία θεῖον",
+    "pos": "adjective",
+    "dccClass": "adjective: 1st and 2nd declension",
+    "gloss": "divine",
+    "semanticGroup": "Religion",
+    "feminine": "θεία",
+    "neuter": "θεῖον"
+  },
+  {
+    "rank": 433,
+    "headword": "ἱππεύς",
+    "citation": "ἱππεύς ἱππέως, ὁ",
+    "pos": "noun",
+    "dccClass": "noun: 3rd declension -εύς, -έως",
+    "gloss": "horseman, rider, charioteer",
+    "semanticGroup": "War and Peace",
+    "gender": "Masc",
+    "article": "ὁ",
+    "genitive": "ἱππέως"
+  },
+  {
+    "rank": 434,
+    "headword": "κτάομαι",
+    "citation": "κτάομαι, κτήσομαι, ἐκτησάμην, κέκτημαι",
+    "pos": "verb",
+    "dccClass": "verb: deponent",
+    "gloss": "get, gain, acquire",
+    "semanticGroup": "Taking and Giving",
+    "principalParts": [
+      "κτάομαι",
+      "κτήσομαι",
+      "ἐκτησάμην",
+      "κέκτημαι"
+    ]
+  },
+  {
+    "rank": 435,
+    "headword": "λείπω",
+    "citation": "λείπω, λείψω, ἔλιπον, λέλοιπα, λέλειμμαι, ἐλείφθην",
+    "pos": "verb",
+    "dccClass": "verb: -ω labial stem",
+    "gloss": "leave, abandon",
+    "semanticGroup": "Movement",
+    "principalParts": [
+      "λείπω",
+      "λείψω",
+      "ἔλιπον",
+      "λέλοιπα",
+      "λέλειμμαι",
+      "ἐλείφθην"
+    ]
+  },
+  {
+    "rank": 436,
+    "headword": "βουλή",
+    "citation": "βουλή βουλῆς, ἡ",
+    "pos": "noun",
+    "dccClass": "noun: 1st declension",
+    "gloss": "will, determination; counsel, piece of advice; council of elders",
+    "semanticGroup": "Government and Society",
+    "gender": "Fem",
+    "article": "ἡ",
+    "genitive": "βουλῆς"
+  },
+  {
+    "rank": 437,
+    "headword": "ἐλπίς",
+    "citation": "ἐλπίς ἐλπίδος, ἡ",
+    "pos": "noun",
+    "dccClass": "noun: 3rd declension consonant stem",
+    "gloss": "hope; expectation",
+    "semanticGroup": "The Senses and Feelings",
+    "gender": "Fem",
+    "article": "ἡ",
+    "genitive": "ἐλπίδος"
+  },
+  {
+    "rank": 438,
+    "headword": "γραφή",
+    "citation": "γραφή γραφῆς, ἡ",
+    "pos": "noun",
+    "dccClass": "noun: 1st declension",
+    "gloss": "a drawing, painting, writing; indictment",
+    "semanticGroup": "Writing and Talking",
+    "gender": "Fem",
+    "article": "ἡ",
+    "genitive": "γραφῆς"
+  },
+  {
+    "rank": 439,
+    "headword": "τίκτω",
+    "citation": "τίκτω, τέξω or τέξομαι, ἔτεκον, τέτοκα, τέτεγμαι, ἐτέχθην",
+    "pos": "verb",
+    "dccClass": "verb: -ω dental stem",
+    "gloss": "beget, give birth to, produce",
+    "semanticGroup": "Family and Friendship and the Home",
+    "principalParts": [
+      "τίκτω",
+      "τέξω",
+      "ἔτεκον",
+      "τέτοκα",
+      "τέτεγμαι",
+      "ἐτέχθην"
+    ]
+  },
+  {
+    "rank": 440,
+    "headword": "κομίζω",
+    "citation": "κομίζω, κομιῶ, ἐκόμισα, κεκόμικα, κεκόμισμαι, ἐκομίσθην",
+    "pos": "verb",
+    "dccClass": "verb: -ω dental stem",
+    "gloss": "take care of, provide for",
+    "semanticGroup": "Help and Safety",
+    "principalParts": [
+      "κομίζω",
+      "κομιῶ",
+      "ἐκόμισα",
+      "κεκόμικα",
+      "κεκόμισμαι",
+      "ἐκομίσθην"
+    ]
+  },
+  {
+    "rank": 441,
+    "headword": "θυμός",
+    "citation": "θυμός θυμοῦ, ὁ",
+    "pos": "noun",
+    "dccClass": "noun: 2nd declension",
+    "gloss": "life, spirit; soul, heart, mind",
+    "semanticGroup": "Religion",
+    "gender": "Masc",
+    "article": "ὁ",
+    "genitive": "θυμοῦ"
+  },
+  {
+    "rank": 442,
+    "headword": "βλέπω",
+    "citation": "βλέπω, βλέψομαι, ἔβλεψα",
+    "pos": "verb",
+    "dccClass": "verb: -ω labial stem",
+    "gloss": "see, look (at)",
+    "semanticGroup": "The Senses and Feelings",
+    "principalParts": [
+      "βλέπω",
+      "βλέψομαι",
+      "ἔβλεψα"
+    ]
+  },
+  {
+    "rank": 443,
+    "headword": "φόβος",
+    "citation": "φόβος φόβου, ὁ",
+    "pos": "noun",
+    "dccClass": "noun: 2nd declension",
+    "gloss": "panic, fear, flight",
+    "semanticGroup": "The Senses and Feelings",
+    "gender": "Masc",
+    "article": "ὁ",
+    "genitive": "φόβου"
+  },
+  {
+    "rank": 444,
+    "headword": "πολιτεία",
+    "citation": "πολιτεία –ας, ἡ",
+    "pos": "noun",
+    "dccClass": "noun: 1st declension",
+    "gloss": "constitution, citizenship, republic",
+    "semanticGroup": "Government and Society",
+    "gender": "Fem",
+    "article": "ἡ",
+    "genitive": "πολιτείας"
+  },
+  {
+    "rank": 445,
+    "headword": "στάδιον",
+    "citation": "στάδιον σταδίου, τό (pl. στάδια and στάδιοι)",
+    "pos": "noun",
+    "dccClass": "noun: 2nd declension",
+    "gloss": "stadion or stade, the longest Greek unit of linear measure, about 185 meters",
+    "semanticGroup": "Measurement and Numerals",
+    "genitive": "σταδίου"
+  },
+  {
+    "rank": 446,
+    "headword": "φρονέω",
+    "citation": "φρονέω, φρονήσω, ἐφρόνησα",
+    "pos": "verb",
+    "dccClass": "verb: contracted",
+    "gloss": "think, intend to (+infin.); be minded towards (+adv. and dat.)",
+    "semanticGroup": "The Mind, Perceiving and Learning",
+    "principalParts": [
+      "φρονέω",
+      "φρονήσω",
+      "ἐφρόνησα"
+    ]
+  },
+  {
+    "rank": 447,
+    "headword": "τοιόσδε",
+    "citation": "τοιόσδε τοιάδε τοιόνδε",
+    "pos": "adjective",
+    "dccClass": "adjective: 1st and 2nd declension",
+    "gloss": "such (as this), of such a sort (as this)",
+    "semanticGroup": "Pronouns/Interrogatives",
+    "feminine": "τοιάδε",
+    "neuter": "τοιόνδε"
+  },
+  {
+    "rank": 448,
+    "headword": "ὁρμάω",
+    "citation": "ὁρμάω, ὁρμήσω, ὥρμησα, ὥρμηκα, ὥρμημαι, ὡρμήθην",
+    "pos": "verb",
+    "dccClass": "verb: contracted",
+    "gloss": "set in motion, urge on; (intrans.) start, hasten on",
+    "semanticGroup": "Movement",
+    "principalParts": [
+      "ὁρμάω",
+      "ὁρμήσω",
+      "ὥρμησα",
+      "ὥρμηκα",
+      "ὥρμημαι",
+      "ὡρμήθην"
+    ]
+  },
+  {
+    "rank": 449,
+    "headword": "παρασκευάζω",
+    "citation": "παρασκευάζω, παρασκευάσω, παρεσκεύασα",
+    "pos": "verb",
+    "dccClass": "verb: -ω dental stem",
+    "gloss": "get ready, prepare, provide",
+    "semanticGroup": "Work and Leisure",
+    "principalParts": [
+      "παρασκευάζω",
+      "παρασκευάσω",
+      "παρεσκεύασα"
+    ]
+  },
+  {
+    "rank": 450,
+    "headword": "λαλέω",
+    "citation": "λαλέω, λαλήσω, ἐλάλησα, λελάληκα, ἐλαλήθην",
+    "pos": "verb",
+    "dccClass": "verb: contracted",
+    "gloss": "talk, chatter, babble",
+    "semanticGroup": "Writing and Talking",
+    "principalParts": [
+      "λαλέω",
+      "λαλήσω",
+      "ἐλάλησα",
+      "λελάληκα",
+      "ἐλαλήθην"
+    ]
+  },
+  {
+    "rank": 451,
+    "headword": "δράω",
+    "citation": "δράω, δράσω, ἔδρασα, δέδρακα, δέδραμαι, ἐδράσθην",
+    "pos": "verb",
+    "dccClass": "verb: contracted",
+    "gloss": "do, accomplish",
+    "semanticGroup": "Work and Leisure",
+    "principalParts": [
+      "δράω",
+      "δράσω",
+      "ἔδρασα",
+      "δέδρακα",
+      "δέδραμαι",
+      "ἐδράσθην"
+    ]
+  },
+  {
+    "rank": 452,
+    "headword": "σκοπέω",
+    "citation": "σκοπέω, σκοπήσω, ἐσκόπησα",
+    "pos": "verb",
+    "dccClass": "verb: contracted",
+    "gloss": "look at, watch; look into, consider, examine",
+    "semanticGroup": "The Senses and Feelings",
+    "principalParts": [
+      "σκοπέω",
+      "σκοπήσω",
+      "ἐσκόπησα"
+    ]
+  },
+  {
+    "rank": 453,
+    "headword": "βοῦς",
+    "citation": "βοῦς βοός, ὁ/ἡ",
+    "pos": "noun",
+    "dccClass": "noun: 3rd declension irregular",
+    "gloss": "bull, ox, cow",
+    "semanticGroup": "Animals and Plants",
+    "gender": "Masc/Fem",
+    "article": "ὁ/ἡ",
+    "genitive": "βοός"
+  },
+  {
+    "rank": 454,
+    "headword": "ἡμέτερος",
+    "citation": "ἡμέτερος ἡμετέρα ἡμέτρον",
+    "pos": "adjective",
+    "dccClass": "adjective: 1st and 2nd declension",
+    "gloss": "our",
+    "semanticGroup": "Pronouns/Interrogatives",
+    "feminine": "ἡμετέρα",
+    "neuter": "ἡμέτρον"
+  },
+  {
+    "rank": 455,
+    "headword": "γράμμα",
+    "citation": "γράμμα γράμματος, τό",
+    "pos": "noun",
+    "dccClass": "noun: 3rd declension consonant stem",
+    "gloss": "letter, written character; (pl.) piece of writing, document(s)",
+    "semanticGroup": "Writing and Talking",
+    "gender": "Neut",
+    "article": "τό",
+    "genitive": "γράμματος"
+  },
+  {
+    "rank": 456,
+    "headword": "ἐρωτάω",
+    "citation": "ἐρωτάω, ἐρήσομαι, 2 aor. ἠρόμην",
+    "pos": "verb",
+    "dccClass": "verb: contracted",
+    "gloss": "ask someone (acc.) something (acc.); question, beg",
+    "semanticGroup": "Writing and Talking",
+    "principalParts": [
+      "ἐρωτάω",
+      "ἐρήσομαι",
+      "ἠρόμην"
+    ]
+  },
+  {
+    "rank": 457,
+    "headword": "πολεμέω",
+    "citation": "πολεμέω, πολεμήσω, ἐπολέμησα, πεπολέμηκα",
+    "pos": "verb",
+    "dccClass": "verb: contracted",
+    "gloss": "make war",
+    "semanticGroup": "War and Peace",
+    "principalParts": [
+      "πολεμέω",
+      "πολεμήσω",
+      "ἐπολέμησα",
+      "πεπολέμηκα"
+    ]
+  },
+  {
+    "rank": 458,
+    "headword": "θύω",
+    "citation": "θύω, θύσω, ἔθυσα, τέθυκα, τέθυμαι, ἐτύθην",
+    "pos": "verb",
+    "dccClass": "verb: -ω vowel stem",
+    "gloss": "sacrifice",
+    "semanticGroup": "Religion",
+    "principalParts": [
+      "θύω",
+      "θύσω",
+      "ἔθυσα",
+      "τέθυκα",
+      "τέθυμαι",
+      "ἐτύθην"
+    ]
+  },
+  {
+    "rank": 459,
+    "headword": "ἐλαύνω",
+    "citation": "ἐλαύνω, ἐλῶ, ἤλασα, -ελήλακα, ἐλήλαμαι, ἠλάθην",
+    "pos": "verb",
+    "dccClass": "verb: -ω liquid stem",
+    "gloss": "drive, set in motion",
+    "semanticGroup": "Movement",
+    "principalParts": [
+      "ἐλαύνω",
+      "ἐλῶ",
+      "ἤλασα",
+      "ελήλακα",
+      "ἐλήλαμαι",
+      "ἠλάθην"
+    ]
+  },
+  {
+    "rank": 460,
+    "headword": "δέδοικα",
+    "citation": "δέδοικα, δείσομαι, ἔδεισα",
+    "pos": "verb",
+    "dccClass": "verb: -ω dental stem",
+    "gloss": "fear",
+    "semanticGroup": "The Senses and Feelings",
+    "principalParts": [
+      "δέδοικα",
+      "δείσομαι",
+      "ἔδεισα"
+    ]
+  },
+  {
+    "rank": 461,
+    "headword": "σύμμαχος",
+    "citation": "σύμμαχος –ον",
+    "pos": "adjective",
+    "dccClass": "adjective: 1st and 2nd declension",
+    "gloss": "allied with (+dat.); οἱ σύμμαχοι allies",
+    "semanticGroup": "War and Peace",
+    "neuter": "σύμμαχον"
+  },
+  {
+    "rank": 462,
+    "headword": "ἡγεμών",
+    "citation": "ἡγεμών ἡγεμόνος, ὁ",
+    "pos": "noun",
+    "dccClass": "noun: 3rd declension consonant stem",
+    "gloss": "guide, leader, commander",
+    "semanticGroup": "Government and Society",
+    "gender": "Masc",
+    "article": "ὁ",
+    "genitive": "ἡγεμόνος"
+  },
+  {
+    "rank": 463,
+    "headword": "βαρύς",
+    "citation": "βαρύς βαρεῖα βαρύ",
+    "pos": "adjective",
+    "dccClass": "adjective: -ύς, -εῖα, -ύ",
+    "gloss": "heavy, grievous, tiresome",
+    "semanticGroup": "Characteristics",
+    "feminine": "βαρεῖα",
+    "neuter": "βαρύ"
+  },
+  {
+    "rank": 464,
+    "headword": "ὧδε",
+    "citation": "ὧδε",
+    "pos": "indeclinable",
+    "dccClass": "adverb",
+    "gloss": "thus, in this way; hither, here",
+    "semanticGroup": "Direction"
+  },
+  {
+    "rank": 465,
+    "headword": "αἰσχρός",
+    "citation": "αἰσχρός –ά –όν",
+    "pos": "adjective",
+    "dccClass": "adjective: 1st and 2nd declension",
+    "gloss": "ugly, shameful, disgraceful",
+    "semanticGroup": "Characteristics",
+    "feminine": "αἰσχρά",
+    "neuter": "αἰσχρόν"
+  },
+  {
+    "rank": 466,
+    "headword": "εἰρήνη",
+    "citation": "εἰρήνη εἰρήνης, ἡ",
+    "pos": "noun",
+    "dccClass": "noun: 1st declension",
+    "gloss": "peace",
+    "semanticGroup": "War and Peace",
+    "gender": "Fem",
+    "article": "ἡ",
+    "genitive": "εἰρήνης"
+  },
+  {
+    "rank": 467,
+    "headword": "ἁλίσκομαι",
+    "citation": "ἁλίσκομαι, ἁλώσομαι, 2 aor. ἑάλων, ἑάλωκα",
+    "pos": "verb",
+    "dccClass": "verb: deponent",
+    "gloss": "to be taken, conquered (act. supplied by αἱρέω)",
+    "semanticGroup": "War and Peace",
+    "principalParts": [
+      "ἁλίσκομαι",
+      "ἁλώσομαι",
+      "ἑάλων",
+      "ἑάλωκα"
+    ]
+  },
+  {
+    "rank": 468,
+    "headword": "δέκα",
+    "citation": "δέκα",
+    "pos": "adjective",
+    "dccClass": "adjective: numeral",
+    "gloss": "ten",
+    "semanticGroup": "Measurements and Numerals"
+  },
+  {
+    "rank": 469,
+    "headword": "ἀμείνων",
+    "citation": "ἀμείνων ἄμεινον",
+    "pos": "adjective",
+    "dccClass": "adjective: 3rd declension -ων, -ον",
+    "gloss": "better, abler, stronger, braver (comp. of ἀγαθός)",
+    "semanticGroup": "Ethics and Morals",
+    "neuter": "ἄμεινον"
+  },
+  {
+    "rank": 470,
+    "headword": "χείρων",
+    "citation": "χείρων χεῖρον",
+    "pos": "adjective",
+    "dccClass": "adjective: 3rd declension -ων, -ον",
+    "gloss": "worse, inferior (comp. of κακός)",
+    "semanticGroup": "Ethics and Morals",
+    "neuter": "χεῖρον"
+  },
+  {
+    "rank": 471,
+    "headword": "βοηθέω",
+    "citation": "βοηθέω, βοηθήσω, ἐβοήθησα, βεβοήθηκα",
+    "pos": "verb",
+    "dccClass": "verb: contracted",
+    "gloss": "help, assist (+dat.)",
+    "semanticGroup": "Help and Safety",
+    "principalParts": [
+      "βοηθέω",
+      "βοηθήσω",
+      "ἐβοήθησα",
+      "βεβοήθηκα"
+    ]
+  },
+  {
+    "rank": 472,
+    "headword": "λαμπρός",
+    "citation": "λαμπρός –ά –όν",
+    "pos": "adjective",
+    "dccClass": "adjective: 1st and 2nd declension",
+    "gloss": "bright, brilliant; well-known, illustrious",
+    "semanticGroup": "Characteristics",
+    "feminine": "λαμπρά",
+    "neuter": "λαμπρόν"
+  },
+  {
+    "rank": 473,
+    "headword": "ἀπαλλάσσω",
+    "citation": "ἀπαλλάσσω, ἀπαλλάξω, ἀπήλλαξα, ἀπήλλαχα, ἀπήλλαγμαι, ἀπηλλάχθην or ἀπηλλάγην",
+    "pos": "verb",
+    "dccClass": "verb: -ω dental stem",
+    "gloss": "set free, release, deliver",
+    "semanticGroup": "Help and Safety",
+    "principalParts": [
+      "ἀπαλλάσσω",
+      "ἀπαλλάξω",
+      "ἀπήλλαξα",
+      "ἀπήλλαχα",
+      "ἀπήλλαγμαι",
+      "ἀπηλλάχθην"
+    ]
+  },
+  {
+    "rank": 474,
+    "headword": "βουλεύω",
+    "citation": "βουλεύω βουλεύσω, ἐβούλευσα, βεβούλευκα, βεβούλευμαι, ἐβουλεύθην",
+    "pos": "verb",
+    "dccClass": "verb: -ω vowel stem",
+    "gloss": "plan (to), decide (to); (mid.) deliberate",
+    "semanticGroup": "War and Peace",
+    "principalParts": [
+      "βουλεύω",
+      "ἐβούλευσα",
+      "βεβούλευκα",
+      "βεβούλευμαι",
+      "ἐβουλεύθην"
+    ]
+  },
+  {
+    "rank": 475,
+    "headword": "μάλα",
+    "citation": "μάλα",
+    "pos": "indeclinable",
+    "dccClass": "adverb",
+    "gloss": "very, very much",
+    "semanticGroup": "Conjunctions/Adverbs"
+  },
+  {
+    "rank": 476,
+    "headword": "αἰτέω",
+    "citation": "αἰτέω, αἰτήσω, ᾔτησα, ᾔτηκα, ᾔτημαι, ᾐτήθην",
+    "pos": "verb",
+    "dccClass": "verb: contracted",
+    "gloss": "ask (for), beg",
+    "semanticGroup": "Writing and Talking",
+    "principalParts": [
+      "αἰτέω",
+      "αἰτήσω",
+      "ᾔτησα",
+      "ᾔτηκα",
+      "ᾔτημαι",
+      "ᾐτήθην"
+    ]
+  },
+  {
+    "rank": 477,
+    "headword": "σωτηρία",
+    "citation": "σωτηρία σωτηρίας, ἡ",
+    "pos": "noun",
+    "dccClass": "noun: 1st declension",
+    "gloss": "safety, deliverance",
+    "semanticGroup": "Help and Safety",
+    "gender": "Fem",
+    "article": "ἡ",
+    "genitive": "σωτηρίας"
+  },
+  {
+    "rank": 478,
+    "headword": "ἆρα",
+    "citation": "ἆρα",
+    "pos": "indeclinable",
+    "dccClass": "adverb",
+    "gloss": "[introduces a question]",
+    "semanticGroup": "Particles"
+  },
+  {
+    "rank": 478,
+    "headword": "γλῶσσα",
+    "citation": "γλῶσσα –ης, ἡ",
+    "pos": "noun",
+    "dccClass": "noun: 1st declension",
+    "gloss": "tongue; language",
+    "semanticGroup": "Body Parts",
+    "gender": "Fem",
+    "article": "ἡ",
+    "genitive": "γλῶσσης"
+  },
+  {
+    "rank": 479,
+    "headword": "διώκω",
+    "citation": "διώκω, διώξομαι, ἐδίωξα, δεδίωχα, ἐδιώχθην",
+    "pos": "verb",
+    "dccClass": "verb: -ω palatal stem",
+    "gloss": "pursue",
+    "semanticGroup": "Movement",
+    "principalParts": [
+      "διώκω",
+      "διώξομαι",
+      "ἐδίωξα",
+      "δεδίωχα",
+      "ἐδιώχθην"
+    ]
+  },
+  {
+    "rank": 480,
+    "headword": "δαίμων",
+    "citation": "δαίμων δαίμονος, ὁ/ἡ",
+    "pos": "noun",
+    "dccClass": "noun: 3rd declension consonant stem",
+    "gloss": "spirit, god, demon",
+    "semanticGroup": "Religion",
+    "gender": "Masc/Fem",
+    "article": "ὁ/ἡ",
+    "genitive": "δαίμονος"
+  },
+  {
+    "rank": 481,
+    "headword": "οὐκοῦν",
+    "citation": "οὐκοῦν",
+    "pos": "indeclinable",
+    "dccClass": "adverb",
+    "gloss": "surely then (inviting assent to an inference)",
+    "semanticGroup": "Particles"
+  },
+  {
+    "rank": 483,
+    "headword": "ἑπτά",
+    "citation": "ἑπτά",
+    "pos": "adjective",
+    "dccClass": "adjective: numeral",
+    "gloss": "seven",
+    "semanticGroup": "Measurements and Numerals"
+  },
+  {
+    "rank": 484,
+    "headword": "τολμάω",
+    "citation": "τολμάω, τολμήσω, ἐτόλμησα, τετόλμηκα, τετόλμημαι, ἐτολμήθην",
+    "pos": "verb",
+    "dccClass": "verb: contracted",
+    "gloss": "have the courage, dare; undertake, undergo",
+    "semanticGroup": "The Senses and Feelings",
+    "principalParts": [
+      "τολμάω",
+      "τολμήσω",
+      "ἐτόλμησα",
+      "τετόλμηκα",
+      "τετόλμημαι",
+      "ἐτολμήθην"
+    ]
+  },
+  {
+    "rank": 485,
+    "headword": "δεσπότης",
+    "citation": "δεσπότης –ου, ὁ",
+    "pos": "noun",
+    "dccClass": "noun: 1st declension",
+    "gloss": "master (of the household); absolute ruler",
+    "semanticGroup": "Government and Society",
+    "gender": "Masc",
+    "article": "ὁ",
+    "genitive": "δεσπότου"
+  },
+  {
+    "rank": 486,
+    "headword": "εἰκός",
+    "citation": "εἰκός εἰκότος, τό",
+    "pos": "noun",
+    "dccClass": "noun: 3rd declension consonant stem",
+    "gloss": "likelihood, probability; εἰκός (ἐστι) it is likely (+infin.) →ἔοικα",
+    "semanticGroup": "The Mind, Perceiving and Learning",
+    "gender": "Neut",
+    "article": "τό",
+    "genitive": "εἰκότος"
+  },
+  {
+    "rank": 487,
+    "headword": "ἄδικος",
+    "citation": "ἄδικος ἄδικον",
+    "pos": "adjective",
+    "dccClass": "adjective: 1st and 2nd declension",
+    "gloss": "unjust",
+    "semanticGroup": "Ethics and Morals",
+    "neuter": "ἄδικον"
+  },
+  {
+    "rank": 488,
+    "headword": "εἴκοσι",
+    "citation": "εἴκοσι(ν)",
+    "pos": "adjective",
+    "dccClass": "adjective: numeral",
+    "gloss": "twenty",
+    "semanticGroup": "Measurements and Numerals"
+  },
+  {
+    "rank": 489,
+    "headword": "μυρίος",
+    "citation": "μυρίος μυρία μυρίον",
+    "pos": "adjective",
+    "dccClass": "adjective: 1st and 2nd declension",
+    "gloss": "countless; μύριοι 10,000; μυριάς -άδος ἡ 10,000, a countless amount",
+    "semanticGroup": "Measurement and Numerals",
+    "feminine": "μυρία",
+    "neuter": "μυρίον"
+  },
+  {
+    "rank": 490,
+    "headword": "αὐτίκα",
+    "citation": "αὐτίκα",
+    "pos": "indeclinable",
+    "dccClass": "adverb",
+    "gloss": "at once, immediately",
+    "semanticGroup": "Time"
+  },
+  {
+    "rank": 491,
+    "headword": "δέκατος",
+    "citation": "δέκατος –η –ον",
+    "pos": "adjective",
+    "dccClass": "adjective: numeral",
+    "gloss": "tenth",
+    "semanticGroup": "Measurements and Numerals",
+    "feminine": "δεκάτη",
+    "neuter": "δέκατον"
+  },
+  {
+    "rank": 492,
+    "headword": "βαίνω",
+    "citation": "βαίνω, βήσομαι, 2 aor. ἔβην, βέβηκα",
+    "pos": "verb",
+    "dccClass": "verb: -ω liquid stem",
+    "gloss": "walk, come, go",
+    "semanticGroup": "Movement",
+    "principalParts": [
+      "βαίνω",
+      "βήσομαι",
+      "ἔβην",
+      "βέβηκα"
+    ]
+  },
+  {
+    "rank": 493,
+    "headword": "περ",
+    "citation": "περ",
+    "pos": "indeclinable",
+    "dccClass": "adverb",
+    "gloss": "[enclitic added to pronouns and other particles for emphasis]",
+    "semanticGroup": "Particles"
+  },
+  {
+    "rank": 494,
+    "headword": "ἐλεύθερος",
+    "citation": "ἐλεύθερος ἐλευθέρα ἐλεύθερον",
+    "pos": "adjective",
+    "dccClass": "adjective: 1st and 2nd declension",
+    "gloss": "free, independent",
+    "semanticGroup": "Government and Society",
+    "feminine": "ἐλευθέρα",
+    "neuter": "ἐλεύθερον"
+  },
+  {
+    "rank": 495,
+    "headword": "στρατιά",
+    "citation": "στρατιά –ᾶς, ἡ",
+    "pos": "noun",
+    "dccClass": "noun: 1st declension",
+    "gloss": "army",
+    "semanticGroup": "War and Peace",
+    "gender": "Fem",
+    "article": "ἡ",
+    "genitive": "στρατιᾶς"
+  },
+  {
+    "rank": 496,
+    "headword": "ἀμφί",
+    "citation": "ἀμφί",
+    "pos": "indeclinable",
+    "dccClass": "preposition",
+    "gloss": "about, around",
+    "semanticGroup": "Direction"
+  },
+  {
+    "rank": 497,
+    "headword": "συμφορά",
+    "citation": "συμφορά –ᾶς, ἡ",
+    "pos": "noun",
+    "dccClass": "noun: 1st declension",
+    "gloss": "event, circumstance, misfortune",
+    "semanticGroup": "Life and Death",
+    "gender": "Fem",
+    "article": "ἡ",
+    "genitive": "συμφορᾶς"
+  },
+  {
+    "rank": 498,
+    "headword": "ἑκατόν",
+    "citation": "ἑκατόν",
+    "pos": "adjective",
+    "dccClass": "adjective: numeral",
+    "gloss": "hundred",
+    "semanticGroup": "Measurements and Numerals"
+  },
+  {
+    "rank": 499,
+    "headword": "νίκη",
+    "citation": "νίκη νίκης, ἡ",
+    "pos": "noun",
+    "dccClass": "noun: 1st declension",
+    "gloss": "victory",
+    "semanticGroup": "War and Peace",
+    "gender": "Fem",
+    "article": "ἡ",
+    "genitive": "νίκης"
+  },
+  {
+    "rank": 500,
+    "headword": "ἔπος",
+    "citation": "ἔπος ἔπους, τό",
+    "pos": "noun",
+    "dccClass": "noun: 3rd declension σ-stem",
+    "gloss": "word, speech, tale; prophecy",
+    "semanticGroup": "Writing and Talking",
+    "gender": "Neut",
+    "article": "τό",
+    "genitive": "ἔπους"
+  },
+  {
+    "rank": 501,
+    "headword": "στρατός",
+    "citation": "στρατός –οῦ, ὁ",
+    "pos": "noun",
+    "dccClass": "noun: 2nd declension",
+    "gloss": "army",
+    "semanticGroup": "War and Peace",
+    "gender": "Masc",
+    "article": "ὁ",
+    "genitive": "στρατοῦ"
+  },
+  {
+    "rank": 502,
+    "headword": "φράζω",
+    "citation": "φράζω, φράσω, ἔφρασα, πέφρακα, πέφρασμαι, ἐφράσθην",
+    "pos": "verb",
+    "dccClass": "verb: -ω dental stem",
+    "gloss": "tell, declare; (mid. and pass.) think (about)",
+    "semanticGroup": "Writing and Talking",
+    "principalParts": [
+      "φράζω",
+      "φράσω",
+      "ἔφρασα",
+      "πέφρακα",
+      "πέφρασμαι",
+      "ἐφράσθην"
+    ]
+  },
+  {
+    "rank": 503,
+    "headword": "ἀργύριον",
+    "citation": "ἀργύριον ἀργυρίου, τό",
+    "pos": "noun",
+    "dccClass": "noun: 2nd declension",
+    "gloss": "money",
+    "semanticGroup": "Government and Society",
+    "gender": "Neut",
+    "article": "τό",
+    "genitive": "ἀργυρίου"
+  },
+  {
+    "rank": 504,
+    "headword": "τριάκοντα",
+    "citation": "τριάκοντα",
+    "pos": "adjective",
+    "dccClass": "adjective: numeral",
+    "gloss": "thirty",
+    "semanticGroup": "Measurements and Numerals"
+  },
+  {
+    "rank": 505,
+    "headword": "ἕξ",
+    "citation": "ἕξ",
+    "pos": "adjective",
+    "dccClass": "adjective: numeral",
+    "gloss": "six",
+    "semanticGroup": "Measurements and Numerals"
+  },
+  {
+    "rank": 506,
+    "headword": "πεμπτός",
+    "citation": "πεμπτός –ή –όν",
+    "pos": "adjective",
+    "dccClass": "adjective: numeral",
+    "gloss": "fifth",
+    "semanticGroup": "Measurements and Numerals",
+    "feminine": "πεμπτή",
+    "neuter": "πεμπτόν"
+  },
+  {
+    "rank": 507,
+    "headword": "μάρτυς",
+    "citation": "μάρτυς μάρτυρος, ὁ/ἡ",
+    "pos": "noun",
+    "dccClass": "noun: 3rd declension consonant stem",
+    "gloss": "witness",
+    "semanticGroup": "Law and Judgment",
+    "gender": "Masc/Fem",
+    "article": "ὁ/ἡ",
+    "genitive": "μάρτυρος"
+  },
+  {
+    "rank": 508,
+    "headword": "χαλκοῦς",
+    "citation": "χαλκοῦς –ῆ –οῦν",
+    "pos": "adjective",
+    "dccClass": "adjective: 1st and 2nd declension",
+    "gloss": "of copper or bronze",
+    "semanticGroup": "Earth",
+    "feminine": "χαλκοῆ",
+    "neuter": "χαλκοοῦν"
+  },
+  {
+    "rank": 509,
+    "headword": "ἕβδομος",
+    "citation": "ἕβδομος –η –ον",
+    "pos": "adjective",
+    "dccClass": "adjective: numeral",
+    "gloss": "seventh",
+    "semanticGroup": "Measurements and Numerals",
+    "feminine": "ἑβδόμη",
+    "neuter": "ἕβδομον"
+  },
+  {
+    "rank": 510,
+    "headword": "ποῦ",
+    "citation": "ποῦ",
+    "pos": "pronoun",
+    "dccClass": "pronoun",
+    "gloss": "where",
+    "semanticGroup": "Pronouns/Interrogatives"
+  },
+  {
+    "rank": 511,
+    "headword": "ναί",
+    "citation": "ναί",
+    "pos": "indeclinable",
+    "dccClass": "adverb",
+    "gloss": "indeed, yes (used in strong affirmation)",
+    "semanticGroup": "Particles"
+  },
+  {
+    "rank": 512,
+    "headword": "φῶς",
+    "citation": "φῶς φωτός, τό",
+    "pos": "noun",
+    "dccClass": "noun: 3rd declension consonant stem",
+    "gloss": "light, daylight",
+    "semanticGroup": "World Order",
+    "gender": "Neut",
+    "article": "τό",
+    "genitive": "φωτός"
+  },
+  {
+    "rank": 513,
+    "headword": "ὀκτώ",
+    "citation": "ὀκτώ",
+    "pos": "adjective",
+    "dccClass": "adjective: numeral",
+    "gloss": "eight",
+    "semanticGroup": "Measurements and Numerals"
+  },
+  {
+    "rank": 514,
+    "headword": "ἕκτος",
+    "citation": "ἕκτος –η –ον",
+    "pos": "adjective",
+    "dccClass": "adjective: numeral",
+    "gloss": "sixth",
+    "semanticGroup": "Measurements and Numerals",
+    "feminine": "ἕκτη",
+    "neuter": "ἕκτον"
+  },
+  {
+    "rank": 515,
+    "headword": "τριακοστός",
+    "citation": "τριακοστός –ή –όν",
+    "pos": "adjective",
+    "dccClass": "adjective: numeral",
+    "gloss": "thirtieth",
+    "semanticGroup": "Measurements and Numerals",
+    "feminine": "τριακοστή",
+    "neuter": "τριακοστόν"
+  },
+  {
+    "rank": 516,
+    "headword": "ἐννέα",
+    "citation": "ἐννέα",
+    "pos": "adjective",
+    "dccClass": "adjective: numeral",
+    "gloss": "nine",
+    "semanticGroup": "Measurements and Numerals"
+  },
+  {
+    "rank": 518,
+    "headword": "ὄγδοος",
+    "citation": "ὄγδοος –η –ον",
+    "pos": "adjective",
+    "dccClass": "adjective: numeral",
+    "gloss": "eighth",
+    "semanticGroup": "Measurements and Numerals",
+    "feminine": "ὀγδόη",
+    "neuter": "ὄγδοον"
+  },
+  {
+    "rank": 519,
+    "headword": "ἔνατος",
+    "citation": "ἔνατος –α –ον",
+    "pos": "adjective",
+    "dccClass": "adjective: numeral",
+    "gloss": "ninth",
+    "semanticGroup": "Measurements and Numerals",
+    "feminine": "ἐνάτα",
+    "neuter": "ἔνατον"
+  },
+  {
+    "rank": 520,
+    "headword": "εἰκοστός",
+    "citation": "εἰκοστός –ή –όν",
+    "pos": "adjective",
+    "dccClass": "adjective: numeral",
+    "gloss": "twentieth",
+    "semanticGroup": "Measurements and Numerals",
+    "feminine": "εἰκοστή",
+    "neuter": "εἰκοστόν"
+  },
+  {
+    "rank": 521,
+    "headword": "ἀγγέλλω",
+    "citation": "ἀγγέλλω, ἀγγελῶ, ἤγγειλα, ἤγγελκα, ἤγγελμαι, ἠγγέλθην",
+    "pos": "verb",
+    "dccClass": "verb: -ω liquid stem",
+    "gloss": "report, tell",
+    "semanticGroup": "Writing and Talking",
+    "principalParts": [
+      "ἀγγέλλω",
+      "ἀγγελῶ",
+      "ἤγγειλα",
+      "ἤγγελκα",
+      "ἤγγελμαι",
+      "ἠγγέλθην"
+    ]
+  },
+  {
+    "rank": 522,
+    "headword": "ἑκατοστός",
+    "citation": "ἑκατοστός –ή –όν",
+    "pos": "adjective",
+    "dccClass": "adjective: numeral",
+    "gloss": "hundredth",
+    "semanticGroup": "Measurements and Numerals",
+    "feminine": "ἑκατοστή",
+    "neuter": "ἑκατοστόν"
+  }
+]
